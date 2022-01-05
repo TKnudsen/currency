@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2435182846874992923,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektronische Bauelemente",
+    "Description" : "no description",
+    "Name" : "Sumitomo Electric Industries Ltd.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/sumitomo_electric_industries-aktie"
+  } ]
+} ]

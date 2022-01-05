@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1829878998968220045,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Brinker International Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/brinker_international-aktie"
+  } ]
+} ]

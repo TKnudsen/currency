@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -825620027930870218,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Spezialchemie",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/branchen/spezialchemie"
+  } ]
+} ]

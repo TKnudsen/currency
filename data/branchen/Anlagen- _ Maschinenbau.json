@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5567347232612642961,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Anlagen- / Maschinenbau",
+    "Priorization" : -0.2,
+    "URL" : "https://www.finanzen.net/branchen/anlagen__maschinenbau"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2497983296052585922,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Erneuerbare Energien",
+    "Description" : "no description",
+    "Name" : "Renewi",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/renewi-aktie"
+  } ]
+} ]

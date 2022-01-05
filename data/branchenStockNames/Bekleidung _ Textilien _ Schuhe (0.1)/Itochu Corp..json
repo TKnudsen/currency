@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4075622075316393880,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bekleidung / Textilien / Schuhe",
+    "Description" : "no description",
+    "Name" : "Itochu Corp.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/itochu-aktie"
+  } ]
+} ]

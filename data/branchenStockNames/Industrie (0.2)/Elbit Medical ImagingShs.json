@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8202643504902941896,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Elbit Medical ImagingShs",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/elbit_medical_imagin-aktie"
+  } ]
+} ]

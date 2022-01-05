@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2704592302724799655,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "AngloGold Ashanti Ltd. (ADRS)",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/anglogold_ashanti_adrs-aktie"
+  } ]
+} ]

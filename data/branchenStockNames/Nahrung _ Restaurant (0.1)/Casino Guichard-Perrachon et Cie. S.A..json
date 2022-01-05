@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1363336440701487140,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Casino Guichard-Perrachon et Cie. S.A.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/casino_guichard-perrachon_et_cie-aktie"
+  } ]
+} ]

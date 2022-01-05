@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -269908216807616749,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Huhtamki Oyj (Huhtamaki, Huhtamaeki)",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/huhtamaeki-aktie"
+  } ]
+} ]

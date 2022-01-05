@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7629728460716720937,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Luxusgter",
+    "Description" : "no description",
+    "Name" : "Swatch (I)",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/swatch-aktie"
+  } ]
+} ]

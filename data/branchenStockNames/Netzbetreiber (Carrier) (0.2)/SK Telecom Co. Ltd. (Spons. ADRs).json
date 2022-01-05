@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8294716668535128271,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "SK Telecom Co. Ltd. (Spons. ADRs)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/sk_telecom-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 9005982836439284746,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "JAKKS Pacific Inc.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/jakks_pacific-aktie"
+  } ]
+} ]

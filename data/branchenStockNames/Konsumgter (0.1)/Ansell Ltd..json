@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4727168848697531491,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Ansell Ltd.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/ansell_1-aktie"
+  } ]
+} ]

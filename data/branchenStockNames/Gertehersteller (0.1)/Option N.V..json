@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6914248667927344932,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gertehersteller",
+    "Description" : "no description",
+    "Name" : "Option N.V.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/option-aktie"
+  } ]
+} ]

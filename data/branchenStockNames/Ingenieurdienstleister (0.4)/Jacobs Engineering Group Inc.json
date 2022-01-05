@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1126381904546066526,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Ingenieurdienstleister",
+    "Description" : "no description",
+    "Name" : "Jacobs Engineering Group Inc",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/jacobs_engineering_group-aktie"
+  } ]
+} ]

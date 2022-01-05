@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7287752027291661123,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Expeditors International of Washington Inc.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/expeditors_international_of_washington-aktie"
+  } ]
+} ]

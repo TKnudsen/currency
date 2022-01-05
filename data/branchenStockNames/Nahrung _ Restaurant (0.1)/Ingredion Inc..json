@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5123561692008167068,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Ingredion Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/ingredion-aktie"
+  } ]
+} ]

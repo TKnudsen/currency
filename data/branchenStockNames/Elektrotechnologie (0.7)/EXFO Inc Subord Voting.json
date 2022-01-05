@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 872535729467648169,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "EXFO Inc Subord Voting",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/exfo-aktie"
+  } ]
+} ]

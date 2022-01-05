@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1402343438588842621,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Erneuerbare Energien",
+    "Description" : "no description",
+    "Name" : "Wind Works Power Corp.",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/wind_works_power-aktie"
+  } ]
+} ]

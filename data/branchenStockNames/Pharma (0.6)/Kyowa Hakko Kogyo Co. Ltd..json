@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4837694745960448037,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Kyowa Hakko Kogyo Co. Ltd.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/kyowa_hakko_kogyo-aktie"
+  } ]
+} ]

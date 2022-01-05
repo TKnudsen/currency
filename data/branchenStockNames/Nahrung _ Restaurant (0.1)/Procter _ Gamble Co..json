@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1862098703947913447,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Procter & Gamble Co.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/procter_gamble-aktie"
+  } ]
+} ]

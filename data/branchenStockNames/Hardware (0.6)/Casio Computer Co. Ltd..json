@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2080818105948268426,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "Casio Computer Co. Ltd.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/casio_computer-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1671359260148160905,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "The Kraft Heinz Company",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/kraft_heinz-aktie"
+  } ]
+} ]

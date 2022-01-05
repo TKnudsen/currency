@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -769389146912341843,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "LINE Corp",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/line-aktie"
+  } ]
+} ]

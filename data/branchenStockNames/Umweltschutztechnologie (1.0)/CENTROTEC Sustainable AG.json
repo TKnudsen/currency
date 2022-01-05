@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1320501712379983078,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Umweltschutztechnologie",
+    "Description" : "no description",
+    "Name" : "CENTROTEC Sustainable AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/centrotec_sustainable-aktie"
+  } ]
+} ]

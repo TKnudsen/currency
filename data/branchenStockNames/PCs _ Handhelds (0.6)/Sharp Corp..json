@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1725311530748325309,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "PCs / Handhelds",
+    "Description" : "no description",
+    "Name" : "Sharp Corp.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/sharp-aktie"
+  } ]
+} ]

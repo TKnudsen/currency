@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6842289637108707793,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mbel / Einrichtung / Haushaltsgerte",
+    "Description" : "no description",
+    "Name" : "Leggett & Platt Inc.",
+    "Priorization" : 0.15,
+    "URL" : "https://www.finanzen.net/aktien/leggettplatt-aktie"
+  } ]
+} ]

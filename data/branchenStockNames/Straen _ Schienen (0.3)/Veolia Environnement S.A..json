@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5313133528181087730,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "Veolia Environnement S.A.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/veolia_environnement-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6614626356178300584,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "ASE Industrial Holdings Co Ltd (spons. ADRs)",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/ase_industrial-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7419934005699764927,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unternehmensberatung",
+    "Description" : "no description",
+    "Name" : "Accenture plc",
+    "Priorization" : 0.33,
+    "URL" : "https://www.finanzen.net/aktien/accenture-aktie"
+  } ]
+} ]

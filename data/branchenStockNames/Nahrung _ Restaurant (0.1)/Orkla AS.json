@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8297882179586824047,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Orkla AS",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/orkla_as-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5718365479770866535,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Standard-Software (PC)",
+    "Description" : "no description",
+    "Name" : "PRO DV AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/pro_dv-aktie"
+  } ]
+} ]

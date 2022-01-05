@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5071198592624807096,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Aiful Corp.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/aiful-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6428099951435267839,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "Heartland Express Inc.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/heartland_express-aktie"
+  } ]
+} ]

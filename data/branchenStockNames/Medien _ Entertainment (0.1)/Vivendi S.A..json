@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7955417717027968185,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Vivendi S.A.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/vivendi-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7427170226821691852,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Deltagen Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/deltagen-aktie"
+  } ]
+} ]

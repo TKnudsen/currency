@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -687081722876573735,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Papier-/Kartonindustrie",
+    "Description" : "no description",
+    "Name" : "Sappi Ltd.",
+    "Priorization" : 0.15,
+    "URL" : "https://www.finanzen.net/aktien/sappi-aktie"
+  } ]
+} ]

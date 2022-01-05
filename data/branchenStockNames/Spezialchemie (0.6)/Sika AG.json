@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8429349184874948729,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Sika AG",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/sika-aktie"
+  } ]
+} ]

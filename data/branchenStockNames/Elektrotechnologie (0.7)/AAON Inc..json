@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -9000313530772600619,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "AAON Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/aaon-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1469869595673207133,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Solar-Fabrik AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/solar-fabrik-aktie"
+  } ]
+} ]

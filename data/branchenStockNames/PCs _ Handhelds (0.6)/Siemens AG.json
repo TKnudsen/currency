@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4143388444776823527,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "PCs / Handhelds",
+    "Description" : "no description",
+    "Name" : "Siemens AG",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/siemens-aktie"
+  } ]
+} ]

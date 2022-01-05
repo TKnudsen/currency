@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8718855993669470569,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Cadence Design Systems Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/cadence_design_systems-aktie"
+  } ]
+} ]

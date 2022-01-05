@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1894179824237194198,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzwerktechnik (Hardware)",
+    "Description" : "no description",
+    "Name" : "SAFRAN S.A.",
+    "Priorization" : 0.45,
+    "URL" : "https://www.finanzen.net/aktien/safran-aktie"
+  } ]
+} ]

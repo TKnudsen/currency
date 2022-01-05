@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5946482374798439927,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Domino's Pizza Enterprises LtdShs",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/dominos_pizza_enterprises-aktie"
+  } ]
+} ]

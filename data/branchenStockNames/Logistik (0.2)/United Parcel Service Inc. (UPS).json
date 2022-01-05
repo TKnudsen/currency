@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2152631539507836678,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "United Parcel Service Inc. (UPS)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/ups-aktie"
+  } ]
+} ]

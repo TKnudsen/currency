@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7573199528802885357,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Orange S.A. (ex France Tlcom)",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/orange-aktie"
+  } ]
+} ]

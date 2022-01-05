@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5898011007731219422,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Telecom Italia S.p.A. (Risp.)",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/telecom_italia_(risp)-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 190889239750554752,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Neschen AG",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/neschen-aktie"
+  } ]
+} ]

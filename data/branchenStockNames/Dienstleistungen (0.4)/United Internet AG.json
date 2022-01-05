@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1917991639706564475,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "United Internet AG",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/united_internet-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3607215957793116200,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bekleidung / Textilien / Schuhe",
+    "Description" : "no description",
+    "Name" : "V.F. Corp.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/vf-aktie"
+  } ]
+} ]

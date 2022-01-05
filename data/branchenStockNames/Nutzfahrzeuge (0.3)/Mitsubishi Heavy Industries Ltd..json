@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5708037578317724480,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nutzfahrzeuge",
+    "Description" : "no description",
+    "Name" : "Mitsubishi Heavy Industries Ltd.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/mitsubishi_heavy_industries-aktie"
+  } ]
+} ]

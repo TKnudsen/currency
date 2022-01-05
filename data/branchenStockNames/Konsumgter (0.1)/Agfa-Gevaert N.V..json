@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3112360255535106775,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Agfa-Gevaert N.V.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/agfa-gevaert-aktie"
+  } ]
+} ]

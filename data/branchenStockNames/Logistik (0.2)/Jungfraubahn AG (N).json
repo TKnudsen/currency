@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 730393474099751201,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "Jungfraubahn AG (N)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/jungfraubahn-aktie"
+  } ]
+} ]

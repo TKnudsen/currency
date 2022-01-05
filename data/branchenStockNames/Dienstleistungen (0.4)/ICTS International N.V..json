@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7344354518952277428,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "ICTS International N.V.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/icts_international-aktie"
+  } ]
+} ]

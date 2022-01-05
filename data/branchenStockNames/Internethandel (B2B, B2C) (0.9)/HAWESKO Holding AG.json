@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6455498393342947822,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internethandel (B2B, B2C)",
+    "Description" : "no description",
+    "Name" : "HAWESKO Holding AG",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/hawesko-aktie"
+  } ]
+} ]

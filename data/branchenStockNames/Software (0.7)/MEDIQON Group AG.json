@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8142493157833362491,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "MEDIQON Group AG",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/mediqon-aktie"
+  } ]
+} ]

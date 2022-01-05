@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8048020785672703296,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "OceanaGold CorpShs",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/oceanagold_1-aktie"
+  } ]
+} ]

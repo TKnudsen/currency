@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4229763944959736006,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Great Panther Silver Ltd",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/great_panther_silver-aktie"
+  } ]
+} ]

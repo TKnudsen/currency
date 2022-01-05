@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6332335963146691256,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Investmentbanken / Broker",
+    "Priorization" : -0.1,
+    "URL" : "https://www.finanzen.net/branchen/investmentbanken__broker"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4635136641389953482,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "Veolia Environnement S.A.",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/veolia_environnement-aktie"
+  } ]
+} ]

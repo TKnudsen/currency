@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8410395066947262065,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "Vopak N.V.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/vopak-aktie"
+  } ]
+} ]

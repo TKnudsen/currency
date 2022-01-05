@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4973082048988293554,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Advanced Energy Industries Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/advanced_energy_industries-aktie"
+  } ]
+} ]

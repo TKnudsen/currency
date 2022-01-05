@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2715859849312415553,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nutzfahrzeuge",
+    "Description" : "no description",
+    "Name" : "Rosenbauer",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/rosenbauer-aktie"
+  } ]
+} ]

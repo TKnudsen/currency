@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7265564314860822182,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Bloomsbury Publishing PLC",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/bloomsbury_publishing-aktie"
+  } ]
+} ]

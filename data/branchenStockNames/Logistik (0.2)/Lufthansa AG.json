@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6993847439255281015,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "Lufthansa AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/lufthansa-aktie"
+  } ]
+} ]

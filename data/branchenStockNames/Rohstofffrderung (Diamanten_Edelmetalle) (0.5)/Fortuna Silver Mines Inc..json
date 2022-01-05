@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7114532431064682850,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Fortuna Silver Mines Inc.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/fortuna_silver_mines-aktie"
+  } ]
+} ]

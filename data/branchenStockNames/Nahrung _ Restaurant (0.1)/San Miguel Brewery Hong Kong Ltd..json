@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2787295146727388569,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "San Miguel Brewery Hong Kong Ltd.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/san_miguel_brewery_hong_kong-aktie"
+  } ]
+} ]

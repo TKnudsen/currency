@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -3909579867901596558,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Total Produce plc",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/total_produce-aktie"
+  } ]
+} ]

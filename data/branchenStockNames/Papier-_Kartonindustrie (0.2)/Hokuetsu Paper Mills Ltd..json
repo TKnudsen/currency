@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4812028360296923186,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Papier-/Kartonindustrie",
+    "Description" : "no description",
+    "Name" : "Hokuetsu Paper Mills Ltd.",
+    "Priorization" : 0.15,
+    "URL" : "https://www.finanzen.net/aktien/hokuetsu_paper_mills-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5930013623262871176,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Papier-/Kartonindustrie",
+    "Description" : "no description",
+    "Name" : "Norske Skogindustrier ASA",
+    "Priorization" : 0.15,
+    "URL" : "https://www.finanzen.net/aktien/norske_skogindustrier_asa-aktie"
+  } ]
+} ]

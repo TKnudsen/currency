@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6195397924969720421,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Gartner Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/gartner-aktie"
+  } ]
+} ]

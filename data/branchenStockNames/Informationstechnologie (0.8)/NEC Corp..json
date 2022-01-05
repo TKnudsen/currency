@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 731403882216323706,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Informationstechnologie",
+    "Description" : "no description",
+    "Name" : "NEC Corp.",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/aktien/nec-aktie"
+  } ]
+} ]

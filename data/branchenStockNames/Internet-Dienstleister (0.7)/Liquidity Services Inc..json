@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2153950418070527523,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Liquidity Services Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/liquidity_services-aktie"
+  } ]
+} ]

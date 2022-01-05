@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -335878383001505757,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internethandel (B2B, B2C)",
+    "Description" : "no description",
+    "Name" : "Amazon",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/amazon-aktie"
+  } ]
+} ]

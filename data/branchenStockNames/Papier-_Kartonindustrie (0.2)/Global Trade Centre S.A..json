@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4426368609824257205,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Papier-/Kartonindustrie",
+    "Description" : "no description",
+    "Name" : "Global Trade Centre S.A.",
+    "Priorization" : 0.15,
+    "URL" : "https://www.finanzen.net/aktien/global_trade_centre-aktie"
+  } ]
+} ]

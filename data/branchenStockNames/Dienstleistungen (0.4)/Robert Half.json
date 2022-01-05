@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2260480775935289598,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Robert Half",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/robert_half-aktie"
+  } ]
+} ]

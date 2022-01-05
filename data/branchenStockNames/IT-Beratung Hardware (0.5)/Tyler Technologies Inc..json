@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2713971325234302573,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Beratung Hardware",
+    "Description" : "no description",
+    "Name" : "Tyler Technologies Inc.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/tyler_technologies-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7436022895326738881,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Sport / Spiel",
+    "Description" : "no description",
+    "Name" : "Manchester United",
+    "Priorization" : 0.23,
+    "URL" : "https://www.finanzen.net/aktien/manchester_united-aktie"
+  } ]
+} ]

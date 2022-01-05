@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7115522505334523602,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "NV Bekaert SA",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/nv_bekaert_sa-aktie"
+  } ]
+} ]

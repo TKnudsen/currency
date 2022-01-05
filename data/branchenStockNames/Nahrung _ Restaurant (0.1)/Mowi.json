@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2862938074391957432,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Mowi",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/mowi-aktie"
+  } ]
+} ]

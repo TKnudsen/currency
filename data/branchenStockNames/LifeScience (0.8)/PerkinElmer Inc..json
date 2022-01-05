@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8011615917105167702,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "LifeScience",
+    "Description" : "no description",
+    "Name" : "PerkinElmer Inc.",
+    "Priorization" : 0.75,
+    "URL" : "https://www.finanzen.net/aktien/perkinelmer-aktie"
+  } ]
+} ]

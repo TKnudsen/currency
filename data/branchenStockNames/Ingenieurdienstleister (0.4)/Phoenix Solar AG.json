@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -957175747161680728,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Ingenieurdienstleister",
+    "Description" : "no description",
+    "Name" : "Phoenix Solar AG",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/phoenix_solar-aktie"
+  } ]
+} ]

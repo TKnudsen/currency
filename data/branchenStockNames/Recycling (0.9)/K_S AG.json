@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4687283480492772954,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "K+S AG",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/k+s-aktie"
+  } ]
+} ]

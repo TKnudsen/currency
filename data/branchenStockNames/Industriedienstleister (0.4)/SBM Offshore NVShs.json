@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7714739991581879669,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industriedienstleister",
+    "Description" : "no description",
+    "Name" : "SBM Offshore NVShs",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/sbm_offshore-aktie"
+  } ]
+} ]

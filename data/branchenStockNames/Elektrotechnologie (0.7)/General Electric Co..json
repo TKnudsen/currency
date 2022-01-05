@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2978062194016381577,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "General Electric Co.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/general_electric-aktie"
+  } ]
+} ]

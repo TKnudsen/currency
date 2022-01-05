@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6552398077697927283,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "Keisei Electric Railway Co. Ltd.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/keisei_electric_railway-aktie"
+  } ]
+} ]

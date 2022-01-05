@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1609924532045116756,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nutzfahrzeuge",
+    "Description" : "no description",
+    "Name" : "Caterpillar Inc.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/caterpillar-aktie"
+  } ]
+} ]

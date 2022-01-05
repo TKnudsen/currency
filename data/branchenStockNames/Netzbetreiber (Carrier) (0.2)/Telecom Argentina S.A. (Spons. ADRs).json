@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2510958664090678753,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Telecom Argentina S.A. (Spons. ADRs)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/telecom_argentina-aktie"
+  } ]
+} ]

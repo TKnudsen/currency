@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4006246898209659037,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "Clean Harbors Inc",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/clean_harbors-aktie"
+  } ]
+} ]

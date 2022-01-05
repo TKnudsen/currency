@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6103484381385463644,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medizinische Produkte / Medizintechnik",
+    "Description" : "no description",
+    "Name" : "Henry Schein Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/henry_schein-aktie"
+  } ]
+} ]

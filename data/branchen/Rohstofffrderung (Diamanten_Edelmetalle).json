@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -710619745205971842,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/branchen/rohstofffoerderung_diamanten_edelmetalle"
+  } ]
+} ]

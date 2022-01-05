@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1929760436395240401,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Semiconductor Manufacturing International Corp. (Spons. ADRS) (SMIC)",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/semiconductor_manufacturing_international_1-aktie"
+  } ]
+} ]

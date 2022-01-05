@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1197376484357088434,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "Fraport AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/fraport-aktie"
+  } ]
+} ]

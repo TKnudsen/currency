@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5920499941190598850,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "BASF",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/basf-aktie"
+  } ]
+} ]

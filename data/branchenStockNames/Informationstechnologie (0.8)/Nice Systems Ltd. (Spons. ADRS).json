@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4766664417934997117,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Informationstechnologie",
+    "Description" : "no description",
+    "Name" : "Nice Systems Ltd. (Spons. ADRS)",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/aktien/nice_systems-aktie"
+  } ]
+} ]

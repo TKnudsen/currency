@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -771862508778594389,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "BayWa AG (NA)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/baywa_1-aktie"
+  } ]
+} ]

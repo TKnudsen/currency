@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6586454310241576943,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Vulcan Materials Co.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/vulcan_materials-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7619037830189219155,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Portugal Telecom S.A.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/portugal_telecom-aktie"
+  } ]
+} ]

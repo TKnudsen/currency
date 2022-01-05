@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7332025965597674272,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "BSquare Corp.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/bsquare-aktie"
+  } ]
+} ]

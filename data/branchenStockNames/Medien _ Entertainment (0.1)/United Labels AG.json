@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6123623417986520432,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "United Labels AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/united_labels-aktie"
+  } ]
+} ]

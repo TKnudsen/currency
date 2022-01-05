@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4853528973486482933,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Experian PLC",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/experian_1-aktie"
+  } ]
+} ]

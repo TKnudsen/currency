@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -266192791523343401,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Acuity Brands Inc.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/acuity_brands-aktie"
+  } ]
+} ]

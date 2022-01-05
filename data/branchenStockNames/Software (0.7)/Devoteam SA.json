@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 760917673281049529,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Devoteam SA",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/devoteam-aktie"
+  } ]
+} ]

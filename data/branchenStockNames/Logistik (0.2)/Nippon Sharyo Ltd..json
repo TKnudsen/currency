@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -804243032007201164,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "Nippon Sharyo Ltd.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/nippon_sharyo-aktie"
+  } ]
+} ]

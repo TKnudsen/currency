@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4011539289291237101,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Exasol",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/exasol-aktie"
+  } ]
+} ]

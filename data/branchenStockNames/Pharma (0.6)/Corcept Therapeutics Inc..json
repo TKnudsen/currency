@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5981160289505518337,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Corcept Therapeutics Inc.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/corcept_therapeutics-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2843659998390011595,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "TransAct Technologies Inc.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/transact_technologies-aktie"
+  } ]
+} ]

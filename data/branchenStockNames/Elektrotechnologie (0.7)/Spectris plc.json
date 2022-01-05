@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4361892454199953095,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Spectris plc",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/spectris-aktie"
+  } ]
+} ]

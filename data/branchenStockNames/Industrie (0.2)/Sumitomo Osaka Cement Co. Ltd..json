@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6740938957651518364,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Sumitomo Osaka Cement Co. Ltd.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/sumitomo_osaka_cement-aktie"
+  } ]
+} ]

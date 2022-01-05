@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7424571580622760738,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Mitsui & Co. Ltd.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/mitsuico-aktie"
+  } ]
+} ]

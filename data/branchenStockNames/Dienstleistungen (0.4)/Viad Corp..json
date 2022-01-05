@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5753911422375296867,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Viad Corp.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/viad-aktie"
+  } ]
+} ]

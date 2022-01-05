@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6939916974944157053,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "EXACT Sciences Corp.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/exact_sciences-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2688013963366924210,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bildung und Forschung",
+    "Description" : "no description",
+    "Name" : "JPMorgan Chase & Co.",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/jpmorgan-aktie"
+  } ]
+} ]

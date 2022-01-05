@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1863498528335232937,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "BT Group plc",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/bt-aktie"
+  } ]
+} ]

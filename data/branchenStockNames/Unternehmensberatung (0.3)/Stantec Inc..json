@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -796254625908649037,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unternehmensberatung",
+    "Description" : "no description",
+    "Name" : "Stantec Inc.",
+    "Priorization" : 0.33,
+    "URL" : "https://www.finanzen.net/aktien/stantec-aktie"
+  } ]
+} ]

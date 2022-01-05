@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7724209937428927283,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Canon Inc.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/canon-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7019154255553485220,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Lindt AG (N) (Lindt & Sprngli)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/lindt_spruengli-aktie"
+  } ]
+} ]

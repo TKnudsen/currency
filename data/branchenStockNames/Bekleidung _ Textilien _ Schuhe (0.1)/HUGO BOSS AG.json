@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4744999991285515906,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bekleidung / Textilien / Schuhe",
+    "Description" : "no description",
+    "Name" : "HUGO BOSS AG",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/hugo_boss-aktie"
+  } ]
+} ]

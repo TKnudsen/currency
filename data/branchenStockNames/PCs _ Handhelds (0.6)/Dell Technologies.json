@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -3760801802657553239,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "PCs / Handhelds",
+    "Description" : "no description",
+    "Name" : "Dell Technologies",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/dell-aktie"
+  } ]
+} ]

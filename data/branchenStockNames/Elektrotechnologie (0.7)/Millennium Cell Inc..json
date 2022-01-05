@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7306877174422438287,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Millennium Cell Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/millennium_cell-aktie"
+  } ]
+} ]

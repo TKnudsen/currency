@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 140870337995270074,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Ametek Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/ametek-aktie"
+  } ]
+} ]

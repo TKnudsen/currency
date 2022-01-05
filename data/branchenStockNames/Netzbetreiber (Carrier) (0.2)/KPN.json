@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8297868749243122343,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "KPN",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/kpn-aktie"
+  } ]
+} ]

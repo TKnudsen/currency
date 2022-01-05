@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -200104954818673613,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektronische Bauelemente",
+    "Description" : "no description",
+    "Name" : "Fujifilm Holdings Corp.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/fujifilm-aktie"
+  } ]
+} ]

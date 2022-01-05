@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2299414684806606241,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Coca-Cola Icecek A.S.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/coca-cola_icecek-aktie"
+  } ]
+} ]

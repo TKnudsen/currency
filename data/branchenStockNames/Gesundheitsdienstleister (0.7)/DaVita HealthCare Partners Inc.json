@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4290429608604280846,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "DaVita HealthCare Partners Inc",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/davita_healthcare_partners-aktie"
+  } ]
+} ]

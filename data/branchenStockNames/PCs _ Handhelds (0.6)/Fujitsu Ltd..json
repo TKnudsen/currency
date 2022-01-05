@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1935756929829341558,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "PCs / Handhelds",
+    "Description" : "no description",
+    "Name" : "Fujitsu Ltd.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/fujitsu-aktie"
+  } ]
+} ]

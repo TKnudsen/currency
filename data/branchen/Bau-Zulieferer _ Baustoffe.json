@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1035873240473012363,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Bau-Zulieferer / Baustoffe",
+    "Priorization" : -0.1,
+    "URL" : "https://www.finanzen.net/branchen/bau_zulieferer__baustoffe"
+  } ]
+} ]

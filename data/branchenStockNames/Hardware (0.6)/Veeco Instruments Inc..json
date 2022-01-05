@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3577653846994297211,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "Veeco Instruments Inc.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/veeco_instruments-aktie"
+  } ]
+} ]

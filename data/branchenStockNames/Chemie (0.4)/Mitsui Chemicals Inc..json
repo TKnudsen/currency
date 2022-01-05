@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7799577796121745326,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Mitsui Chemicals Inc.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/mitsui_chemicals-aktie"
+  } ]
+} ]

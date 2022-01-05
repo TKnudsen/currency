@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 528361245269600386,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Emmi AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/emmi-aktie"
+  } ]
+} ]

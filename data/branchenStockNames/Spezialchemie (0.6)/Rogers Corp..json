@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6309429893309799065,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Rogers Corp.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/rogers-aktie"
+  } ]
+} ]

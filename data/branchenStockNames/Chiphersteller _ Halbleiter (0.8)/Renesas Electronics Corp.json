@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6448251320451202987,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Renesas Electronics Corp",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/renesas_electronics_1-aktie"
+  } ]
+} ]

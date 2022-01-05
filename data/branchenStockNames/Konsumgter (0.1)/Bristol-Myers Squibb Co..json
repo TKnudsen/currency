@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 9182477584833586520,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Bristol-Myers Squibb Co.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/bristol-myers_squibb-aktie"
+  } ]
+} ]

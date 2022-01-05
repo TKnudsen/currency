@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -819869318830857803,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Inchcape PLC",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/inchcape-aktie"
+  } ]
+} ]

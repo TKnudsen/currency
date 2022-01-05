@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2976931999982982005,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Barry Callebaut AG (N)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/barry_callebaut-aktie"
+  } ]
+} ]

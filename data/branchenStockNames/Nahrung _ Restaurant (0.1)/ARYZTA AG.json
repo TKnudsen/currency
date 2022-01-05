@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5598166561795830556,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "ARYZTA AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/aryzta-aktie"
+  } ]
+} ]

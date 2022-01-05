@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2052120033659595284,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Photo-me International plc",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/photo-me_international-aktie"
+  } ]
+} ]

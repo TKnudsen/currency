@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5349310903249521906,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektronische Bauelemente",
+    "Description" : "no description",
+    "Name" : "AXT Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/axt-aktie"
+  } ]
+} ]

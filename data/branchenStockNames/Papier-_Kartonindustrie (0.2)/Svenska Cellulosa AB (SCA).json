@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8692665313564787710,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Papier-/Kartonindustrie",
+    "Description" : "no description",
+    "Name" : "Svenska Cellulosa AB (SCA)",
+    "Priorization" : 0.15,
+    "URL" : "https://www.finanzen.net/aktien/svenska_cellulosa-aktie"
+  } ]
+} ]

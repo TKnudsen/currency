@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4724397056385167883,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Obducat AB",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/obducat_ab-aktie"
+  } ]
+} ]

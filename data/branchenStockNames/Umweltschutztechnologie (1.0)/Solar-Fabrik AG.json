@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1745466195571095600,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Umweltschutztechnologie",
+    "Description" : "no description",
+    "Name" : "Solar-Fabrik AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/solar-fabrik-aktie"
+  } ]
+} ]

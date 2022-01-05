@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5252605277626516824,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Perficient Inc.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/perficient-aktie"
+  } ]
+} ]

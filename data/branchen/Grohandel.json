@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5379949560735407128,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Grohandel",
+    "Priorization" : -0.05,
+    "URL" : "https://www.finanzen.net/branchen/grosshandel"
+  } ]
+} ]

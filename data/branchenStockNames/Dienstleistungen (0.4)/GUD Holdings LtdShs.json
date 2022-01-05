@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2063370829773122057,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "GUD Holdings LtdShs",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/gud-aktie"
+  } ]
+} ]

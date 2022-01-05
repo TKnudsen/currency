@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7486578467126529539,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Alphabet C (ex Google)",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/alphabet-aktie"
+  } ]
+} ]

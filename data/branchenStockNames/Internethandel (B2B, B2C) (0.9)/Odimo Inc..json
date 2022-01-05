@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5349709437151563814,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internethandel (B2B, B2C)",
+    "Description" : "no description",
+    "Name" : "Odimo Inc.",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/odimo-aktie"
+  } ]
+} ]

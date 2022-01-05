@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8355848646945086429,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "Yamaha Corp.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/yamaha-aktie"
+  } ]
+} ]

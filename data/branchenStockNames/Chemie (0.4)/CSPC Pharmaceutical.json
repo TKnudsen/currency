@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7420795691052147546,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "CSPC Pharmaceutical",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/cspc_pharmaceutical-aktie"
+  } ]
+} ]

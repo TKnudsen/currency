@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1702472601353749954,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Tosoh Corp.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/tosoh-aktie"
+  } ]
+} ]

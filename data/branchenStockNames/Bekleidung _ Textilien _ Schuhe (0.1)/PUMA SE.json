@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2050203309924651095,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bekleidung / Textilien / Schuhe",
+    "Description" : "no description",
+    "Name" : "PUMA SE",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/puma-aktie"
+  } ]
+} ]

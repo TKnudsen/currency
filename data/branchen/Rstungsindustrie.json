@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5512135980708118812,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Rstungsindustrie",
+    "Priorization" : -1.0,
+    "URL" : "https://www.finanzen.net/branchen/ruestungsindustrie"
+  } ]
+} ]

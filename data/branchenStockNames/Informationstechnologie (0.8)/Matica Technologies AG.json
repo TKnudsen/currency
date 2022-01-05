@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1391783511098763593,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Informationstechnologie",
+    "Description" : "no description",
+    "Name" : "Matica Technologies AG",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/aktien/matica_technologies-aktie"
+  } ]
+} ]

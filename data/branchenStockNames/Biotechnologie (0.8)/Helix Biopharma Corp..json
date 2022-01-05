@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7880527910859422359,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Helix Biopharma Corp.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/helix_biopharma-aktie"
+  } ]
+} ]

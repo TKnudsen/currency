@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2136300851999064479,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Datenspeicherung (Hardware)",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/branchen/datenspeicherung_hardware"
+  } ]
+} ]

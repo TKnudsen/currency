@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8239675450381893022,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medizinische Produkte / Medizintechnik",
+    "Description" : "no description",
+    "Name" : "Quidel Corp.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/quidel-aktie"
+  } ]
+} ]

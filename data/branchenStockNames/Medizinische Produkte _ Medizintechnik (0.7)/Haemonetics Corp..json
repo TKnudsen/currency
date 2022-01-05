@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2030577716864283510,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medizinische Produkte / Medizintechnik",
+    "Description" : "no description",
+    "Name" : "Haemonetics Corp.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/haemonetics-aktie"
+  } ]
+} ]

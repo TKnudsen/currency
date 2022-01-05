@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1583049178346254500,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Nitta Gelatin Inc.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/nitta_gelatin-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7145311332210238271,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rechte",
+    "Description" : "no description",
+    "Name" : "Highlight Communications AG",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/highlight_communications-aktie"
+  } ]
+} ]

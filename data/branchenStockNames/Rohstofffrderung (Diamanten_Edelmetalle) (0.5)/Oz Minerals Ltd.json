@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6775366002381317064,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Oz Minerals Ltd",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/oz_minerals_1-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6573596339092721298,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "CenturyLink Inc",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/centurylink-aktie"
+  } ]
+} ]

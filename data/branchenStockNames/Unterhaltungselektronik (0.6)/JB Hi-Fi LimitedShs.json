@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8772523511335018586,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "JB Hi-Fi LimitedShs",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/jb_hi-fi-aktie"
+  } ]
+} ]

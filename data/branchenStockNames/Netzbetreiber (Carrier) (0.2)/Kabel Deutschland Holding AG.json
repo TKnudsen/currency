@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5513503837407689131,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Kabel Deutschland Holding AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/kabel_deutschland-aktie"
+  } ]
+} ]

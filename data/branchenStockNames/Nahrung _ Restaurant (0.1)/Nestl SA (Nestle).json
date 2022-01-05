@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2531271629610683394,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Nestl SA (Nestle)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/nestle-aktie"
+  } ]
+} ]

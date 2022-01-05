@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2685140426406105689,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Umweltschutztechnologie",
+    "Description" : "no description",
+    "Name" : "HYDROTEC Gesellschaft fr Wassertechnik AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/hydrotec_gesellschaft_fuer_wassertechnik-aktie"
+  } ]
+} ]

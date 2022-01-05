@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 442417211558425331,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Burberry plc",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/burberry-aktie"
+  } ]
+} ]

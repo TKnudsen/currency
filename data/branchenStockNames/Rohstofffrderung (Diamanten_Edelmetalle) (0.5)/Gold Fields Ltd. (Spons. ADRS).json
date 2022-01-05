@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2607593326982677533,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Gold Fields Ltd. (Spons. ADRS)",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/gold_fields_adrs-aktie"
+  } ]
+} ]

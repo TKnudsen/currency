@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2541395672934928213,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "Q-Med Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/q-med-aktie"
+  } ]
+} ]

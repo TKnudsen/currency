@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -96872000577182591,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "DocCheck AG",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/doccheck_1-aktie"
+  } ]
+} ]

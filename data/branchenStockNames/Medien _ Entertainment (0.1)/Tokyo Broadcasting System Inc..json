@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1511678111608754771,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Tokyo Broadcasting System Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/tokyo_broadcasting_system-aktie"
+  } ]
+} ]

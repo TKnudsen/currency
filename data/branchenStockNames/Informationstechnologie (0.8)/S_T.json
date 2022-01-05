@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4055392734118027440,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Informationstechnologie",
+    "Description" : "no description",
+    "Name" : "S&T",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/aktien/s_t-aktie"
+  } ]
+} ]

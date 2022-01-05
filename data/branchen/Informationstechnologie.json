@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2592730449054479713,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Informationstechnologie",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/branchen/informationstechnologie"
+  } ]
+} ]

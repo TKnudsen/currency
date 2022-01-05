@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6750774485004818890,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Taiheiyo Cement Corp.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/taiheiyo_cement-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1653798994951349422,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Companhia Paranaense de Energia S.A. (COPEL)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/companhia_paranaense_de_energia-aktie"
+  } ]
+} ]

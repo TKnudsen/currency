@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4883766799308097946,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medizinische Produkte / Medizintechnik",
+    "Description" : "no description",
+    "Name" : "NanoRepro AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/nanorepro-aktie"
+  } ]
+} ]

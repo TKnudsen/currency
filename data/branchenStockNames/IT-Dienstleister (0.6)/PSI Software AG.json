@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4280692783989313827,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "PSI Software AG",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/psi_software-aktie"
+  } ]
+} ]

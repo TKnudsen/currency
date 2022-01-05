@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1365914428757043812,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "Ceconomy St.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/ceconomy-aktie"
+  } ]
+} ]

@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2308548198523175168,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Elektrotechnologie",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/branchen/elektrotechnologie"
+  } ]
+} ]

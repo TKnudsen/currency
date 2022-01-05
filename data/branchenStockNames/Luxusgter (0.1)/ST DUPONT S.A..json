@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -777686946391057429,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Luxusgter",
+    "Description" : "no description",
+    "Name" : "ST DUPONT S.A.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/st_dupont-aktie"
+  } ]
+} ]

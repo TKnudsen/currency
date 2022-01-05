@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8450722007288750731,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "InTiCa Systems AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/intica_systems-aktie"
+  } ]
+} ]

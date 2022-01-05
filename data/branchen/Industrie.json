@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7959935526069811222,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Industrie",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/branchen/industrie"
+  } ]
+} ]

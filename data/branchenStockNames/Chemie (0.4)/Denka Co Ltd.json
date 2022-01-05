@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5821326780190303505,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Denka Co Ltd",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/denka-aktie"
+  } ]
+} ]

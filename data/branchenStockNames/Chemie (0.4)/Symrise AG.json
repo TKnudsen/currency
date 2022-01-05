@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1193648340424906453,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Symrise AG",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/symrise-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4782366850049139127,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rechte",
+    "Description" : "no description",
+    "Name" : "ProSiebenSat.1 Media SE",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/prosiebensat1-aktie"
+  } ]
+} ]

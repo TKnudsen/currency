@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 533769201614305428,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "UCB S.A.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/ucb-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2971285638627344566,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Hub Group Inc.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/hub_group-aktie"
+  } ]
+} ]

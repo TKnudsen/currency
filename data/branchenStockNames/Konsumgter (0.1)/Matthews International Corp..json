@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1066205517080466877,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Matthews International Corp.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/matthews_international-aktie"
+  } ]
+} ]

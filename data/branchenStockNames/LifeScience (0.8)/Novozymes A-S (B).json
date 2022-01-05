@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7019529835415661834,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "LifeScience",
+    "Description" : "no description",
+    "Name" : "Novozymes A-S (B)",
+    "Priorization" : 0.75,
+    "URL" : "https://www.finanzen.net/aktien/novozymes-aktie"
+  } ]
+} ]

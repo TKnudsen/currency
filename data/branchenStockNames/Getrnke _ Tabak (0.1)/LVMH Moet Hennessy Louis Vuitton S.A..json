@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4121555746466404371,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "LVMH Moet Hennessy Louis Vuitton S.A.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/lvmh-aktie"
+  } ]
+} ]

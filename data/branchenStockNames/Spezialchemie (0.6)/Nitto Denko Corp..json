@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4640711942268108711,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Nitto Denko Corp.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/nitto_denko-aktie"
+  } ]
+} ]

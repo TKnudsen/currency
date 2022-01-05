@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8901940659833911832,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Clorox Co., The",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/clorox-aktie"
+  } ]
+} ]

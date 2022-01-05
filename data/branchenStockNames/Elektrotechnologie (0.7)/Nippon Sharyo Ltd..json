@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2866124179414286646,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Nippon Sharyo Ltd.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/nippon_sharyo-aktie"
+  } ]
+} ]

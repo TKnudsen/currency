@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5465501185661091727,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "IFA Hotel & Touristik AG",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/ifa_hoteltouristik-aktie"
+  } ]
+} ]

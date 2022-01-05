@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5293241818382270215,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Holzindustrie / Holzverarbeitung",
+    "Description" : "no description",
+    "Name" : "Kimball International Inc.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/kimball_international-aktie"
+  } ]
+} ]

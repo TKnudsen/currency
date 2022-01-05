@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7201705563893500150,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektroausstattung",
+    "Description" : "no description",
+    "Name" : "Miyakoshi Holdings Inc.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/miyakoshi_1-aktie"
+  } ]
+} ]

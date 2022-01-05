@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8236006892038504106,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Tele Columbus AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/tele_columbus-aktie"
+  } ]
+} ]

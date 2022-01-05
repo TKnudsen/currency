@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5829583142080602583,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Cintas Corp.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/cintas-aktie"
+  } ]
+} ]

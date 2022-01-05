@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5689107206314547363,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Forbo International S.A. (N)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/forbo_international-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2641464137670598067,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "LEIFHEIT AG",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/leifheit-aktie"
+  } ]
+} ]

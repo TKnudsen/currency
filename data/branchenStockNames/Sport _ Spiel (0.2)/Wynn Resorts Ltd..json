@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4153531001600193937,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Sport / Spiel",
+    "Description" : "no description",
+    "Name" : "Wynn Resorts Ltd.",
+    "Priorization" : 0.23,
+    "URL" : "https://www.finanzen.net/aktien/wynn_resorts-aktie"
+  } ]
+} ]

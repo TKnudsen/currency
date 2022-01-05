@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8001827943674188985,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Josef Manner & Comp AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/josef_manner-aktie"
+  } ]
+} ]

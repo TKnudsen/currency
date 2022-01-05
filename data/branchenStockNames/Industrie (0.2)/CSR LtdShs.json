@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2419767597899258652,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "CSR LtdShs",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/csr_1-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4541805318464165044,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "SUMITOMO HEAVY INDUSTRIES LTD",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/sumitomo_heavy_industries-aktie"
+  } ]
+} ]

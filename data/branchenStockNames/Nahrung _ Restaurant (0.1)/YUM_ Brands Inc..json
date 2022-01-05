@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7331104948247898012,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "YUM! Brands Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/yum!_brands-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4637094208572745834,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "The Watches of Switzerland Group",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/watches_of_switzerland-aktie"
+  } ]
+} ]

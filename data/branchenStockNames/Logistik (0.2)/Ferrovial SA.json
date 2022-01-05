@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4682897726426766005,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "Ferrovial SA",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/ferrovial_sa_1-aktie"
+  } ]
+} ]

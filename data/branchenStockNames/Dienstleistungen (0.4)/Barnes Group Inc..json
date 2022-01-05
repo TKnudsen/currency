@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8685877360041576560,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Barnes Group Inc.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/barnes_group-aktie"
+  } ]
+} ]

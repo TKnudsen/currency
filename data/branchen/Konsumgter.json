@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2730958465755504960,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Konsumgter",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/branchen/konsumgueter"
+  } ]
+} ]

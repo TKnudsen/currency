@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5493969702307318074,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "Trinity Industries Inc.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/trinity_industries-aktie"
+  } ]
+} ]

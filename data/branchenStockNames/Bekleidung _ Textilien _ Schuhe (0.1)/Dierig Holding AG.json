@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5151209012065381794,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bekleidung / Textilien / Schuhe",
+    "Description" : "no description",
+    "Name" : "Dierig Holding AG",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/dierig-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1541412891251665513,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Solvay S.A.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/solvay-aktie"
+  } ]
+} ]

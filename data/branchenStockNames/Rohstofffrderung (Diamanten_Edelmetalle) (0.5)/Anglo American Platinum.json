@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1334614984391462348,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Anglo American Platinum",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/anglo_american_platinum-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1209502301322806498,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "LG Electronics Inc Pfd Shs Sp. Glb. Deposit.Receipt Repr.1-2 Non-Vot.Pfd Shs-144A",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/lg_electronics-aktie"
+  } ]
+} ]

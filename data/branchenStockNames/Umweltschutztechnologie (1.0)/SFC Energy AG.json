@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3096905076101012306,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Umweltschutztechnologie",
+    "Description" : "no description",
+    "Name" : "SFC Energy AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/sfc_energy-aktie"
+  } ]
+} ]

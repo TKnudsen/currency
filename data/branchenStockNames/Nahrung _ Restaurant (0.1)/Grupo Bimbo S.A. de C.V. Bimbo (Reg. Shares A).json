@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -669929464685531826,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Grupo Bimbo S.A. de C.V. Bimbo (Reg. Shares A)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/grupo_bimbo-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4159720495434512543,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Jack Henry & Associates Inc. (JHA)",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/jack_henryassociates-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2630331605231083086,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "ImmunoGen Inc.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/immunogen-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6825049096386786639,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Sportartikel",
+    "Description" : "no description",
+    "Name" : "Amer-yhtym Oyj (Amer Group plc)",
+    "Priorization" : 0.23,
+    "URL" : "https://www.finanzen.net/aktien/amer-yhtymae-aktie"
+  } ]
+} ]

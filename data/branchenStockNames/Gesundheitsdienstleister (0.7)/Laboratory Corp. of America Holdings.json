@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5632698520244366274,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "Laboratory Corp. of America Holdings",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/laboratory-aktie"
+  } ]
+} ]

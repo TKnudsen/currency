@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8943639340970375205,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Einzelhandel",
+    "Priorization" : -0.3,
+    "URL" : "https://www.finanzen.net/branchen/einzelhandel"
+  } ]
+} ]

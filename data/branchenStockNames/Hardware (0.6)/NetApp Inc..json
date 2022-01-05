@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7725239856336635466,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "NetApp Inc.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/net_app-aktie"
+  } ]
+} ]

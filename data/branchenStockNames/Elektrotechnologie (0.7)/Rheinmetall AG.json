@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 810927238550037519,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Rheinmetall AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/rheinmetall-aktie"
+  } ]
+} ]

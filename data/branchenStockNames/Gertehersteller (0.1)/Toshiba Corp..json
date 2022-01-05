@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1166564835393121904,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gertehersteller",
+    "Description" : "no description",
+    "Name" : "Toshiba Corp.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/toshiba-aktie"
+  } ]
+} ]

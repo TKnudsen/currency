@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8325238852763312840,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "Landstar System Inc.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/landstar_system-aktie"
+  } ]
+} ]

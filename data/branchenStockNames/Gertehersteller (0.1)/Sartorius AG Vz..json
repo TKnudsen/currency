@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4791762947676848809,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gertehersteller",
+    "Description" : "no description",
+    "Name" : "Sartorius AG Vz.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/sartorius_vz-aktie"
+  } ]
+} ]

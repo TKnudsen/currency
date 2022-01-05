@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8291211737211907136,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Fresh Del Monte Produce Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/fresh_del_monte_produce-aktie"
+  } ]
+} ]

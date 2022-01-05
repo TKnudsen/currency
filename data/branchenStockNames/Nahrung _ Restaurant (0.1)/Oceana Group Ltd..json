@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1501007339512528034,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Oceana Group Ltd.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/oceana_group-aktie"
+  } ]
+} ]

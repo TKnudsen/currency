@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -145583731409992782,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Intel Corp.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/intel-aktie"
+  } ]
+} ]

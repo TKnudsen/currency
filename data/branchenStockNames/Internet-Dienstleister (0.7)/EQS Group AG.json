@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7902641318776917770,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "EQS Group AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/eqs-group-aktie"
+  } ]
+} ]

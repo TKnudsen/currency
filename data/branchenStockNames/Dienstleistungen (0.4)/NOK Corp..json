@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6207286566409807421,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "NOK Corp.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/nok-aktie"
+  } ]
+} ]

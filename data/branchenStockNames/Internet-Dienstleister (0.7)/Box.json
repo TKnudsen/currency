@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8452607592279749950,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Box",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/box-aktie"
+  } ]
+} ]

@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2956589425707096586,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Filialen",
+    "Priorization" : -0.5,
+    "URL" : "https://www.finanzen.net/branchen/filialen"
+  } ]
+} ]

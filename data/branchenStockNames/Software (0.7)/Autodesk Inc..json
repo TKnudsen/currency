@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7751419301607278445,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Autodesk Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/autodesk-aktie"
+  } ]
+} ]

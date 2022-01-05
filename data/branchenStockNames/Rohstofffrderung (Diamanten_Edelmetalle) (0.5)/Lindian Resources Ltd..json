@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6623723171791357689,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Lindian Resources Ltd.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/lindian_resources-aktie"
+  } ]
+} ]

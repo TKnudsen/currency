@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2143944423668253534,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bekleidung / Textilien / Schuhe",
+    "Description" : "no description",
+    "Name" : "Hennes & Mauritz AB (H & M, H&M)",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/hennes_mauritz-aktie"
+  } ]
+} ]

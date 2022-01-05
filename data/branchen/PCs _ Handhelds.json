@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1441158213534329262,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "PCs / Handhelds",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/branchen/pcs__handhelds"
+  } ]
+} ]

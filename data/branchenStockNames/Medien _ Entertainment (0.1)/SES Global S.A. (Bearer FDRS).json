@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2627148490674609597,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "SES Global S.A. (Bearer FDRS)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/ses_global-aktie"
+  } ]
+} ]

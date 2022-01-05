@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -981881747544676082,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "VOXX International Corp (A)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/voxx_international_a-aktie"
+  } ]
+} ]

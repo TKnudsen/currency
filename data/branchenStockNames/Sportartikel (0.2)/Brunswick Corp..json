@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -3947456832513416033,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Sportartikel",
+    "Description" : "no description",
+    "Name" : "Brunswick Corp.",
+    "Priorization" : 0.23,
+    "URL" : "https://www.finanzen.net/aktien/brunswick-aktie"
+  } ]
+} ]

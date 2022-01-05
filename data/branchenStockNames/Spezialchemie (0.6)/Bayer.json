@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2488968603454004456,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Bayer",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/bayer-aktie"
+  } ]
+} ]

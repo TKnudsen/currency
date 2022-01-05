@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2142468570373197849,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "IT-Beratung Hardware",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/branchen/it_beratung_hardware"
+  } ]
+} ]

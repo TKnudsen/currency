@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6391242594539643036,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Werbung / PR / Marketing",
+    "Priorization" : -0.1,
+    "URL" : "https://www.finanzen.net/branchen/werbung__pr__marketing"
+  } ]
+} ]

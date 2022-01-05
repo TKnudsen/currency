@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3181793322470428178,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "Nikon Corp.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/nikon-aktie"
+  } ]
+} ]

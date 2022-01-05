@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1269424217767293306,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nutzfahrzeuge",
+    "Description" : "no description",
+    "Name" : "Scania AB (A)",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/scania_ab_(a)-aktie"
+  } ]
+} ]

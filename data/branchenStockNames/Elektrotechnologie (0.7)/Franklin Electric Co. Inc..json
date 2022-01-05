@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -446174216390571298,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Franklin Electric Co. Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/franklin_electric-aktie"
+  } ]
+} ]

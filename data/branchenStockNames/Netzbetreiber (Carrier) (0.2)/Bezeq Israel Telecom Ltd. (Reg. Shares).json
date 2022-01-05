@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 611578677557213002,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Bezeq Israel Telecom Ltd. (Reg. Shares)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/bezeq_israel_telecom-aktie"
+  } ]
+} ]

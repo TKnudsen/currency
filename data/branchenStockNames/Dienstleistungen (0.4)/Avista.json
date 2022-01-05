@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4069564286956377608,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Avista",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/avista-aktie"
+  } ]
+} ]

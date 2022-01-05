@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7863269600896365313,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internethandel (B2B, B2C)",
+    "Description" : "no description",
+    "Name" : "Dixons Carphone PLC",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/dixons_carphone-aktie"
+  } ]
+} ]

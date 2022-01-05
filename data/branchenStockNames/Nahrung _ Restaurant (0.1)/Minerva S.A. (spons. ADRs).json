@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4382382702121414796,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Minerva S.A. (spons. ADRs)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/minerva_2-aktie"
+  } ]
+} ]

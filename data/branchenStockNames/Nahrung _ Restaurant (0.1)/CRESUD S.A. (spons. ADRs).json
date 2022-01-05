@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -52946764580135174,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "CRESUD S.A. (spons. ADRs)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/cresud-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2222997008774058456,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Omnicell Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/omnicell-aktie"
+  } ]
+} ]

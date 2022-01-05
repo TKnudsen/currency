@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8476758634283789215,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Companhia de Saneamento Basico do Estado De Sao Paulo - SABESP (spons. ADRs)",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/companhia_de_saneamento_basico_do_estado_de_sao_paulo_-_sabesp_(spons_adrs)-aktie"
+  } ]
+} ]

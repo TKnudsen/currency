@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3316588020418960136,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Personaldienstleister",
+    "Description" : "no description",
+    "Name" : "Hays plc",
+    "Priorization" : 0.34,
+    "URL" : "https://www.finanzen.net/aktien/hays-aktie"
+  } ]
+} ]

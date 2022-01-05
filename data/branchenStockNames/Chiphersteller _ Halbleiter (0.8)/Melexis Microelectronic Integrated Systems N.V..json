@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 520052664007249638,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Melexis Microelectronic Integrated Systems N.V.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/melexis_microelectronic_integrated_systems-aktie"
+  } ]
+} ]

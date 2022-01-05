@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8542151057592969317,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Woodward Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/woodward-aktie"
+  } ]
+} ]

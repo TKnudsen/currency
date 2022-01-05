@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1407309726859299488,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Crane Co.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/crane-aktie"
+  } ]
+} ]

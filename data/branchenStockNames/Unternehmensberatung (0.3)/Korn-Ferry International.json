@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1303242252680260456,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unternehmensberatung",
+    "Description" : "no description",
+    "Name" : "Korn-Ferry International",
+    "Priorization" : 0.33,
+    "URL" : "https://www.finanzen.net/aktien/korn_ferry_international-aktie"
+  } ]
+} ]

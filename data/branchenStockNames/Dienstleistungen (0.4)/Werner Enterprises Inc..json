@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8789724986428636922,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Werner Enterprises Inc.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/werner_enterprises-aktie"
+  } ]
+} ]

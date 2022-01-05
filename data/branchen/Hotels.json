@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2742074369546851571,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Hotels",
+    "Priorization" : -0.5,
+    "URL" : "https://www.finanzen.net/branchen/hotels"
+  } ]
+} ]

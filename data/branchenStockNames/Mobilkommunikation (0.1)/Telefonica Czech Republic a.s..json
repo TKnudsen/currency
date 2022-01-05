@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4473013884448623204,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Telefonica Czech Republic a.s.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/telefonica_czech_republic_1-aktie"
+  } ]
+} ]

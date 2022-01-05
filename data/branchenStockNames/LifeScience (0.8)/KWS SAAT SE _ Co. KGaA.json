@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -696463945057519767,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "LifeScience",
+    "Description" : "no description",
+    "Name" : "KWS SAAT SE & Co. KGaA",
+    "Priorization" : 0.75,
+    "URL" : "https://www.finanzen.net/aktien/kws_saat-aktie"
+  } ]
+} ]

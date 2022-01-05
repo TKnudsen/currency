@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7082373748286851439,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Cerus Corp.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/cerus-aktie"
+  } ]
+} ]

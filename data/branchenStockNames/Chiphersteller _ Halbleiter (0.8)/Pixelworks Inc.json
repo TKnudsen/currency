@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1740874991644413590,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Pixelworks Inc",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/pixelworks-aktie"
+  } ]
+} ]

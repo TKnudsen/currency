@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -658119509823357198,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Compass Minerals International Inc.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/compass_minerals_international-aktie"
+  } ]
+} ]

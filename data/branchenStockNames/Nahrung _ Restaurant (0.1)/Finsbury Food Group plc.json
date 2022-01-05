@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7163783882438622259,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Finsbury Food Group plc",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/finsbury_food_group-aktie"
+  } ]
+} ]

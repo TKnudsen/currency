@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 644209255464362584,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Ingenieurdienstleister",
+    "Description" : "no description",
+    "Name" : "Balfour Beatty plc",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/balfour_beatty-aktie"
+  } ]
+} ]

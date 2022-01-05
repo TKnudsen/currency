@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4206531675456137421,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "Cubic Corp.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/cubic-aktie"
+  } ]
+} ]

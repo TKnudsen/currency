@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1513679640510089553,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "GlaxoSmithKline plc (GSK) (ADRS)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/glaxosmithkline_1-aktie"
+  } ]
+} ]

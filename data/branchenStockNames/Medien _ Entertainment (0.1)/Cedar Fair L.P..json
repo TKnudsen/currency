@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2625263240457015400,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Cedar Fair L.P.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/cedar_fair_lp-aktie"
+  } ]
+} ]

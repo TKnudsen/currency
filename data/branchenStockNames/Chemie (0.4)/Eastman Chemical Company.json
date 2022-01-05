@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2920044199789241089,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Eastman Chemical Company",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/eastman_chemical_company-aktie"
+  } ]
+} ]

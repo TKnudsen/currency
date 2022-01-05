@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4912999461428160364,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Hexcel Corp.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/hexcel-aktie"
+  } ]
+} ]

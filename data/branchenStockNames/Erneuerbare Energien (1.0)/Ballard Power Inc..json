@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4379709153470611284,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Erneuerbare Energien",
+    "Description" : "no description",
+    "Name" : "Ballard Power Inc.",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/ballard_power-aktie"
+  } ]
+} ]

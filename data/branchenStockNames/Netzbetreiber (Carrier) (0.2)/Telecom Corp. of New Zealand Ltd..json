@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5990606752554556487,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Telecom Corp. of New Zealand Ltd.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/telecom-aktie"
+  } ]
+} ]

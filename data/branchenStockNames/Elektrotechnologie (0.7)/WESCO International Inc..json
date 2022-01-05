@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7133631351658078703,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "WESCO International Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/wesco_international-aktie"
+  } ]
+} ]

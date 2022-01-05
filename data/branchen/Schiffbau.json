@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7693751467428293893,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Schiffbau",
+    "Priorization" : -0.75,
+    "URL" : "https://www.finanzen.net/branchen/schiffbau"
+  } ]
+} ]

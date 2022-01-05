@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1261066329029308652,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "LANXESS AG",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/lanxess-aktie"
+  } ]
+} ]

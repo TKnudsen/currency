@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1934279720435461188,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Recycling",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/branchen/recycling"
+  } ]
+} ]

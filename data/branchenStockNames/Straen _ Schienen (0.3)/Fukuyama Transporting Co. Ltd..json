@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 841175004742057858,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "Fukuyama Transporting Co. Ltd.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/fukuyama_transporting-aktie"
+  } ]
+} ]

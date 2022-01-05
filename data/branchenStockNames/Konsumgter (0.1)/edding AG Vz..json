@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 934540441488575905,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "edding AG Vz.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/edding_vz-aktie"
+  } ]
+} ]

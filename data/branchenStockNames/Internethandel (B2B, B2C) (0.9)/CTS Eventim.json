@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2180323818246174897,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internethandel (B2B, B2C)",
+    "Description" : "no description",
+    "Name" : "CTS Eventim",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/eventim-aktie"
+  } ]
+} ]

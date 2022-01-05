@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7936762858187508324,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "PCs / Handhelds",
+    "Description" : "no description",
+    "Name" : "IBM Corp. (International Business Machines)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/ibm-aktie"
+  } ]
+} ]

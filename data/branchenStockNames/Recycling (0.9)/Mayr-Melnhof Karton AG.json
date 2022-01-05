@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4157165751579808018,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "Mayr-Melnhof Karton AG",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/mayr-melnhof_karton-aktie"
+  } ]
+} ]

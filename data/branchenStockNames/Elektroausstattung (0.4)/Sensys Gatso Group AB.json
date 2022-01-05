@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6289057843357395365,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektroausstattung",
+    "Description" : "no description",
+    "Name" : "Sensys Gatso Group AB",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/sensys_gatso_group-aktie"
+  } ]
+} ]

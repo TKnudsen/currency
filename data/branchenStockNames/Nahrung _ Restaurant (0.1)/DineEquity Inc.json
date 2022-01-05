@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5645647358127087003,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "DineEquity Inc",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/dineequity-aktie"
+  } ]
+} ]

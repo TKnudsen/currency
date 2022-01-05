@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7919913747638570590,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Toshiba TEC Corp.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/toshiba_tec-aktie"
+  } ]
+} ]

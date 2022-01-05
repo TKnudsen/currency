@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1415544341074362200,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Mcpherson's Ltd.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/mcphersons-aktie"
+  } ]
+} ]

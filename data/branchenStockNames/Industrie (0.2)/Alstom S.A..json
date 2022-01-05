@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8436799125854637550,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Alstom S.A.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/alstom-aktie"
+  } ]
+} ]

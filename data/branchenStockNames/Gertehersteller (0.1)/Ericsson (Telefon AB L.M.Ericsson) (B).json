@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4304214802597623412,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gertehersteller",
+    "Description" : "no description",
+    "Name" : "Ericsson (Telefon AB L.M.Ericsson) (B)",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/ericsson-aktie"
+  } ]
+} ]

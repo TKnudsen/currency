@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4436970877421514874,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Centerra Gold Inc.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/centerra_gold-aktie"
+  } ]
+} ]

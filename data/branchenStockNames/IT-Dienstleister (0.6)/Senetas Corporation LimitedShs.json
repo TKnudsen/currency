@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6202470090386018870,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Senetas Corporation LimitedShs",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/senetas-aktie"
+  } ]
+} ]

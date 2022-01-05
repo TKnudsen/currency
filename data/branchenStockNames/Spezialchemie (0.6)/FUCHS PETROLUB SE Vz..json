@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2716472812023561958,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "FUCHS PETROLUB SE Vz.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/fuchs_petrolub_vz-aktie"
+  } ]
+} ]

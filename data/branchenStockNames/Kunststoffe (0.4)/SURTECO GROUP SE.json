@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6842928141032436362,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "SURTECO GROUP SE",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/surteco-aktie"
+  } ]
+} ]

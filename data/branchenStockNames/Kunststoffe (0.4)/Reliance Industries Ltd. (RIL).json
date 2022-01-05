@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4291793697547301833,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Reliance Industries Ltd. (RIL)",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/reliance_industries-aktie"
+  } ]
+} ]

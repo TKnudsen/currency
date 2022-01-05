@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5799315336106776097,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "CompuGroup Medical SE & Co. KGaA",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/compugroup_medical-aktie"
+  } ]
+} ]

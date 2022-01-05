@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8549890674867333946,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industriedienstleister",
+    "Description" : "no description",
+    "Name" : "thyssenkrupp AG",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/thyssenkrupp-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6791505570743324310,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "RICOH CO LTD",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/ricoh-aktie"
+  } ]
+} ]

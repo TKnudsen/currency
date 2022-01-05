@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5411948925319847793,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Oracle Corp.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/oracle-aktie"
+  } ]
+} ]

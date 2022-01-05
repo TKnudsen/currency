@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4904350707696785656,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Randstad Holding N.V.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/randstad-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4655187289347746117,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Uponor Oyj",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/uponor-aktie"
+  } ]
+} ]

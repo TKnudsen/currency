@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2509274164487688024,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Erneuerbare Energien",
+    "Description" : "no description",
+    "Name" : "Nordex AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/nordex-aktie"
+  } ]
+} ]

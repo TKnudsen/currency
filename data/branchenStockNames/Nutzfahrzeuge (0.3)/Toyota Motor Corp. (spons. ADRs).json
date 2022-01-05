@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2873812998532158758,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nutzfahrzeuge",
+    "Description" : "no description",
+    "Name" : "Toyota Motor Corp. (spons. ADRs)",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/toyota_motor_1-aktie"
+  } ]
+} ]

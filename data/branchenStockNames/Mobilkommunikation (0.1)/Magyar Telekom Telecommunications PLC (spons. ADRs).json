@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7174208194405738203,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Magyar Telekom Telecommunications PLC (spons. ADRs)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/magyar_telekom_telecommunications-aktie"
+  } ]
+} ]

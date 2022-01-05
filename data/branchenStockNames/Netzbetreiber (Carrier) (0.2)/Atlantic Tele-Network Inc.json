@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4382577744626988732,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Atlantic Tele-Network Inc",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/atlantic_tele-network_1-aktie"
+  } ]
+} ]

@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2145523240450514112,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Supermrkte",
+    "Priorization" : -0.1,
+    "URL" : "https://www.finanzen.net/branchen/supermaerkte"
+  } ]
+} ]

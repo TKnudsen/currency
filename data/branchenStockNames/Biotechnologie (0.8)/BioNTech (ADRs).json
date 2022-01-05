@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1462611373786717257,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "BioNTech (ADRs)",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/biontech-aktie"
+  } ]
+} ]

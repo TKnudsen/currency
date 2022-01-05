@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2904969299510068268,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Server-/ Grorechner (Software)",
+    "Description" : "no description",
+    "Name" : "CPU Softwarehouse AG",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/cpu_softwarehouse-aktie"
+  } ]
+} ]

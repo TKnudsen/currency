@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8727235681851382954,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Advanced Info Service PCL",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/advanced_info_service_pcl-aktie"
+  } ]
+} ]

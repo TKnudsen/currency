@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -667389658712283846,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Agnico-Eagle Mines Ltd.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/agnico-eagle-aktie"
+  } ]
+} ]

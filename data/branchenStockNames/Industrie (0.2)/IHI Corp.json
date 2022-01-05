@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7882467295516563239,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "IHI Corp",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/ihi_1-aktie"
+  } ]
+} ]

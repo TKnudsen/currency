@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8839936071171738273,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "LifeScience",
+    "Description" : "no description",
+    "Name" : "Toagosei Co Ltd.",
+    "Priorization" : 0.75,
+    "URL" : "https://www.finanzen.net/aktien/toagosei-aktie"
+  } ]
+} ]

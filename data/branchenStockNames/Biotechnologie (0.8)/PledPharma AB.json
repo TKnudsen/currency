@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2195759491802439575,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "PledPharma AB",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/pledpharma_ab-aktie"
+  } ]
+} ]

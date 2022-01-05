@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 9007496675771674669,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gertehersteller",
+    "Description" : "no description",
+    "Name" : "Oxford Instruments plc",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/oxford_instruments-aktie"
+  } ]
+} ]

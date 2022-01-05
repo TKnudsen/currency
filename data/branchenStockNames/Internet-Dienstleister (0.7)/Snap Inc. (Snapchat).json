@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 922476153876279530,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Snap Inc. (Snapchat)",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/snapchat-aktie"
+  } ]
+} ]

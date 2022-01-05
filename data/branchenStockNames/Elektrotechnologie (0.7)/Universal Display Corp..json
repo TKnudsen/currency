@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7870281172290039661,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Universal Display Corp.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/universal_display-aktie"
+  } ]
+} ]

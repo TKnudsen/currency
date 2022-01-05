@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7248097343697109471,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "EnBW",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/enbw-aktie"
+  } ]
+} ]

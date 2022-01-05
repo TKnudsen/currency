@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2570301752249014792,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Ormat Technologies Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/ormat_technologies-aktie"
+  } ]
+} ]

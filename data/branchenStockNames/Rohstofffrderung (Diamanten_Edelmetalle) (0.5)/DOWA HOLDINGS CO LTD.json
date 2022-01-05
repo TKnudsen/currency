@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6971159449664209113,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "DOWA HOLDINGS CO LTD",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/dowa_holdings-aktie"
+  } ]
+} ]

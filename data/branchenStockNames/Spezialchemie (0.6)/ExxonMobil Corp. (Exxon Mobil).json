@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5264834493516546659,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "ExxonMobil Corp. (Exxon Mobil)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/exxonmobil-aktie"
+  } ]
+} ]

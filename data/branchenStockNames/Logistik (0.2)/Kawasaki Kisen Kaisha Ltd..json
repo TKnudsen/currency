@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8332318559924664892,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "Kawasaki Kisen Kaisha Ltd.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/kawasaki_kisen_kaisha-aktie"
+  } ]
+} ]

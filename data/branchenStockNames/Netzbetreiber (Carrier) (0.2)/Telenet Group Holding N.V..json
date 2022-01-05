@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6947544443647209601,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Telenet Group Holding N.V.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/telenet_group-aktie"
+  } ]
+} ]

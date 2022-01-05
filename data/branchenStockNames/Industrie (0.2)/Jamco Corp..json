@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 246743398349090006,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Jamco Corp.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/jamco-aktie"
+  } ]
+} ]

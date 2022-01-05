@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4584015704520492168,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "DO & CO",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/doco-aktie"
+  } ]
+} ]

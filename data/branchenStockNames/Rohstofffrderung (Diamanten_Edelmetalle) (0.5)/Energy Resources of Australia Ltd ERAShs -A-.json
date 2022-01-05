@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6343973108899909254,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Energy Resources of Australia Ltd ERAShs -A-",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/energy_resources_of_australia-aktie"
+  } ]
+} ]

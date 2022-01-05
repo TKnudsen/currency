@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3992670320140557713,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "E-Commerce-Software",
+    "Description" : "no description",
+    "Name" : "Artificial Life Inc.",
+    "Priorization" : 0.88,
+    "URL" : "https://www.finanzen.net/aktien/artificial_life-aktie"
+  } ]
+} ]

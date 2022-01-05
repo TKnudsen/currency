@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4102119459964774213,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Rambus Inc.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/rambus-aktie"
+  } ]
+} ]

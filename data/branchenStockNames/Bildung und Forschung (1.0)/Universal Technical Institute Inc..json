@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4154661624096004188,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bildung und Forschung",
+    "Description" : "no description",
+    "Name" : "Universal Technical Institute Inc.",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/universal_technical_institute-aktie"
+  } ]
+} ]

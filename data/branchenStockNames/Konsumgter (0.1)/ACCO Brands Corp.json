@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -3611985729346885455,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "ACCO Brands Corp",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/acco_brands-aktie"
+  } ]
+} ]

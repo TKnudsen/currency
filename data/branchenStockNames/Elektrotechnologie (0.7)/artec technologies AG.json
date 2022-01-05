@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6847480469602245698,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "artec technologies AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/artec_technologies-aktie"
+  } ]
+} ]

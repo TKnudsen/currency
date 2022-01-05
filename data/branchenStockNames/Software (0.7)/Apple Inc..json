@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4236581081879596919,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Apple Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/apple-aktie"
+  } ]
+} ]

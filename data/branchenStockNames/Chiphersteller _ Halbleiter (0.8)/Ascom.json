@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8831431753212424143,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Ascom",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/ascom-aktie"
+  } ]
+} ]

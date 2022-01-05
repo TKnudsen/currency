@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6007999969529782820,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Funtastic LtdShs",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/funtastic-aktie"
+  } ]
+} ]

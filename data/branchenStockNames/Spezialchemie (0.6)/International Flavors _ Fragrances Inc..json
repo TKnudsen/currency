@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 433309095662929299,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "International Flavors & Fragrances Inc.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/international_flavorsfragrances-aktie"
+  } ]
+} ]

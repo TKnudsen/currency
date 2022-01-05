@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 9122529977631863988,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Ebos Group Ltd. (spons. ADRs)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/ebos_group_1-aktie"
+  } ]
+} ]

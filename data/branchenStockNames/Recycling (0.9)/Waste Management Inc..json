@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7021333061111197786,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "Waste Management Inc.",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/waste_management-aktie"
+  } ]
+} ]

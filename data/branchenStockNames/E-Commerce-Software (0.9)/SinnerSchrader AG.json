@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3207443960744623479,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "E-Commerce-Software",
+    "Description" : "no description",
+    "Name" : "SinnerSchrader AG",
+    "Priorization" : 0.88,
+    "URL" : "https://www.finanzen.net/aktien/sinnerschrader-aktie"
+  } ]
+} ]

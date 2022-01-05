@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2444234137228166721,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "AMN Healthcare Services Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/amn_healthcare_services-aktie"
+  } ]
+} ]

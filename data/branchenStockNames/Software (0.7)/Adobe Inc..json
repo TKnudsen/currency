@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6544449990698618225,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Adobe Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/adobe-aktie"
+  } ]
+} ]

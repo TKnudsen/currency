@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5542349555249571491,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Server-/ Grorechner (Software)",
+    "Description" : "no description",
+    "Name" : "Microsoft Corp.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/microsoft-aktie"
+  } ]
+} ]

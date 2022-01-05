@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2484737531782003643,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "TTM Technologies Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/ttm_technologies-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7202629143155929635,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gertehersteller",
+    "Description" : "no description",
+    "Name" : "Astro-Med Inc.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/astro-med-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7523789748696777560,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "PepsiCo Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/pepsico-aktie"
+  } ]
+} ]

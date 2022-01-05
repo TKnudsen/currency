@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2050305961790575124,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Software AG",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/software-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 9114662570772998535,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "HP Inc (ex Hewlett-Packard)",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/hp-aktie"
+  } ]
+} ]

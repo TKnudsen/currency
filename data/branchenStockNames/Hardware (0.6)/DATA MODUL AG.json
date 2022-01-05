@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5411629207829200867,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "DATA MODUL AG",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/data_modul-aktie"
+  } ]
+} ]

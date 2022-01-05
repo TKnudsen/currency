@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4099574761938719530,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "Renewi",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/renewi-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6933830752131364584,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "SLEEPZ AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/sleepz-aktie"
+  } ]
+} ]

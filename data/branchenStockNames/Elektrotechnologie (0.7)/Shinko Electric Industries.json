@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5555987146635995284,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Shinko Electric Industries",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/shinko_electric_industries-aktie"
+  } ]
+} ]

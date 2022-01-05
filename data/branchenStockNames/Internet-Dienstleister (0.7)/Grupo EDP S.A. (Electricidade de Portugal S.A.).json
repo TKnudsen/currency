@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8035202102823073412,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Grupo EDP S.A. (Electricidade de Portugal S.A.)",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/edp_1-aktie"
+  } ]
+} ]

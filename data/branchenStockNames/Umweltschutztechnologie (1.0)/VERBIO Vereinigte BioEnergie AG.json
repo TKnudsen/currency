@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7116058671843678671,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Umweltschutztechnologie",
+    "Description" : "no description",
+    "Name" : "VERBIO Vereinigte BioEnergie AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/verbio-aktie"
+  } ]
+} ]

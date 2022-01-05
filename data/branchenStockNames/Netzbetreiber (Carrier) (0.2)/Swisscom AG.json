@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2787713088856735188,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Swisscom AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/swisscom-aktie"
+  } ]
+} ]

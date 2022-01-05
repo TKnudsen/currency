@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7403233181920850246,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "ICL-Israel Chemicals Ltd. (Reg. Shares)",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/icl-israel_chemicals-aktie"
+  } ]
+} ]

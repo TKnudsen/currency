@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8059454919810949320,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Umweltschutztechnologie",
+    "Description" : "no description",
+    "Name" : "SOLON SE",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/solon-aktie"
+  } ]
+} ]

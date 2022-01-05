@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2099602777433243398,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Luxusgter",
+    "Description" : "no description",
+    "Name" : "Richemont",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/richemont-aktie"
+  } ]
+} ]

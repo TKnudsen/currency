@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3704203021159746401,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "TE Connectivity Ltd.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/te_connectivity-aktie"
+  } ]
+} ]

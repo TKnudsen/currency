@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5915452983177349426,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "Avid Technology Inc.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/avid_technology-aktie"
+  } ]
+} ]

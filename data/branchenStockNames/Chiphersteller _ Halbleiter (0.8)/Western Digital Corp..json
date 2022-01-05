@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2432037409315720139,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Western Digital Corp.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/western_digital-aktie"
+  } ]
+} ]

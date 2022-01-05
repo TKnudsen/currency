@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2323005955931039642,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Learning Tree International Inc.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/learning_tree_international-aktie"
+  } ]
+} ]

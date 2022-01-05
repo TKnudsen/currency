@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2751320540321998280,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Erneuerbare Energien",
+    "Description" : "no description",
+    "Name" : "Companhia Paranaense de Energia S.A. (COPEL)",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/companhia_paranaense_de_energia-aktie"
+  } ]
+} ]

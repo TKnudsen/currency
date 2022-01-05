@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3687623290375496602,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Obic Business Consultants Co. Ltd.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/obic_business_consultants-aktie"
+  } ]
+} ]

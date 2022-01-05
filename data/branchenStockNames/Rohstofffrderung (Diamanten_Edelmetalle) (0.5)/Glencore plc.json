@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7774698820266912315,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Glencore plc",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/glencore-aktie"
+  } ]
+} ]

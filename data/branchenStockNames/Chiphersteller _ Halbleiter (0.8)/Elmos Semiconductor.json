@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2431527237375266534,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Elmos Semiconductor",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/elmos_semiconductor-aktie"
+  } ]
+} ]

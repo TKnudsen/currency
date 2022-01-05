@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6740612748604539703,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Brief- / Paketdienste",
+    "Description" : "no description",
+    "Name" : "PostNL N.V.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/postnl_3-aktie"
+  } ]
+} ]

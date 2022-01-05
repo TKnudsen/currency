@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5019524629308315936,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Stahl- / Metallindustrie",
+    "Priorization" : -0.66,
+    "URL" : "https://www.finanzen.net/branchen/stahl__metallindustrie"
+  } ]
+} ]

@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2564764624338474389,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Rohstofffrderung (Metalle/Kohle)",
+    "Priorization" : -0.5,
+    "URL" : "https://www.finanzen.net/branchen/rohstofffoerderung_metalle_kohle"
+  } ]
+} ]

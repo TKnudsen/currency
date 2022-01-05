@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5071721913009079180,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "BELIMO AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/belimo-aktie"
+  } ]
+} ]

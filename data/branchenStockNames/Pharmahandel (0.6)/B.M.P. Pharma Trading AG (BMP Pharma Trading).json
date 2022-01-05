@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5625220046225621510,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharmahandel",
+    "Description" : "no description",
+    "Name" : "B.M.P. Pharma Trading AG (BMP Pharma Trading)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/bmp_pharma_trading-aktie"
+  } ]
+} ]

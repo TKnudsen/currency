@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7793377594840632422,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "DCC plc",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/dcc-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6325181257956512087,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Gerresheimer AG",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/gerresheimer-aktie"
+  } ]
+} ]

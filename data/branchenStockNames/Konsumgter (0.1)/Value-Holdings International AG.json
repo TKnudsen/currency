@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -861966231133748192,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Value-Holdings International AG",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/value-holdings_international-aktie"
+  } ]
+} ]

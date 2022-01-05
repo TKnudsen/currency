@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8597236781747743084,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "YRC Worldwide Inc.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/yrc_worldwide_1-aktie"
+  } ]
+} ]

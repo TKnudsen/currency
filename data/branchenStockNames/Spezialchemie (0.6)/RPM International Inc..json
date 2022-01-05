@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -362830724587914371,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "RPM International Inc.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/rpm_international-aktie"
+  } ]
+} ]

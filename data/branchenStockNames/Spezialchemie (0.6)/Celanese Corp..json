@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -123483374940900719,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Celanese Corp.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/celanese_1-aktie"
+  } ]
+} ]

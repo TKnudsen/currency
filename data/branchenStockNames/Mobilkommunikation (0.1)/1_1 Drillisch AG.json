@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7669627832331384861,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "1&1 Drillisch AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/drillisch-aktie"
+  } ]
+} ]

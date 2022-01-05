@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 380805332782482466,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Charles River Laboratories International Inc.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/charles_river_laboratories_international-aktie"
+  } ]
+} ]

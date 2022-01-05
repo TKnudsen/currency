@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6065818640238337612,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Automobilzulieferer",
+    "Priorization" : -0.5,
+    "URL" : "https://www.finanzen.net/branchen/automobilzulieferer"
+  } ]
+} ]

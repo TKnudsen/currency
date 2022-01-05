@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2741406779185996479,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Select Harvests Ltd. O.N.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/select_harvests-aktie"
+  } ]
+} ]

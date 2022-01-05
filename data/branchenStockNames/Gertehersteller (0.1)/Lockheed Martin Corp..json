@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4148947788447826936,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gertehersteller",
+    "Description" : "no description",
+    "Name" : "Lockheed Martin Corp.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/lockheed_martin-aktie"
+  } ]
+} ]

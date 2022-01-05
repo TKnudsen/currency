@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3972210556068426960,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Industriedienstleister",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/branchen/industriedienstleister"
+  } ]
+} ]

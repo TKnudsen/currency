@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6128111075191737305,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Sojitz CorpShs",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/sojitz-aktie"
+  } ]
+} ]

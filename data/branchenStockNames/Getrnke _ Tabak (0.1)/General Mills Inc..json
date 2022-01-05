@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6536488654154010566,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "General Mills Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/general_mills-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2761924823217177922,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Allgeier",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/allgeier-aktie"
+  } ]
+} ]

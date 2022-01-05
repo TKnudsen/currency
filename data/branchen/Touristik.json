@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6859459824895352321,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Touristik",
+    "Priorization" : -0.6,
+    "URL" : "https://www.finanzen.net/branchen/touristik"
+  } ]
+} ]

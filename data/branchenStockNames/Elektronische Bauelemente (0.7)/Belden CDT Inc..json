@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5584419727484463673,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektronische Bauelemente",
+    "Description" : "no description",
+    "Name" : "Belden CDT Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/belden_cdt-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4819900230220907454,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "E-Commerce-Software",
+    "Description" : "no description",
+    "Name" : "PCCW Ltd.",
+    "Priorization" : 0.88,
+    "URL" : "https://www.finanzen.net/aktien/pccw-aktie"
+  } ]
+} ]

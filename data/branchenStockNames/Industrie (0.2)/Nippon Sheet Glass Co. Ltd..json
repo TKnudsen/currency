@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4646706708605928825,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Nippon Sheet Glass Co. Ltd.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/nippon_sheet_glass-aktie"
+  } ]
+} ]

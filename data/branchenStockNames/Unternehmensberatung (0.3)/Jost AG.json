@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5395770878366424231,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unternehmensberatung",
+    "Description" : "no description",
+    "Name" : "Jost AG",
+    "Priorization" : 0.33,
+    "URL" : "https://www.finanzen.net/aktien/jost_1-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2295655098006914919,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Asante Gold Corporation",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/asante_gold-aktie"
+  } ]
+} ]

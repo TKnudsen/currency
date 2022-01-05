@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8155977447217867858,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Jack in the Box Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/jack_in_the_box-aktie"
+  } ]
+} ]

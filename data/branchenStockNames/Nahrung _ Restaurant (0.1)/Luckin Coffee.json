@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4056923873561512585,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Luckin Coffee",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/luckin_coffee-aktie"
+  } ]
+} ]

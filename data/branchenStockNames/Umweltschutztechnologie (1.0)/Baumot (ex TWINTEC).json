@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4844379946087698969,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Umweltschutztechnologie",
+    "Description" : "no description",
+    "Name" : "Baumot (ex TWINTEC)",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/baumot-aktie"
+  } ]
+} ]

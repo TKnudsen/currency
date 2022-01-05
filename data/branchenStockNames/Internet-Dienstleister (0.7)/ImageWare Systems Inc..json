@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2353070998367836609,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "ImageWare Systems Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/imageware_systems-aktie"
+  } ]
+} ]

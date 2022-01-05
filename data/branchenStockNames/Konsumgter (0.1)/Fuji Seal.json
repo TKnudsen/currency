@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6032183115538260650,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Fuji Seal",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/fuji_seal-aktie"
+  } ]
+} ]

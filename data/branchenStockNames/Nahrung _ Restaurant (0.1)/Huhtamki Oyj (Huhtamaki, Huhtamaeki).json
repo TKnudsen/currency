@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1719133360662184077,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Huhtamki Oyj (Huhtamaki, Huhtamaeki)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/huhtamaeki-aktie"
+  } ]
+} ]

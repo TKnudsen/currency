@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8899558300663593743,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Erneuerbare Energien",
+    "Description" : "no description",
+    "Name" : "PNE AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/pne-aktie"
+  } ]
+} ]

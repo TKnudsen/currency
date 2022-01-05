@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4202355432094923270,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "Community Health Systems IncShs",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/community_health_systems-aktie"
+  } ]
+} ]

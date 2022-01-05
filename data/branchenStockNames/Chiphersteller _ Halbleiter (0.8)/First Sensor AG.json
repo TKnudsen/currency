@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5666809884985820603,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "First Sensor AG",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/first_sensor-aktie"
+  } ]
+} ]

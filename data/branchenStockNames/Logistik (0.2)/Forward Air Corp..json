@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5807971752406243875,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "Forward Air Corp.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/forward_air-aktie"
+  } ]
+} ]

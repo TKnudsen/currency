@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8276079823221921458,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Nelnet Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/nelnet-aktie"
+  } ]
+} ]

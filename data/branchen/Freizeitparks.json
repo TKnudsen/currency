@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 603616208288864727,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Freizeitparks",
+    "Priorization" : -0.3,
+    "URL" : "https://www.finanzen.net/branchen/freizeitparks"
+  } ]
+} ]

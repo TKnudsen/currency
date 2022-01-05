@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6043997002331850047,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "LifeScience",
+    "Priorization" : 0.75,
+    "URL" : "https://www.finanzen.net/branchen/lifescience"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6911911962594464840,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Brief- / Paketdienste",
+    "Description" : "no description",
+    "Name" : "Deutsche Post AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/deutsche_post-aktie"
+  } ]
+} ]

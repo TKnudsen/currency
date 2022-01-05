@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 518999784822536544,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Capita Plc",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/capita-aktie"
+  } ]
+} ]

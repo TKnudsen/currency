@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5205533304418726453,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medizinische Produkte / Medizintechnik",
+    "Description" : "no description",
+    "Name" : "Sonova AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/sonova-aktie"
+  } ]
+} ]

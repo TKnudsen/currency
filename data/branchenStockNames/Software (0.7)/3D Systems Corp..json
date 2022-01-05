@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1592444148421001883,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "3D Systems Corp.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/3d_systems-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6743402716997367840,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Morgan Advanced Materials PLC",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/morgan_advanced-aktie"
+  } ]
+} ]

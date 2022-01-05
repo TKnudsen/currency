@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6188193178756982167,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Brief- / Paketdienste",
+    "Description" : "no description",
+    "Name" : "FedEx Corp.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/fedex-aktie"
+  } ]
+} ]

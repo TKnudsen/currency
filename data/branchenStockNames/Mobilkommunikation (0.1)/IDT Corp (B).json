@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5269881777873069504,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "IDT Corp (B)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/idt_b_1-aktie"
+  } ]
+} ]

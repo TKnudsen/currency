@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7134827274657271845,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "NGK Insulators Ltd.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/ngk_insulators-aktie"
+  } ]
+} ]

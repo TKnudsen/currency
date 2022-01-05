@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -199776333807476362,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Pongs & Zahn AG",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/pongszahn-aktie"
+  } ]
+} ]

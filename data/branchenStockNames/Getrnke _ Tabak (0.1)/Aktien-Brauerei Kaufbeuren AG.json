@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5943258281712507557,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "Aktien-Brauerei Kaufbeuren AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/aktien-brauerei_kaufbeuren-aktie"
+  } ]
+} ]

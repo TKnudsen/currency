@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2965894675740163202,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Brief- / Paketdienste",
+    "Description" : "no description",
+    "Name" : "Yamato Holdings Co. Ltd.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/yamato-aktie"
+  } ]
+} ]

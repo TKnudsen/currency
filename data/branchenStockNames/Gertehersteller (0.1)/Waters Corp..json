@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6123338678006634936,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gertehersteller",
+    "Description" : "no description",
+    "Name" : "Waters Corp.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/waters-aktie"
+  } ]
+} ]

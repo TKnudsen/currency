@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4390319687495776742,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Erneuerbare Energien",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/branchen/erneuerbare_energien"
+  } ]
+} ]

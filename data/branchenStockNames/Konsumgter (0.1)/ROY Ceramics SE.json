@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5476022313908620600,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "ROY Ceramics SE",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/roy_ceramics-aktie"
+  } ]
+} ]

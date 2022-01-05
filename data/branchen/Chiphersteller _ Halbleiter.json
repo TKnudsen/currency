@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6997461879629816816,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Chiphersteller / Halbleiter",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/branchen/chiphersteller__halbleiter"
+  } ]
+} ]

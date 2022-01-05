@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7086431270285512638,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Kaufhuser",
+    "Priorization" : -0.7,
+    "URL" : "https://www.finanzen.net/branchen/kaufhaeuser"
+  } ]
+} ]

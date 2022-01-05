@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 312608771915398957,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Teva Pharmaceutical Industries Ltd. (spons. ADRs)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/teva_adrs-aktie"
+  } ]
+} ]

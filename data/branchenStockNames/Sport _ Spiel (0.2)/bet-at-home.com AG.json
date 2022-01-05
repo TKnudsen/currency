@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1554086530868500252,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Sport / Spiel",
+    "Description" : "no description",
+    "Name" : "bet-at-home.com AG",
+    "Priorization" : 0.23,
+    "URL" : "https://www.finanzen.net/aktien/bet-at-homecom-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 51258586876180659,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Recticel S.A.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/recticel-aktie"
+  } ]
+} ]

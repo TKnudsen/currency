@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5086917537863299183,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "Sigma Designs Inc.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/sigma_designs-aktie"
+  } ]
+} ]

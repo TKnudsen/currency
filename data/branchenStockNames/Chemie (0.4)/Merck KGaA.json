@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 607092481650108484,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Merck KGaA",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/merck-aktie"
+  } ]
+} ]

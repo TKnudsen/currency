@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -737626782060261929,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Volt Information Sciences Inc.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/volt_information_sciences-aktie"
+  } ]
+} ]

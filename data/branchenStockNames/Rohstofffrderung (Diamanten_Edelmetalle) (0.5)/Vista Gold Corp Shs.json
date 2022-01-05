@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 529665503011473332,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Vista Gold Corp Shs",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/vista_gold_1-aktie"
+  } ]
+} ]

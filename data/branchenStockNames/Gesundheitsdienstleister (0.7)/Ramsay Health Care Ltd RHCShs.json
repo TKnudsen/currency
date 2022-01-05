@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7088536598202563899,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "Ramsay Health Care Ltd RHCShs",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/ramsay_health_care_1-aktie"
+  } ]
+} ]

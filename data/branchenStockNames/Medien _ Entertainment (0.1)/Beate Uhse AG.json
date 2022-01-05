@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5485801075663315489,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Beate Uhse AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/beate_uhse-aktie"
+  } ]
+} ]

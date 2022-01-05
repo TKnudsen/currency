@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4758982088685321262,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Gesundheitsdienstleister",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/branchen/gesundheitsdienstleister"
+  } ]
+} ]

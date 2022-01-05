@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5180039234185555998,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "Kulmbacher Brauerei AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/kulmbacher_brauerei-aktie"
+  } ]
+} ]

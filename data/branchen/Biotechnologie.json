@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2298920146199919131,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Biotechnologie",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/branchen/biotechnologie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5180654419890201595,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "Canadian National Railway Co.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/canadian_national_railway-aktie"
+  } ]
+} ]

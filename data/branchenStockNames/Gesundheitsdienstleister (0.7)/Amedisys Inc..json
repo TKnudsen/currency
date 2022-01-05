@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -611514330121663052,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "Amedisys Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/amedisys-aktie"
+  } ]
+} ]

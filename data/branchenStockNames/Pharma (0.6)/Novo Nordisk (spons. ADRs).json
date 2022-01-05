@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2997268070795447863,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Novo Nordisk (spons. ADRs)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/novo_nordisk_adrs-aktie"
+  } ]
+} ]

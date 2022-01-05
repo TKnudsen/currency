@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7717682026482437889,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Ingenieurdienstleister",
+    "Description" : "no description",
+    "Name" : "Richardson Electronics Ltd.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/richardson_electronics-aktie"
+  } ]
+} ]

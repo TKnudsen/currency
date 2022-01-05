@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3017200868297224213,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "11880 Solutions AG",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/11880_solutions-aktie"
+  } ]
+} ]

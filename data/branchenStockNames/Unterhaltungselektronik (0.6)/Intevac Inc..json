@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7790519667057296891,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "Intevac Inc.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/intevac-aktie"
+  } ]
+} ]

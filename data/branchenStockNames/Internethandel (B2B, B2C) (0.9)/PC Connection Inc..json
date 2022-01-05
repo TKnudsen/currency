@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5839871293447059198,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internethandel (B2B, B2C)",
+    "Description" : "no description",
+    "Name" : "PC Connection Inc.",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/pc_connection-aktie"
+  } ]
+} ]

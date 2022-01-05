@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2570693045686251779,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "China National Chemical Engineering Co Ltd (A) (ChemChina)",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/chemchina-aktie"
+  } ]
+} ]

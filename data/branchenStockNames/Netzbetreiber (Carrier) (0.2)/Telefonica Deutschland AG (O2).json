@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -183694694903204150,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Telefonica Deutschland AG (O2)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/telefonica_deutschland-aktie"
+  } ]
+} ]

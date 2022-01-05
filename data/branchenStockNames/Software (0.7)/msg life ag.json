@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8429719341953859355,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "msg life ag",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/msg_life-aktie"
+  } ]
+} ]

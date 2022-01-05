@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7606080169132855937,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "Khne + Nagel International AG (KN)",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/kuehnenagel_international-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3246207859914482667,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Suez Cement Co. S.A.E.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/suez_cement-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 917526690291315947,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "SKW Stahl-Metallurgie Holding AG",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/skw_stahl-metallurgie-aktie"
+  } ]
+} ]

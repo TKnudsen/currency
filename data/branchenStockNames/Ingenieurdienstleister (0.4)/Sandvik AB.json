@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7551327595282137198,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Ingenieurdienstleister",
+    "Description" : "no description",
+    "Name" : "Sandvik AB",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/sandvik-aktie"
+  } ]
+} ]

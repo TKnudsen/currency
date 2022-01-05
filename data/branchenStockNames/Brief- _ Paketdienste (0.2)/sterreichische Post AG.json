@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1141221809678122169,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Brief- / Paketdienste",
+    "Description" : "no description",
+    "Name" : "sterreichische Post AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/oesterreichische_post-aktie"
+  } ]
+} ]

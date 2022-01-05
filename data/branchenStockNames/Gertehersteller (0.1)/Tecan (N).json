@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6601264520566055502,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gertehersteller",
+    "Description" : "no description",
+    "Name" : "Tecan (N)",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/tecan-aktie"
+  } ]
+} ]

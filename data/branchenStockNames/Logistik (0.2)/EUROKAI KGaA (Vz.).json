@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5828440726865025294,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "EUROKAI KGaA (Vz.)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/eurokai_vz-aktie"
+  } ]
+} ]

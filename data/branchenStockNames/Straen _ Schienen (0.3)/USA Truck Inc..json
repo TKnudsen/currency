@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 9178030813755486011,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "USA Truck Inc.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/usa_truck-aktie"
+  } ]
+} ]

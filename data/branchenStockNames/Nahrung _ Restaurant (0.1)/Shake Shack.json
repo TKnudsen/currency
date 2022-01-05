@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1864517545743867723,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Shake Shack",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/shake-shack-aktie"
+  } ]
+} ]

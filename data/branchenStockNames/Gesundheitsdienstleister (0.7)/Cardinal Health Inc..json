@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8001415162521755950,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "Cardinal Health Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/cardinal_health-aktie"
+  } ]
+} ]

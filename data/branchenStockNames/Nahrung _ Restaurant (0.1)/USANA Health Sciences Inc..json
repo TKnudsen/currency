@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1588527700669895023,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "USANA Health Sciences Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/usana_health_sciences-aktie"
+  } ]
+} ]

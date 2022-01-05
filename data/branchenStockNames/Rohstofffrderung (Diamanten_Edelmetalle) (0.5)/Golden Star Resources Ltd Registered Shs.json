@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6729562577685972251,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Golden Star Resources Ltd Registered Shs",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/golden_star_resources_1-aktie"
+  } ]
+} ]

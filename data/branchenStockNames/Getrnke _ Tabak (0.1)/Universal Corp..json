@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4203228330834433015,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "Universal Corp.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/universal-aktie"
+  } ]
+} ]

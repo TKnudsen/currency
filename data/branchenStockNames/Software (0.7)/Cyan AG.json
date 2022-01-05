@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7159361931223590879,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Cyan AG",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/cyan-aktie"
+  } ]
+} ]

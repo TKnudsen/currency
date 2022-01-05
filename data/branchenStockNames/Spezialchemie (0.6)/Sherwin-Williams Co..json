@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8467745736960128896,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Sherwin-Williams Co.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/sherwin-williams-aktie"
+  } ]
+} ]

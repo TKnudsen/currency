@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8977460410836243693,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internethandel (B2B, B2C)",
+    "Description" : "no description",
+    "Name" : "ASOS plc",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/asos-aktie"
+  } ]
+} ]

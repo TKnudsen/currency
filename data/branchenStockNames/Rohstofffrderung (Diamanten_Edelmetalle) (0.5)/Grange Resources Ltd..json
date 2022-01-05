@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5183849897599880680,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Grange Resources Ltd.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/grange_resources-aktie"
+  } ]
+} ]

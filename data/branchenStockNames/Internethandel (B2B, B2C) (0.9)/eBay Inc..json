@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6039591802357721346,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internethandel (B2B, B2C)",
+    "Description" : "no description",
+    "Name" : "eBay Inc.",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/ebay-aktie"
+  } ]
+} ]

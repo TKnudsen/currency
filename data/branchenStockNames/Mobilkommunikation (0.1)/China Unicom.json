@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2772601491096943580,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "China Unicom",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/china_unicom-aktie"
+  } ]
+} ]

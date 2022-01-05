@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4679418855910304542,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Informationstechnologie",
+    "Description" : "no description",
+    "Name" : "Cegedim S.A.",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/aktien/cegedim-aktie"
+  } ]
+} ]

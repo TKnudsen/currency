@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1965944888627202924,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Airbus SE (ex EADS)",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/airbus-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1100495865540648603,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Ingenieurdienstleister",
+    "Description" : "no description",
+    "Name" : "Bilfinger SE",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/bilfinger-aktie"
+  } ]
+} ]

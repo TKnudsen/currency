@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 240610025485053022,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Dai Nippon Printing Co. Ltd. (DNP)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/dai_nippon_printing-aktie"
+  } ]
+} ]

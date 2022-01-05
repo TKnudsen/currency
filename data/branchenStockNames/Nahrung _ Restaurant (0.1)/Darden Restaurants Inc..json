@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6020754974729443105,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Darden Restaurants Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/darden_restaurants-aktie"
+  } ]
+} ]

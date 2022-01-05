@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7428162346999994471,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Wipro Ltd. (Spons. ADRs)",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/wipro-aktie"
+  } ]
+} ]

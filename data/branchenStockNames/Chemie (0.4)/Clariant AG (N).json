@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5927718177983973161,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Clariant AG (N)",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/clariant-aktie"
+  } ]
+} ]

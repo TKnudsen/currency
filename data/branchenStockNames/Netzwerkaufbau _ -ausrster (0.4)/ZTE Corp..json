@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8325497411654422533,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzwerkaufbau / -ausrster",
+    "Description" : "no description",
+    "Name" : "ZTE Corp.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/zte-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1704838314565059718,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Erneuerbare Energien",
+    "Description" : "no description",
+    "Name" : "First Solar Inc",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/first_solar-aktie"
+  } ]
+} ]

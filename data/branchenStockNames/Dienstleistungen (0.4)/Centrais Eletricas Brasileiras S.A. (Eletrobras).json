@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7035279388214209295,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Centrais Eletricas Brasileiras S.A. (Eletrobras)",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/centrais_eletricas_brasileiras-aktie"
+  } ]
+} ]

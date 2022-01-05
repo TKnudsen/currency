@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6566186131906960361,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rechte",
+    "Description" : "no description",
+    "Name" : "AT&T Inc. (AT & T Inc.)",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/at_t-aktie"
+  } ]
+} ]

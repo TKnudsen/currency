@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1067679860953958057,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Fresenius Medical Care AG & Co. KGaA (FMC) (ADRS)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/fresenius_medical_care_2-aktie"
+  } ]
+} ]

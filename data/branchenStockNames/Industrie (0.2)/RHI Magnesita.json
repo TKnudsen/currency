@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1634721466868479594,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "RHI Magnesita",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/rhi_magnesita-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2878864299272826939,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "Schloss Wachenheim AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/schloss_wachenheim-aktie"
+  } ]
+} ]

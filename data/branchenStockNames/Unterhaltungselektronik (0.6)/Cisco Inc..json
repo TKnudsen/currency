@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8229285998325775329,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "Cisco Inc.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/cisco-aktie"
+  } ]
+} ]

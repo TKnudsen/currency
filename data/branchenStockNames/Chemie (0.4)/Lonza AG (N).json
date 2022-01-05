@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5805875403901866095,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Lonza AG (N)",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/lonza-aktie"
+  } ]
+} ]

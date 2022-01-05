@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 30353565417300504,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Cromwell Property Group",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/cromwell_property_group-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -818273532604628528,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Verallia Deutschland AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/verallia_deutschland-aktie"
+  } ]
+} ]

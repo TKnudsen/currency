@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 560344958701277227,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Heron Resources Ltd.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/heron_resources-aktie"
+  } ]
+} ]

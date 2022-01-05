@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1809563804596210648,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Regeneron Pharmaceuticals Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/regeneron-aktie"
+  } ]
+} ]

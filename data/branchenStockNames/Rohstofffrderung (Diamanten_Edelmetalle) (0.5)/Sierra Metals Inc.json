@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7156711278539864058,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Sierra Metals Inc",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/sierra_metals-aktie"
+  } ]
+} ]

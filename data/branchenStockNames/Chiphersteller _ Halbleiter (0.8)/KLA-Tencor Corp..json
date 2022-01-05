@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6688603701273151953,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "KLA-Tencor Corp.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/kla-tencor-aktie"
+  } ]
+} ]

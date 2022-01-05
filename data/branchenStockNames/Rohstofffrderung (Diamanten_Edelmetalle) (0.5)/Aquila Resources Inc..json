@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -939973949975602206,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Aquila Resources Inc.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/aquila_resources-aktie"
+  } ]
+} ]

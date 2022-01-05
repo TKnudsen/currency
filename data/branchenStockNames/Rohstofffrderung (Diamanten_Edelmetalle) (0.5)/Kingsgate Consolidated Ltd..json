@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4238729208605244043,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Kingsgate Consolidated Ltd.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/kingsgate-aktie"
+  } ]
+} ]

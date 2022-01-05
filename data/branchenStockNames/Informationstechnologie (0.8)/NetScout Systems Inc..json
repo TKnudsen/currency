@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -9112285384977023481,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Informationstechnologie",
+    "Description" : "no description",
+    "Name" : "NetScout Systems Inc.",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/aktien/netscout_systems-aktie"
+  } ]
+} ]

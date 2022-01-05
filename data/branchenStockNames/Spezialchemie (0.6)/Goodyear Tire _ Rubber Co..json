@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5735573626253152931,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Goodyear Tire & Rubber Co.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/goodyear_tirerubber-aktie"
+  } ]
+} ]

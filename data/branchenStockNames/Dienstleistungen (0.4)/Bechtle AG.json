@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8243279051060819831,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Bechtle AG",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/bechtle-aktie"
+  } ]
+} ]

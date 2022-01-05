@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8310342810173220318,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Bekleidung / Textilien / Schuhe",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/branchen/bekleidung__textilien__schuhe"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4960082317032033446,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Venture Corp. Ltd.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/venture-aktie"
+  } ]
+} ]

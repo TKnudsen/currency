@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6779647281460805326,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Constantin AG (Constantin Medien)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/constantin-aktie"
+  } ]
+} ]

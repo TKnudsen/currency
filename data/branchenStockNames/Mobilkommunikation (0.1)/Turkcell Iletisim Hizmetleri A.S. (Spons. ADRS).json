@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7453656536137043784,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Turkcell Iletisim Hizmetleri A.S. (Spons. ADRS)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/turkcell_iletisim_hizmetleri-aktie"
+  } ]
+} ]

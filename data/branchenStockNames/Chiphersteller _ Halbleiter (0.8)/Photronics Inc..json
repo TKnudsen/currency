@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -3184511975850033537,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Photronics Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/photronics-aktie"
+  } ]
+} ]

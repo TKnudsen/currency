@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2928811295651459577,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Taiwan Semiconductor Manufacturing Co. Ltd. (TSMC) (Spons. ADRs)",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/taiwan_semiconductor_manufacturing-aktie"
+  } ]
+} ]

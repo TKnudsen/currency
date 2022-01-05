@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6771567727261779954,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Valora AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/valora-aktie"
+  } ]
+} ]

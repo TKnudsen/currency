@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8546867421807188680,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Standard-Software (PC)",
+    "Description" : "no description",
+    "Name" : "REALTECH AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/realtech-aktie"
+  } ]
+} ]

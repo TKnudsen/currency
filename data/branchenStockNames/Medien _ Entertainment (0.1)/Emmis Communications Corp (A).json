@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4914793944983953846,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Emmis Communications Corp (A)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/emmis_communications_a_1-aktie"
+  } ]
+} ]

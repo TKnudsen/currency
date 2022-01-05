@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4497975511691666951,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Tyler Technologies Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/tyler_technologies-aktie"
+  } ]
+} ]

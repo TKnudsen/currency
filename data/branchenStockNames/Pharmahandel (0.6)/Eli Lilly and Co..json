@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6700909240293821647,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharmahandel",
+    "Description" : "no description",
+    "Name" : "Eli Lilly and Co.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/eli_lilly-aktie"
+  } ]
+} ]

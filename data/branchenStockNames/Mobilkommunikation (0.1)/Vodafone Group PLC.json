@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -319464647356770301,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Vodafone Group PLC",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/vodafone-aktie"
+  } ]
+} ]

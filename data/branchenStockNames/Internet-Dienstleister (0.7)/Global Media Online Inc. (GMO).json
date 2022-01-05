@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -596640103557545264,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Global Media Online Inc. (GMO)",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/global_media_online-aktie"
+  } ]
+} ]

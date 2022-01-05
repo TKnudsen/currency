@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2686391349685940177,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "BHS tabletop AG",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/bhs_tabletop-aktie"
+  } ]
+} ]

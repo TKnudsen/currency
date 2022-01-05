@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2999683630990105351,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzwerkaufbau / -ausrster",
+    "Description" : "no description",
+    "Name" : "Samsung ADRs",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/samsung_adrs-aktie"
+  } ]
+} ]

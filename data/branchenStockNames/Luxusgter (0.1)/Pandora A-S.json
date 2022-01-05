@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8332041626859515519,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Luxusgter",
+    "Description" : "no description",
+    "Name" : "Pandora A-S",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/pandora-aktie"
+  } ]
+} ]

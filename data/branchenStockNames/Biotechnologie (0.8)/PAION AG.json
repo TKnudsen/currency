@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -538536180637623735,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "PAION AG",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/paion-aktie"
+  } ]
+} ]

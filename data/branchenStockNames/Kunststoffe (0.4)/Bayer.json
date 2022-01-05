@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7022068218546874033,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Bayer",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/bayer-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7648734492870358554,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Valmont Industries Inc.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/valmont_industries-aktie"
+  } ]
+} ]

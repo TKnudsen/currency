@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1445300783937821926,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Nippon Yusen K.K. (NYK line)",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/nippon_yusen_kk_(nyk_line)-aktie"
+  } ]
+} ]

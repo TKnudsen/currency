@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4139110887008345788,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "LifeScience",
+    "Description" : "no description",
+    "Name" : "Landec Corp.",
+    "Priorization" : 0.75,
+    "URL" : "https://www.finanzen.net/aktien/landec-aktie"
+  } ]
+} ]

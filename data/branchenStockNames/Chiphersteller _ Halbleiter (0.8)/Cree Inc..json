@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7554701331585620939,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Cree Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/cree-aktie"
+  } ]
+} ]

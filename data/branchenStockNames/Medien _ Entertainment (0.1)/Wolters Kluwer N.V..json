@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2828056764216701687,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Wolters Kluwer N.V.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/wolters_kluwer-aktie"
+  } ]
+} ]

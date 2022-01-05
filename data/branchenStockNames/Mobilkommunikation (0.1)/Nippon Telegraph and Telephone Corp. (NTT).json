@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4350569451279254234,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Nippon Telegraph and Telephone Corp. (NTT)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/nippon_telegraph_and_telephone-aktie"
+  } ]
+} ]

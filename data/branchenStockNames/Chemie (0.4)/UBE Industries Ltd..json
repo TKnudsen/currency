@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8907153481377934205,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "UBE Industries Ltd.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/ube_industries-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -9001685565536602896,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Ubisoft Entertainment S.A.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/ubisoft_entertainment-aktie"
+  } ]
+} ]

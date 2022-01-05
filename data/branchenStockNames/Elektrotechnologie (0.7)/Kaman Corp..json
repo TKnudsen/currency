@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7223708706733511507,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Kaman Corp.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/kaman-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -602519263304585534,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "RATIONAL AG",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/rational-aktie"
+  } ]
+} ]

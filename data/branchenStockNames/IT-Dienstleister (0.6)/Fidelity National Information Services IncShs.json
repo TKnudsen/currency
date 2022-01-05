@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8987756410440256752,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Fidelity National Information Services IncShs",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/fidelity_national_information_services-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6318538763588157433,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Activision Blizzard Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/activision_blizzard-aktie"
+  } ]
+} ]

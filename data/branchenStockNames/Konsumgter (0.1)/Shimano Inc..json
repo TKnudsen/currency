@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8826549355732761560,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Shimano Inc.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/shimano-aktie"
+  } ]
+} ]

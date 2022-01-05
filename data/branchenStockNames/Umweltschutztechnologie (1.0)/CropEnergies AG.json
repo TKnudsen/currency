@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1073226456782872698,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Umweltschutztechnologie",
+    "Description" : "no description",
+    "Name" : "CropEnergies AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/cropenergies-aktie"
+  } ]
+} ]

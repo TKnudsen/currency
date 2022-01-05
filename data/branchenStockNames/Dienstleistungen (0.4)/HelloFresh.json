@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1771869220106366981,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "HelloFresh",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/hellofresh-aktie"
+  } ]
+} ]

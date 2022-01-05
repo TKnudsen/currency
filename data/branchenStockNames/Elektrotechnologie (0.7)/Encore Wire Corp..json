@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -672086348084046710,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Encore Wire Corp.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/encore_wire-aktie"
+  } ]
+} ]

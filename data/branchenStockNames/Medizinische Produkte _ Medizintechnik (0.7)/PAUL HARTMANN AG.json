@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -550036003960087762,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medizinische Produkte / Medizintechnik",
+    "Description" : "no description",
+    "Name" : "PAUL HARTMANN AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/paul_hartmann-aktie"
+  } ]
+} ]

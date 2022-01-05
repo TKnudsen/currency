@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1061748524165685759,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mbel / Einrichtung / Haushaltsgerte",
+    "Description" : "no description",
+    "Name" : "Kirkland's Inc.",
+    "Priorization" : 0.15,
+    "URL" : "https://www.finanzen.net/aktien/kirklands-aktie"
+  } ]
+} ]

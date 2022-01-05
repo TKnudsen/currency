@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -9030050765169890613,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unternehmensberatung",
+    "Description" : "no description",
+    "Name" : "Ordina N.V.",
+    "Priorization" : 0.33,
+    "URL" : "https://www.finanzen.net/aktien/ordina-aktie"
+  } ]
+} ]

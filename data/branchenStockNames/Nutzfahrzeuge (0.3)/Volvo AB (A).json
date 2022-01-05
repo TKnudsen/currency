@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8774831739262539005,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nutzfahrzeuge",
+    "Description" : "no description",
+    "Name" : "Volvo AB (A)",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/volvo_a-aktie"
+  } ]
+} ]

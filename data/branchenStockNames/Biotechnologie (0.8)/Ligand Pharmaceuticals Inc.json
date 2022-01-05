@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4182450682496774997,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Ligand Pharmaceuticals Inc",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/ligand_pharmaceuticals-aktie"
+  } ]
+} ]

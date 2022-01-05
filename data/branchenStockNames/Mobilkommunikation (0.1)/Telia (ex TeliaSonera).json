@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5816913342384290936,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Telia (ex TeliaSonera)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/telia-aktie"
+  } ]
+} ]

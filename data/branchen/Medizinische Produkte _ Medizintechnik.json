@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1883695229201393455,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Medizinische Produkte / Medizintechnik",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/branchen/medizinische_produkte__medizintechnik"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1839446655696176997,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Interserve PLCShs",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/interserve-aktie"
+  } ]
+} ]

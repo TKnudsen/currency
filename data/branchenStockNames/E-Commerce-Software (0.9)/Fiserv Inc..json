@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5915391399231377310,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "E-Commerce-Software",
+    "Description" : "no description",
+    "Name" : "Fiserv Inc.",
+    "Priorization" : 0.88,
+    "URL" : "https://www.finanzen.net/aktien/fiserv-aktie"
+  } ]
+} ]

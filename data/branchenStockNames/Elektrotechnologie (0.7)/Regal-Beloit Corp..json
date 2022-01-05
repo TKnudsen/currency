@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8023173281815815087,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Regal-Beloit Corp.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/regal-beloit-aktie"
+  } ]
+} ]

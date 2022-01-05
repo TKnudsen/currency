@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1962684141998657844,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "Logitech S.A.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/logitech-aktie"
+  } ]
+} ]

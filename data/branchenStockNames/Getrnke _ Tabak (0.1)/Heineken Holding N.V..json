@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8895280116709901466,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "Heineken Holding N.V.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/heineken_1-aktie"
+  } ]
+} ]

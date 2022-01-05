@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5999444702236416455,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Tootsie Roll Industries Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/tootsie_roll_industries-aktie"
+  } ]
+} ]

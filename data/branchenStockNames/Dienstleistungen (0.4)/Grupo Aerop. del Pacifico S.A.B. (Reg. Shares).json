@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2295690595079974900,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Grupo Aerop. del Pacifico S.A.B. (Reg. Shares)",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/grupo_aerop_del_pacifico-aktie"
+  } ]
+} ]

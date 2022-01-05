@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 452020358206090438,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Rent-a-Center Inc.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/rent-a-center-aktie"
+  } ]
+} ]

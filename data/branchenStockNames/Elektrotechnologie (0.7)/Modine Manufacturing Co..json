@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4186952453238286074,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Modine Manufacturing Co.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/modine_manufacturing-aktie"
+  } ]
+} ]

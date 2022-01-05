@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -3766907882795846235,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Interplay Entertainment Corp.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/interplay_entertainment-aktie"
+  } ]
+} ]

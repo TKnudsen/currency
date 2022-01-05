@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5890935184560718715,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Holzindustrie / Holzverarbeitung",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/branchen/holzindustrie__holzverarbeitung"
+  } ]
+} ]

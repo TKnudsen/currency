@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 9144070313653087898,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Perseus Ltd",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/perseus-aktie"
+  } ]
+} ]

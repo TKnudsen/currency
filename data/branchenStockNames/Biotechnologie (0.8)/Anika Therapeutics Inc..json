@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6417242648107564606,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Anika Therapeutics Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/anika_therapeutics-aktie"
+  } ]
+} ]

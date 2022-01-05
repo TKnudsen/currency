@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2830808899632649289,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Roche AG (Genussschein)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/roche-aktie"
+  } ]
+} ]

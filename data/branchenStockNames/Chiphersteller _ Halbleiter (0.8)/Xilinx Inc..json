@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5322142580043023049,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Xilinx Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/xilinx-aktie"
+  } ]
+} ]

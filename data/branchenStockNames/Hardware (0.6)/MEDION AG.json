@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1945849880271717143,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "MEDION AG",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/medion-aktie"
+  } ]
+} ]

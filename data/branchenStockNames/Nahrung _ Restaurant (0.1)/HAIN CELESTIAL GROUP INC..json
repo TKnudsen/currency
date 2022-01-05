@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5728835766899272252,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "HAIN CELESTIAL GROUP INC.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/hain_celestial_group-aktie"
+  } ]
+} ]

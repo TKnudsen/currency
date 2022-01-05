@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 9159842257197032651,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nutzfahrzeuge",
+    "Description" : "no description",
+    "Name" : "Toyota Motor Corp.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/toyota-aktie"
+  } ]
+} ]

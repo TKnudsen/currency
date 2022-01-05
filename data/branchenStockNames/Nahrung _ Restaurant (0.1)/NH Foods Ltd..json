@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5061788125484552764,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "NH Foods Ltd.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/nh_foods-aktie"
+  } ]
+} ]

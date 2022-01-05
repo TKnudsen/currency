@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2450905875676544999,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Tessenderlo Chemie S.A.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/tessenderlo_chemie-aktie"
+  } ]
+} ]

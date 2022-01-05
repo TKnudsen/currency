@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6881416812063425725,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "Panasonic Corp  (spons. ADRs)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/panasonic_1-aktie"
+  } ]
+} ]

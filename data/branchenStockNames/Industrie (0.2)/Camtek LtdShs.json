@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 708171883439766394,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Camtek LtdShs",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/camtek_1-aktie"
+  } ]
+} ]

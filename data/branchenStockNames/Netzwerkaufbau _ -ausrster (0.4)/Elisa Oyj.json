@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7108591327627165183,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzwerkaufbau / -ausrster",
+    "Description" : "no description",
+    "Name" : "Elisa Oyj",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/elisa-aktie"
+  } ]
+} ]

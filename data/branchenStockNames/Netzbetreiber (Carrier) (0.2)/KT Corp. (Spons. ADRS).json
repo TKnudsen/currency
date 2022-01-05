@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6009506433252586622,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "KT Corp. (Spons. ADRS)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/kt-aktie"
+  } ]
+} ]

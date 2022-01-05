@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -104118990773197007,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Reckon LimitedShs",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/reckon-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7453173509063441118,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "SIMONA AG",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/simona-aktie"
+  } ]
+} ]

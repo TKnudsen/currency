@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6160446591296256407,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Granite City Food & Brewery Ltd",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/granite_city_foodbrewery-aktie"
+  } ]
+} ]

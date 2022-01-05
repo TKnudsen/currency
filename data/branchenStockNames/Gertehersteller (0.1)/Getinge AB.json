@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6582044062480573736,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gertehersteller",
+    "Description" : "no description",
+    "Name" : "Getinge AB",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/getinge-aktie"
+  } ]
+} ]

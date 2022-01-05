@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6690980066177029654,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Cooper Tire & Rubber Co.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/cooper_tirerubber-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4761425423278062287,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Skyworks Solutions Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/skyworks_solutions-aktie"
+  } ]
+} ]

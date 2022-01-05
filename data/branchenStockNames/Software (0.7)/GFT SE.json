@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5492436561970058797,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "GFT SE",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/gft-aktie"
+  } ]
+} ]

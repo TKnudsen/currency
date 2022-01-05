@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 520313259428186272,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Starbucks Corp.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/starbucks-aktie"
+  } ]
+} ]

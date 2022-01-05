@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3126523732353461110,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "Coca-Cola Femsa S.A. de C.V.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/coca-cola_femsa-aktie"
+  } ]
+} ]

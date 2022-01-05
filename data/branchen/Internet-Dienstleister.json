@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4854495114094501870,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Internet-Dienstleister",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/branchen/internet_dienstleister"
+  } ]
+} ]

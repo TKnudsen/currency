@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2090526662239785727,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Prime Media Group LtdShs",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/prime_media_group-aktie"
+  } ]
+} ]

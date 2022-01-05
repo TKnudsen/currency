@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1281387944628291499,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Kellogg Co.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/kellogg-aktie"
+  } ]
+} ]

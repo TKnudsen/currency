@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6025528272839224233,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medizinische Produkte / Medizintechnik",
+    "Description" : "no description",
+    "Name" : "Eckert & Ziegler Strahlen- und Medizintechnik AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/eckertziegler_strahlen-_und_medizintechnik-aktie"
+  } ]
+} ]

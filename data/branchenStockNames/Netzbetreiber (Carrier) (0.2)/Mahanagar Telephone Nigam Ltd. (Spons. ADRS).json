@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8087017660607226852,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Mahanagar Telephone Nigam Ltd. (Spons. ADRS)",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/mahanagar_telephone_nigam-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -9127737509867723382,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Intertek plc",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/intertek-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6999017753527522511,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "K+S AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/k+s-aktie"
+  } ]
+} ]

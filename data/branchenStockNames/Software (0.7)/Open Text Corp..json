@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4094525036540050951,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Open Text Corp.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/open_text-aktie"
+  } ]
+} ]

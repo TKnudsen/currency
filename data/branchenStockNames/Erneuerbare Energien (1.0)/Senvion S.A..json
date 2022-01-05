@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7166772239297602235,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Erneuerbare Energien",
+    "Description" : "no description",
+    "Name" : "Senvion S.A.",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/senvion-aktie"
+  } ]
+} ]

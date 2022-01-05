@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2301349471810177807,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Stanley Black & Decker Inc",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/stanley_blackdecker-aktie"
+  } ]
+} ]

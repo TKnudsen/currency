@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1230740204755711415,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "Engie (ex GDF Suez)",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/engie-aktie"
+  } ]
+} ]

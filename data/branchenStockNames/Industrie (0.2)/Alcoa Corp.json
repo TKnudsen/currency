@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2880651338245041864,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Alcoa Corp",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/alcoa-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4635754851898595408,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "C.T.S Corp. (CTS Corp)",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/cts-aktie"
+  } ]
+} ]

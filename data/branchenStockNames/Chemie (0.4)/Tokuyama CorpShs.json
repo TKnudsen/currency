@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8925953118343370631,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Tokuyama CorpShs",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/tokuyama-aktie"
+  } ]
+} ]

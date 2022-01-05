@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5245528543428562045,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Elanix Biotechnologies AG",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/elanix_biotechnologies-aktie"
+  } ]
+} ]

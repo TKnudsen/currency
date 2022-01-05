@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5024371059137100476,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "TXT e-solutions SPAAz.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/txt_e-solutions_spaaz-aktie"
+  } ]
+} ]

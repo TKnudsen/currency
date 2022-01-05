@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 609195770917145959,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Ingenieurdienstleister",
+    "Description" : "no description",
+    "Name" : "K+S AG",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/k+s-aktie"
+  } ]
+} ]

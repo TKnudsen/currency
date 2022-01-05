@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2801081492630472320,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Adval Tech AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/adval_tech-aktie"
+  } ]
+} ]

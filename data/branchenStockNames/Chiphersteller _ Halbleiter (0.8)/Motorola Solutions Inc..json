@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -235495933951007902,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Motorola Solutions Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/motorola_solutions-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7496635431462473323,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Danone S.A.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/danone-aktie"
+  } ]
+} ]

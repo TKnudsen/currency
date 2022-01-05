@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -537713645264848915,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Chevron Corp.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/chevron-aktie"
+  } ]
+} ]

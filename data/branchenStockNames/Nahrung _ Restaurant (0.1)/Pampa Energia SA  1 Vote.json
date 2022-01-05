@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 20694056974435331,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Pampa Energia SA  1 Vote",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/pampa_energia-aktie"
+  } ]
+} ]

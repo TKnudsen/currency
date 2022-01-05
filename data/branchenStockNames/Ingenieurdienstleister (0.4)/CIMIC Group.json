@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2192234476815356869,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Ingenieurdienstleister",
+    "Description" : "no description",
+    "Name" : "CIMIC Group",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/cimic-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6564884875426748215,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Solvay S.A.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/solvay-aktie"
+  } ]
+} ]

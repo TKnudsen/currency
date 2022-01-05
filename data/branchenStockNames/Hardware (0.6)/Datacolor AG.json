@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2921094044342730207,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "Datacolor AG",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/datacolor-aktie"
+  } ]
+} ]

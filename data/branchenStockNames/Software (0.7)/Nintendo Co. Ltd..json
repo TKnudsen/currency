@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4637442301408330581,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Nintendo Co. Ltd.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/nintendo-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4738311701469477867,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Check Point Software Ltd.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/check_point_software-aktie"
+  } ]
+} ]

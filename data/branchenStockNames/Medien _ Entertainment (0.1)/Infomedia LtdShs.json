@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 52230200944151586,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Infomedia LtdShs",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/infomedia-aktie"
+  } ]
+} ]

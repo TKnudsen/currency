@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2574304344706538437,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Pilgrims Pride Corp",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/pilgrims_pride-aktie"
+  } ]
+} ]

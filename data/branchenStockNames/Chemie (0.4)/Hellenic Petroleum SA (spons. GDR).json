@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2506323710567124466,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Hellenic Petroleum SA (spons. GDR)",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/hellenic_petroleum_1-aktie"
+  } ]
+} ]

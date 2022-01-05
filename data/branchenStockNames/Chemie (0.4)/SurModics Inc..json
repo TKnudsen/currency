@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5920001421174815899,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "SurModics Inc.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/surmodics-aktie"
+  } ]
+} ]

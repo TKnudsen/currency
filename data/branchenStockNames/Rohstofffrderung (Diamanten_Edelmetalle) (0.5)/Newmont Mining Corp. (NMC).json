@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3092401875184845281,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Newmont Mining Corp. (NMC)",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/newmont_mining-aktie"
+  } ]
+} ]

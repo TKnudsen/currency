@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2750136485009476694,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Rank Group PLCShs",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/rank_group-aktie"
+  } ]
+} ]

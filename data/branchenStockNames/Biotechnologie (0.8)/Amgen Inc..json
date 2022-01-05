@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7855470333305494701,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Amgen Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/amgen-aktie"
+  } ]
+} ]

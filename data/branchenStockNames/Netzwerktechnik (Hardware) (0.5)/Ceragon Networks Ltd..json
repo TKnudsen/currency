@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5344251421024336557,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzwerktechnik (Hardware)",
+    "Description" : "no description",
+    "Name" : "Ceragon Networks Ltd.",
+    "Priorization" : 0.45,
+    "URL" : "https://www.finanzen.net/aktien/ceragon_networks-aktie"
+  } ]
+} ]

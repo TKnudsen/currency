@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1816292805189741597,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Golden Minerals Co",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/golden_minerals-aktie"
+  } ]
+} ]

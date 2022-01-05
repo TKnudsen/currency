@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1212064801624217839,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Kemira Oyj",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/kemira-aktie"
+  } ]
+} ]

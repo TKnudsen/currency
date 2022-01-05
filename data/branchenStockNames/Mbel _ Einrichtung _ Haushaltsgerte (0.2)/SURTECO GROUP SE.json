@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6044056653571784544,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mbel / Einrichtung / Haushaltsgerte",
+    "Description" : "no description",
+    "Name" : "SURTECO GROUP SE",
+    "Priorization" : 0.15,
+    "URL" : "https://www.finanzen.net/aktien/surteco-aktie"
+  } ]
+} ]

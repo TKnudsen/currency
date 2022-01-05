@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -994738557032858937,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Sanofi S.A.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/sanofi-aktie"
+  } ]
+} ]

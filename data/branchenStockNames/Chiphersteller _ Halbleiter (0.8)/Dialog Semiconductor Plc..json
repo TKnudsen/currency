@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6043699994573619499,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Dialog Semiconductor Plc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/dialog_semiconductor-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2164660931583650307,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Henkel KGaA St.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/henkel-aktie"
+  } ]
+} ]

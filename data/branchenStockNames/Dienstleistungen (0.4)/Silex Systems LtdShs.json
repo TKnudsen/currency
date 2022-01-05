@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -942211499963327420,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Silex Systems LtdShs",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/silex_systems-aktie"
+  } ]
+} ]

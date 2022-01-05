@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -9000607489239834221,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "l / Gas (Versorger)",
+    "Priorization" : -0.33,
+    "URL" : "https://www.finanzen.net/branchen/oel__gas_versorger"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2192595660393650261,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Erneuerbare Energien",
+    "Description" : "no description",
+    "Name" : "Sunline AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/sunline-aktie"
+  } ]
+} ]

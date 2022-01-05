@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8981338611465077841,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "Fresenius SE & Co. KGaA (St.)",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/fresenius-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5047827966167987564,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industriedienstleister",
+    "Description" : "no description",
+    "Name" : "Plains All American Pipeline L.P.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/plains_all_american_pipeline_lp-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 293236242046844594,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "EMCORE Corporation",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/emcore-aktie"
+  } ]
+} ]

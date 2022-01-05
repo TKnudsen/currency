@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1657905450222352948,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Biomarin Pharmaceutical Inc.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/biomarin_pharmaceutical-aktie"
+  } ]
+} ]

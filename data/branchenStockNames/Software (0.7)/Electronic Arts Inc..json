@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7242080952904592368,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Electronic Arts Inc.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/electronic_arts-aktie"
+  } ]
+} ]

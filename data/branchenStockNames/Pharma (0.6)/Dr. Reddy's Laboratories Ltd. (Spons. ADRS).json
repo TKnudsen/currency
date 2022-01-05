@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2459893978699156259,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Dr. Reddy's Laboratories Ltd. (Spons. ADRS)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/dr_reddys_laboratories-aktie"
+  } ]
+} ]

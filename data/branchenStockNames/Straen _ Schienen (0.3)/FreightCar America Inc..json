@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8017992385140060970,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "FreightCar America Inc.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/freightcar_america-aktie"
+  } ]
+} ]

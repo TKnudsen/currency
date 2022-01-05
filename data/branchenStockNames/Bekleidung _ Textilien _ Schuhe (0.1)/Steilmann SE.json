@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4780570653187928364,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bekleidung / Textilien / Schuhe",
+    "Description" : "no description",
+    "Name" : "Steilmann SE",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/steilmann-aktie"
+  } ]
+} ]

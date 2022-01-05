@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8493219939456358680,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Pharma",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/branchen/pharma"
+  } ]
+} ]

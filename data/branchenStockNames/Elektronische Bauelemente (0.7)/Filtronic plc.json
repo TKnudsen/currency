@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5141737674749031821,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektronische Bauelemente",
+    "Description" : "no description",
+    "Name" : "Filtronic plc",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/filtronic-aktie"
+  } ]
+} ]

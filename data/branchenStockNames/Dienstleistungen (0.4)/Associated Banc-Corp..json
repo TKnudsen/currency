@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4841838507872447172,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Associated Banc-Corp.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/associated_banc-corp-aktie"
+  } ]
+} ]

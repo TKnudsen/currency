@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7630393934785000126,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Trelleborg AB (B)",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/trelleborg_(b)-aktie"
+  } ]
+} ]

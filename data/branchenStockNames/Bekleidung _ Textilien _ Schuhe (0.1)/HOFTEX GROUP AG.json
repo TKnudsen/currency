@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7855256294757969177,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bekleidung / Textilien / Schuhe",
+    "Description" : "no description",
+    "Name" : "HOFTEX GROUP AG",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/hoftex_group-aktie"
+  } ]
+} ]

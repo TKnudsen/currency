@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6875934492489808786,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Konsumgter",
+    "Description" : "no description",
+    "Name" : "Tupperware Corp.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/tupperware-aktie"
+  } ]
+} ]

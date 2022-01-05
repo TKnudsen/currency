@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7762466393584586717,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internethandel (B2B, B2C)",
+    "Description" : "no description",
+    "Name" : "1-800-FLOWERS.COM Inc.",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/1-800-flowerscom-aktie"
+  } ]
+} ]

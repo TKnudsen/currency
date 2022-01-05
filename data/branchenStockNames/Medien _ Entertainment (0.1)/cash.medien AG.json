@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2585938523425550717,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "cash.medien AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/cashmedien-aktie"
+  } ]
+} ]

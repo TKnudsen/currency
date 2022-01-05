@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7288075531622921590,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "The Go-Ahead Group PLC",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/the_go-ahead_group-aktie"
+  } ]
+} ]

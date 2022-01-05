@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8748379806013222917,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "HolidayCheck AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/holidaycheck-aktie"
+  } ]
+} ]

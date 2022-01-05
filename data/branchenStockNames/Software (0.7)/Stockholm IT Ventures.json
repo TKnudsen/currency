@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4590175765554474802,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Stockholm IT Ventures",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/stockholm_it_ventures-aktie"
+  } ]
+} ]

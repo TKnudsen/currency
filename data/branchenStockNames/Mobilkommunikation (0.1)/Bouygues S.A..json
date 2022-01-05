@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 3363457033720420401,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Bouygues S.A.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/bouygues-aktie"
+  } ]
+} ]

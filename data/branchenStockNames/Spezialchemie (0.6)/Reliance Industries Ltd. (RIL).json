@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4898372299673963774,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Reliance Industries Ltd. (RIL)",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/reliance_industries-aktie"
+  } ]
+} ]

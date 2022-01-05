@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4799816637728222517,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Endesa S.A.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/endesa-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5365253096446446199,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Harte-Hanks Inc Registered Shs",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/harte-hanks_1-aktie"
+  } ]
+} ]

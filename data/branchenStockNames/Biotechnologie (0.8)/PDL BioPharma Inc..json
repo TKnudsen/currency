@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8749856802943338840,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "PDL BioPharma Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/pdl_biopharma-aktie"
+  } ]
+} ]

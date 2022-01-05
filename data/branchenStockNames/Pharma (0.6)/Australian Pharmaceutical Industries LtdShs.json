@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2003254695846959565,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Pharma",
+    "Description" : "no description",
+    "Name" : "Australian Pharmaceutical Industries LtdShs",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/australian_pharmaceutical_industries-aktie"
+  } ]
+} ]

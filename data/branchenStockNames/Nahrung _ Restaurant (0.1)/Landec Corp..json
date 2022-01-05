@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1939676733533365817,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Landec Corp.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/landec-aktie"
+  } ]
+} ]

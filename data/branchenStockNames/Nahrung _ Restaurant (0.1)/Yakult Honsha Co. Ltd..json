@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7508611493666031097,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Yakult Honsha Co. Ltd.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/yakult_honsha-aktie"
+  } ]
+} ]

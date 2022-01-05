@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1854858846182107445,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Whitbread PLC",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/whitbread-aktie"
+  } ]
+} ]

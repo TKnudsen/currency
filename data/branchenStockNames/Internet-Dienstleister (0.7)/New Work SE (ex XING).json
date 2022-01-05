@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6399538130996333294,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "New Work SE (ex XING)",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/new_work-aktie"
+  } ]
+} ]

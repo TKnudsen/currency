@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7739748426249942583,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Umweltschutztechnologie",
+    "Description" : "no description",
+    "Name" : "General Electric Co.",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/general_electric-aktie"
+  } ]
+} ]

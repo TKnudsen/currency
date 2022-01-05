@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8227946503588672265,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Bavarian Nordic A/S",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/bavarian_nordic-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6734060188811453200,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Cognizant Corp.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/cognizant-aktie"
+  } ]
+} ]

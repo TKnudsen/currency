@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5469988117642406110,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Nokia Oyj (Nokia Corp.) (Spons. ADRS)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/nokia_1-aktie"
+  } ]
+} ]

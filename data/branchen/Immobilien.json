@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4292751466514093287,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Immobilien",
+    "Priorization" : -0.5,
+    "URL" : "https://www.finanzen.net/branchen/immobilien"
+  } ]
+} ]

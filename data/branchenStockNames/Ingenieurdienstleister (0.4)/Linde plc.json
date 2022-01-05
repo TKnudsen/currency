@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 583172155196179696,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Ingenieurdienstleister",
+    "Description" : "no description",
+    "Name" : "Linde plc",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/linde-aktie"
+  } ]
+} ]

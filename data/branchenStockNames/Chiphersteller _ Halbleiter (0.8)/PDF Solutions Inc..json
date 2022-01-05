@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1035102426519049214,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "PDF Solutions Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/pdf_solutions-aktie"
+  } ]
+} ]

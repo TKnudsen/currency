@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4873607995925106607,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "C&C Group plc",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/c_c_group-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -3102461755232637185,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "Asure Software Inc",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/asure_software-aktie"
+  } ]
+} ]

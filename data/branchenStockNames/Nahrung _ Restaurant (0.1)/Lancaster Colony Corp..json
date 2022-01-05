@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4072788947149144124,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Lancaster Colony Corp.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/lancaster_colony-aktie"
+  } ]
+} ]

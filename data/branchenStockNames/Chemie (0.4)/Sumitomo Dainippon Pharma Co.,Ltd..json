@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 828115031520609251,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Sumitomo Dainippon Pharma Co.,Ltd.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/sumitomo_dainippon_pharma_1-aktie"
+  } ]
+} ]

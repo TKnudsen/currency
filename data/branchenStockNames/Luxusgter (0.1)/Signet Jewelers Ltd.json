@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1487285165189069446,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Luxusgter",
+    "Description" : "no description",
+    "Name" : "Signet Jewelers Ltd",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/signet_jewelers-aktie"
+  } ]
+} ]

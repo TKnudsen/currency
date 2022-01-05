@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2869520700449494972,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Informationstechnologie",
+    "Description" : "no description",
+    "Name" : "FormFactor Inc.",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/aktien/formfactor-aktie"
+  } ]
+} ]

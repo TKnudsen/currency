@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4634377998493404442,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Beratung Hardware",
+    "Description" : "no description",
+    "Name" : "Blucora Inc",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/blucora-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 9016727782585222869,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Enzo Biochem Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/enzo_biochem-aktie"
+  } ]
+} ]

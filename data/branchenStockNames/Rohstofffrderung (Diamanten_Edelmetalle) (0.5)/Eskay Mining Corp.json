@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -3829872513273185848,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Eskay Mining Corp",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/eskay_mining-aktie"
+  } ]
+} ]

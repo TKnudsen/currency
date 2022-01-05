@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1488690824119977553,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Nahrung / Restaurant",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/branchen/nahrung__restaurant"
+  } ]
+} ]

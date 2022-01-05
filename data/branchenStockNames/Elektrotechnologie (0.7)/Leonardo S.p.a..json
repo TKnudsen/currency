@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8006610906403141728,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Leonardo S.p.a.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/leonardo-aktie"
+  } ]
+} ]

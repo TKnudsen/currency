@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1728440345374376772,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Venture Capital",
+    "Priorization" : -0.44,
+    "URL" : "https://www.finanzen.net/branchen/venture_capital"
+  } ]
+} ]

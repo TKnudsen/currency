@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8814125857992088228,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Telekom Austria AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/telekom_austria-aktie"
+  } ]
+} ]

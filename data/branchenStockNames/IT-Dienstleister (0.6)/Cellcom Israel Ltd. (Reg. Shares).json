@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7779484052948011225,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Cellcom Israel Ltd. (Reg. Shares)",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/cellcom_israel-aktie"
+  } ]
+} ]

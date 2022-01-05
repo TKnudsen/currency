@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2987980172596707513,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Koppers Holdings Inc.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/koppers-aktie"
+  } ]
+} ]

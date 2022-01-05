@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6747727723450136622,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "ORBIS AG",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/orbis-aktie"
+  } ]
+} ]

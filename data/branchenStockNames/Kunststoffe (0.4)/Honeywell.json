@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8264160309587088608,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Honeywell",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/honeywell-aktie"
+  } ]
+} ]

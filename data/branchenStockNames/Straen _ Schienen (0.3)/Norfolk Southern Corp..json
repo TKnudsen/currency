@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4109483494468010038,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "Norfolk Southern Corp.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/norfolk_southern-aktie"
+  } ]
+} ]

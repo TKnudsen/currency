@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -975848081920506433,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "USCorp.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/uscorp-aktie"
+  } ]
+} ]

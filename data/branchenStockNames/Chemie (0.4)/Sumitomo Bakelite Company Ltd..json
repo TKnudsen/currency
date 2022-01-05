@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 86521637092475000,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Sumitomo Bakelite Company Ltd.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/sumitomo_bakelite_company-aktie"
+  } ]
+} ]

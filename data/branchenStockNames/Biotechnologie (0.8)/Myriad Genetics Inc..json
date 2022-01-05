@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8616268461467412176,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Myriad Genetics Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/myriad_genetics-aktie"
+  } ]
+} ]

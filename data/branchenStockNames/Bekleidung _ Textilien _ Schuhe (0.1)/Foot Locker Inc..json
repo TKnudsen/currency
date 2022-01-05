@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5080292188980356967,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Bekleidung / Textilien / Schuhe",
+    "Description" : "no description",
+    "Name" : "Foot Locker Inc.",
+    "Priorization" : 0.1,
+    "URL" : "https://www.finanzen.net/aktien/foot_locker-aktie"
+  } ]
+} ]

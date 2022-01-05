@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4089325112142623238,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "RWE AG St.",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/rwe-aktie"
+  } ]
+} ]

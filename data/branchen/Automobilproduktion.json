@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5265057787378202262,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Automobilproduktion",
+    "Priorization" : -0.25,
+    "URL" : "https://www.finanzen.net/branchen/automobilproduktion"
+  } ]
+} ]

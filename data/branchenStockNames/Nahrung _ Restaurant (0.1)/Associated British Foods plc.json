@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1929693639125199643,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Associated British Foods plc",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/associated_british_foods-aktie"
+  } ]
+} ]

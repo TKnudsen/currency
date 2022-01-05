@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1135018351709893809,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Kardan NVShs",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/kardan-aktie"
+  } ]
+} ]

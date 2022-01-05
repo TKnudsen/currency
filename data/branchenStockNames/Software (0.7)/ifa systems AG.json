@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -383095461863063139,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Software",
+    "Description" : "no description",
+    "Name" : "ifa systems AG",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/ifa_systems-aktie"
+  } ]
+} ]

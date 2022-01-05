@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6734906641607275173,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "Dainippon Ink and Chemicals Inc. (DIC)",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/dainippon_ink_and_chemicals-aktie"
+  } ]
+} ]

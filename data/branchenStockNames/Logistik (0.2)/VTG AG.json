@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6309350303105928760,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "VTG AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/vtg-aktie"
+  } ]
+} ]

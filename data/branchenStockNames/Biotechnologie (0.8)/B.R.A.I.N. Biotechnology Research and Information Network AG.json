@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6001253793008985250,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "B.R.A.I.N. Biotechnology Research and Information Network AG",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/brain-aktie"
+  } ]
+} ]

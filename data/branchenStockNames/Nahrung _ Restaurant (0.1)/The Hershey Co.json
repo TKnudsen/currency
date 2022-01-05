@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7452395612161556479,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "The Hershey Co",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/the_hershey_1-aktie"
+  } ]
+} ]

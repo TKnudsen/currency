@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8220607475880496840,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Kirin Holdings Co. Ltd.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/kirin-aktie"
+  } ]
+} ]

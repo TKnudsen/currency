@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6801853536480914132,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Deutsche Telekom AG",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/deutsche_telekom-aktie"
+  } ]
+} ]

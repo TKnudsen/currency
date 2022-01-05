@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2229780496185498720,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Becton, Dickinson & Co. (BD)",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/becton,_dickinsonco_(bd)-aktie"
+  } ]
+} ]

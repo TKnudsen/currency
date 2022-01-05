@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8664171171911269084,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Mitsui Engineering & Shipbuilding Co. Ltd.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/mitsui_engineeringshipbuilding-aktie"
+  } ]
+} ]

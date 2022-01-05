@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7357658226585258059,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Standard-Software (PC)",
+    "Description" : "no description",
+    "Name" : "ALSO AG",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/also-aktie"
+  } ]
+} ]

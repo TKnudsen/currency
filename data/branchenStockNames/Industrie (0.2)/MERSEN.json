@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4570343789932870054,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "MERSEN",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/mersen-aktie"
+  } ]
+} ]

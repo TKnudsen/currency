@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8602426120969194126,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Sodexo S.A.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/sodexo-aktie"
+  } ]
+} ]

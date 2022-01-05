@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6172637095206097163,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Deutsche Telekom AG (Spons. ADRS)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/deutsche_telekom_1-aktie"
+  } ]
+} ]

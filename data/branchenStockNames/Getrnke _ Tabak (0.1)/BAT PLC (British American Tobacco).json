@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8209995682238807969,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "BAT PLC (British American Tobacco)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/bat-aktie"
+  } ]
+} ]

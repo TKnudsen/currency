@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4724492788742022287,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "Emerson Radio Corp.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/emerson_radio-aktie"
+  } ]
+} ]

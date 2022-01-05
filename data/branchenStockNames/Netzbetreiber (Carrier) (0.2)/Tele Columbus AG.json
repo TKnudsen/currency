@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -2777033860064575573,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "Tele Columbus AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/tele_columbus-aktie"
+  } ]
+} ]

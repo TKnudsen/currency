@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5206734040754850411,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Coherent Inc.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/coherent-aktie"
+  } ]
+} ]

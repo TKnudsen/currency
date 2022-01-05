@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5860121595066747871,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektroausstattung",
+    "Description" : "no description",
+    "Name" : "Varta AG",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/varta-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1792146911487818791,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Fortum Oyj",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/fortum-aktie"
+  } ]
+} ]

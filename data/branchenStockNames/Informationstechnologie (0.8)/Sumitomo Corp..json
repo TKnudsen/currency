@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2043841765765202339,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Informationstechnologie",
+    "Description" : "no description",
+    "Name" : "Sumitomo Corp.",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/aktien/sumitomo-aktie"
+  } ]
+} ]

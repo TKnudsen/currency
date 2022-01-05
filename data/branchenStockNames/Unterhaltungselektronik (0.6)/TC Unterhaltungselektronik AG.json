@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2013907632304634893,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "TC Unterhaltungselektronik AG",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/tc_unterhaltungselektronik-aktie"
+  } ]
+} ]

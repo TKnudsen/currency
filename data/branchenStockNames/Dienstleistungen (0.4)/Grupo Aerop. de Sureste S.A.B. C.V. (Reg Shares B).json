@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4834975074200627141,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Grupo Aerop. de Sureste S.A.B. C.V. (Reg Shares B)",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/grupo_aerop_de_sureste-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7714774983423954576,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Ajinomoto Co. Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/ajinomoto-aktie"
+  } ]
+} ]

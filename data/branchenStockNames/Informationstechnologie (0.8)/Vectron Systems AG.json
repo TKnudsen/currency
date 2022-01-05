@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1732504131762379466,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Informationstechnologie",
+    "Description" : "no description",
+    "Name" : "Vectron Systems AG",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/aktien/vectron_systems-aktie"
+  } ]
+} ]

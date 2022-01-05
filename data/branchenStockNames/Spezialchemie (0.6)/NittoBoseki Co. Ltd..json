@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8302396037306792427,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "NittoBoseki Co. Ltd.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/nittoboseki-aktie"
+  } ]
+} ]

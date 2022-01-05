@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1896768993563122357,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "Oki Electric Industry Co. Ltd.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/oki_electric_industry-aktie"
+  } ]
+} ]

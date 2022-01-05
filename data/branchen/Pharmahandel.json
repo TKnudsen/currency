@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5489135629205620948,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Pharmahandel",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/branchen/pharmahandel"
+  } ]
+} ]

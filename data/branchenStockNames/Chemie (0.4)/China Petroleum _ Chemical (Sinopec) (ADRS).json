@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2073721863728264914,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chemie",
+    "Description" : "no description",
+    "Name" : "China Petroleum & Chemical (Sinopec) (ADRS)",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/china_petroleum_chemical_adrs-aktie"
+  } ]
+} ]

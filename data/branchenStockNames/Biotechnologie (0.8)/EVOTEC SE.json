@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1897662140608740070,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "EVOTEC SE",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/evotec-aktie"
+  } ]
+} ]

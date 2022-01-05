@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7902527294416273855,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nutzfahrzeuge",
+    "Description" : "no description",
+    "Name" : "Stellantis",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/stellantis-aktie"
+  } ]
+} ]

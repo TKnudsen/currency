@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6584626278540106070,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "ALBA SE",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/alba_se-aktie"
+  } ]
+} ]

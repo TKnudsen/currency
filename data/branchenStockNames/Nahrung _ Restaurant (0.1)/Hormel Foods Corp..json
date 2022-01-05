@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2034076686353231524,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Hormel Foods Corp.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/hormel_foods-aktie"
+  } ]
+} ]

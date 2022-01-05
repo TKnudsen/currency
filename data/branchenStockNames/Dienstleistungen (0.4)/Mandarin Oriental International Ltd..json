@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 1323768932904716750,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Mandarin Oriental International Ltd.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/mandarin_oriental_international_2-aktie"
+  } ]
+} ]

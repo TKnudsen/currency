@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 358143770987014769,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Erneuerbare Energien",
+    "Description" : "no description",
+    "Name" : "BKW AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/bkw-aktie"
+  } ]
+} ]

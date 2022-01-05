@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2527599845823084677,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "A.P. Moeller - Maersk A-S (B)",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/ap_m�ller-m�rsk-aktie"
+  } ]
+} ]

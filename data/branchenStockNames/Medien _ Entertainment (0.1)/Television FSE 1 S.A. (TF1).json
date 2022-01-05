@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -8826129265770859977,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Television FSE 1 S.A. (TF1)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/television_fse_1-aktie"
+  } ]
+} ]

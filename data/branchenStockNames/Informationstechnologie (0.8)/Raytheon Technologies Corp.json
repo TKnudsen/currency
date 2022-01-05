@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -132020762048503630,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Informationstechnologie",
+    "Description" : "no description",
+    "Name" : "Raytheon Technologies Corp",
+    "Priorization" : 0.77,
+    "URL" : "https://www.finanzen.net/aktien/raytheon_technologies-aktie"
+  } ]
+} ]

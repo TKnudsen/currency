@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 9026892222166647457,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektronische Bauelemente",
+    "Description" : "no description",
+    "Name" : "Video Display Corp.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/video_display-aktie"
+  } ]
+} ]

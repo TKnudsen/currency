@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5674434740580358284,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzwerkaufbau / -ausrster",
+    "Description" : "no description",
+    "Name" : "Airspan Networks Inc",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/airspan_networks-aktie"
+  } ]
+} ]

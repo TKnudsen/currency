@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6917213246515464657,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Kunststoffe",
+    "Description" : "no description",
+    "Name" : "Covestro AG",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/covestro-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4501950095967652049,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "Panasonic Corp.",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/panasonic-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7354121413832092919,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "KROMI Logistik AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/kromi_logistik-aktie"
+  } ]
+} ]

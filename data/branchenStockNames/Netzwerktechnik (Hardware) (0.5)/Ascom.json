@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4272716361654063977,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzwerktechnik (Hardware)",
+    "Description" : "no description",
+    "Name" : "Ascom",
+    "Priorization" : 0.45,
+    "URL" : "https://www.finanzen.net/aktien/ascom-aktie"
+  } ]
+} ]

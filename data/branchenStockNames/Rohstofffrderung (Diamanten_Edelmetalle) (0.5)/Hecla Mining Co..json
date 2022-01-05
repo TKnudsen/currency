@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6470269239976305736,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Rohstofffrderung (Diamanten/Edelmetalle)",
+    "Description" : "no description",
+    "Name" : "Hecla Mining Co.",
+    "Priorization" : 0.5,
+    "URL" : "https://www.finanzen.net/aktien/hecla-aktie"
+  } ]
+} ]

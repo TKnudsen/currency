@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6478178236082208374,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Dow Inc",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/dow-aktie"
+  } ]
+} ]

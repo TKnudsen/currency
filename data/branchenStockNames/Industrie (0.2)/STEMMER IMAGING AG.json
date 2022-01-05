@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -7090237691801815449,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "STEMMER IMAGING AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/stemmer_imaging-aktie"
+  } ]
+} ]

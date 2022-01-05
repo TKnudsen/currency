@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6072307509583325563,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "EnerSys Cos.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/enersys_cos-aktie"
+  } ]
+} ]

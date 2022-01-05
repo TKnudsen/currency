@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -3474072492395408877,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Enel S.p.A.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/enel-aktie"
+  } ]
+} ]

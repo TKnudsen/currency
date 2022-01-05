@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6063091469573088145,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Juventus Football Club S.p.A.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/juventus_football_club-aktie"
+  } ]
+} ]

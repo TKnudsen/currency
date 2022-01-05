@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4713138593353322800,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Umwelt-Dienstleister",
+    "Description" : "no description",
+    "Name" : "OMV AG",
+    "Priorization" : 1.0,
+    "URL" : "https://www.finanzen.net/aktien/omv-aktie"
+  } ]
+} ]

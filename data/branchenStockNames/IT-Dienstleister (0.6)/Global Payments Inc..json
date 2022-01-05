@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2501260570576719294,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Global Payments Inc.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/global_payments-aktie"
+  } ]
+} ]

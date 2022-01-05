@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -452504319956998694,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Hardware",
+    "Description" : "no description",
+    "Name" : "Data I-O Corp",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/data_i_o-aktie"
+  } ]
+} ]

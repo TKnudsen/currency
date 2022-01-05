@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -220826943824635182,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Internet-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Skandinaviska Enskilda Banken AB (SEB)",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/skandinaviska_enskilda_banken-aktie"
+  } ]
+} ]

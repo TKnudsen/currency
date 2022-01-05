@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -9027394699365986585,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Papier-/Kartonindustrie",
+    "Description" : "no description",
+    "Name" : "D S Smith PLC",
+    "Priorization" : 0.15,
+    "URL" : "https://www.finanzen.net/aktien/ds_smith-aktie"
+  } ]
+} ]

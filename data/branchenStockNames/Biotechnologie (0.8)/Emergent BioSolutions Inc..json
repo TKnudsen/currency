@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2206921354705003652,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Biotechnologie",
+    "Description" : "no description",
+    "Name" : "Emergent BioSolutions Inc.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/emergent_biosolutions-aktie"
+  } ]
+} ]

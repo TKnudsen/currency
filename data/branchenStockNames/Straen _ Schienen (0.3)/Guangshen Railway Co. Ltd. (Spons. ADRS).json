@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8186889771807988591,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "Guangshen Railway Co. Ltd. (Spons. ADRS)",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/guangshen_railway-aktie"
+  } ]
+} ]

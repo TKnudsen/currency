@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4196024405110234162,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "Citrix Systems Inc.",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/citrix_systems-aktie"
+  } ]
+} ]

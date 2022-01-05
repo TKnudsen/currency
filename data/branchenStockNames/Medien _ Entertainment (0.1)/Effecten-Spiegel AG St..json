@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4724390322472071806,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Medien / Entertainment",
+    "Description" : "no description",
+    "Name" : "Effecten-Spiegel AG St.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/effecten-spiegel-aktie"
+  } ]
+} ]

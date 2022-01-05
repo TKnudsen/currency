@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4197627156397841682,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nahrung / Restaurant",
+    "Description" : "no description",
+    "Name" : "Texas Roadhouse Inc.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/texas_roadhouse-aktie"
+  } ]
+} ]

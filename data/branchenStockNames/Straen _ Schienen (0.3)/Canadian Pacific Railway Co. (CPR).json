@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5971399420406602560,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Straen / Schienen",
+    "Description" : "no description",
+    "Name" : "Canadian Pacific Railway Co. (CPR)",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/canadian_pacific_railway-aktie"
+  } ]
+} ]

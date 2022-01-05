@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2009195672724762510,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "Starbucks Corp.",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/starbucks-aktie"
+  } ]
+} ]

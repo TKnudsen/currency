@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -692690504652675874,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Spezialchemie",
+    "Description" : "no description",
+    "Name" : "Orkla AS",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/orkla_as-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 143534763095880337,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Industrie",
+    "Description" : "no description",
+    "Name" : "Continental AG",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/continental-aktie"
+  } ]
+} ]

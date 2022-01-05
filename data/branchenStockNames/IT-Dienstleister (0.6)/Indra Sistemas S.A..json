@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -4715418359761425889,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "IT-Dienstleister",
+    "Description" : "no description",
+    "Name" : "Indra Sistemas S.A.",
+    "Priorization" : 0.6,
+    "URL" : "https://www.finanzen.net/aktien/indra_sistemas-aktie"
+  } ]
+} ]

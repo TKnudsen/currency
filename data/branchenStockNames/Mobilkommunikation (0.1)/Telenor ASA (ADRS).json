@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4309536783816701124,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Mobilkommunikation",
+    "Description" : "no description",
+    "Name" : "Telenor ASA (ADRS)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/telenor_asa_(adrs)-aktie"
+  } ]
+} ]

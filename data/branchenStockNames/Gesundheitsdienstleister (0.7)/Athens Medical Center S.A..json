@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 451969136961891642,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Gesundheitsdienstleister",
+    "Description" : "no description",
+    "Name" : "Athens Medical Center S.A.",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/athens_medical_center-aktie"
+  } ]
+} ]

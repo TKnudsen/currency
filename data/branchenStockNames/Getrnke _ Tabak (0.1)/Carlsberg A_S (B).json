@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -5526502688968900899,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "Carlsberg A/S (B)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/carlsberg-aktie"
+  } ]
+} ]

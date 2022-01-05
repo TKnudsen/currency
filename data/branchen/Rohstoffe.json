@@ -1,0 +1,9 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2525099163837333915,
+  "attributes" : [ "java.util.TreeMap", {
+    "Description" : "no description",
+    "Name" : "Rohstoffe",
+    "Priorization" : -0.33,
+    "URL" : "https://www.finanzen.net/branchen/rohstoffe"
+  } ]
+} ]

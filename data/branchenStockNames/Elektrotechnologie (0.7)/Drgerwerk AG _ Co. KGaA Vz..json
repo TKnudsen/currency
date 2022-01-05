@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -9221565967677324419,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektrotechnologie",
+    "Description" : "no description",
+    "Name" : "Drgerwerk AG & Co. KGaA Vz.",
+    "Priorization" : 0.7,
+    "URL" : "https://www.finanzen.net/aktien/draegerwerk-aktie"
+  } ]
+} ]

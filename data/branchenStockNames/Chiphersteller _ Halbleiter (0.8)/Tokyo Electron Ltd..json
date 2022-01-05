@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 5158938429260720875,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Chiphersteller / Halbleiter",
+    "Description" : "no description",
+    "Name" : "Tokyo Electron Ltd.",
+    "Priorization" : 0.8,
+    "URL" : "https://www.finanzen.net/aktien/tokyo_electron-aktie"
+  } ]
+} ]

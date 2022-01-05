@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7168341953662450369,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Logistik",
+    "Description" : "no description",
+    "Name" : "GATX Corp.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/gatx-aktie"
+  } ]
+} ]

@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -790544130590062455,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Nutzfahrzeuge",
+    "Description" : "no description",
+    "Name" : "Volkswagen (VW) AG Vz.",
+    "Priorization" : 0.25,
+    "URL" : "https://www.finanzen.net/aktien/volkswagen_vz-aktie"
+  } ]
+} ]

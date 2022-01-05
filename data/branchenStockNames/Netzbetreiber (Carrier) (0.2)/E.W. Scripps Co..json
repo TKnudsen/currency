@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -1223982276468851546,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Netzbetreiber (Carrier)",
+    "Description" : "no description",
+    "Name" : "E.W. Scripps Co.",
+    "Priorization" : 0.2,
+    "URL" : "https://www.finanzen.net/aktien/ew_scripps-aktie"
+  } ]
+} ]

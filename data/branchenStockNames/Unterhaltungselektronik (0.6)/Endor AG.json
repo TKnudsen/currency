@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 7421595639984735343,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Unterhaltungselektronik",
+    "Description" : "no description",
+    "Name" : "Endor AG",
+    "Priorization" : 0.55,
+    "URL" : "https://www.finanzen.net/aktien/endor-aktie"
+  } ]
+} ]

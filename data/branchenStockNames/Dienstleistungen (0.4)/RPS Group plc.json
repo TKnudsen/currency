@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 6006933987209586869,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Dienstleistungen",
+    "Description" : "no description",
+    "Name" : "RPS Group plc",
+    "Priorization" : 0.4,
+    "URL" : "https://www.finanzen.net/aktien/rps_group-aktie"
+  } ]
+} ]

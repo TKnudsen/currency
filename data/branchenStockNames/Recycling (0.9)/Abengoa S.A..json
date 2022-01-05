@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 2185180782053960405,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Recycling",
+    "Description" : "no description",
+    "Name" : "Abengoa S.A.",
+    "Priorization" : 0.9,
+    "URL" : "https://www.finanzen.net/aktien/abengoa-aktie"
+  } ]
+} ]

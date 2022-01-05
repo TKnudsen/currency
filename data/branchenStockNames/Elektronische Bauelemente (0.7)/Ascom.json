@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 8302525651084836198,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Elektronische Bauelemente",
+    "Description" : "no description",
+    "Name" : "Ascom",
+    "Priorization" : 0.66,
+    "URL" : "https://www.finanzen.net/aktien/ascom-aktie"
+  } ]
+} ]

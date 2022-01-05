@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -6305736861681505194,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Getrnke / Tabak",
+    "Description" : "no description",
+    "Name" : "Molson Coors Brewing Company (MCBC)",
+    "Priorization" : 0.05,
+    "URL" : "https://www.finanzen.net/aktien/molson_coors_brewing_company_(mcbc)-aktie"
+  } ]
+} ]

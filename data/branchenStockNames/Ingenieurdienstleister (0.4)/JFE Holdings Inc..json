@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4077464536657716154,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "Ingenieurdienstleister",
+    "Description" : "no description",
+    "Name" : "JFE Holdings Inc.",
+    "Priorization" : 0.35,
+    "URL" : "https://www.finanzen.net/aktien/jfe-aktie"
+  } ]
+} ]

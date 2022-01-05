@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : 4561925083871081539,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "LifeScience",
+    "Description" : "no description",
+    "Name" : "Bio-Rad Laboratories Inc.",
+    "Priorization" : 0.75,
+    "URL" : "https://www.finanzen.net/aktien/bio-rad_laboratories-aktie"
+  } ]
+} ]

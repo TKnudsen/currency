@@ -1,0 +1,10 @@
+[ "com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject", {
+  "ID" : -852829745414060994,
+  "attributes" : [ "java.util.TreeMap", {
+    "Branche" : "LifeScience",
+    "Description" : "no description",
+    "Name" : "Pulsion Medical Systems SE",
+    "Priorization" : 0.75,
+    "URL" : "https://www.finanzen.net/aktien/pulsion_medical_systems_se-aktie"
+  } ]
+} ]
