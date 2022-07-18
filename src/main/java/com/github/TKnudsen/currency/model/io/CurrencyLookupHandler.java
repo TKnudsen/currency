@@ -99,6 +99,7 @@ public class CurrencyLookupHandler {
 		// From here the API is called, always using the given date
 
 		// make attempt with API to get new data:
+
 		if (!apiAccess.contains(internalDate)) {
 			apiAccess.add(internalDate);
 			CurrencyLookupJsonObject dailyCurrencyLookup = null;
@@ -139,12 +140,12 @@ public class CurrencyLookupHandler {
 
 			return dailyCurrencyLookup;
 		} else {
-			System.err.println("CurrencyLookupHandler.getCurrencyLookup: multiple trials to access currency API!");
-			System.err.println("Exiting now to save API reqests. Bugfix needed.");
-			System.exit(-1);
-		}
+			System.err.println(
+					"CurrencyLookupHandler.getCurrencyLookup: multiple trials to access currency API. Solution: wait a bit and hope that earlier requests will be handled successfully.");
 
-		return null;
+			Threads.sleep(100);
+			return getCurrencyLookup(date);
+		}
 	}
 
 	private static Map<String, CurrencyDateObject> getcurrencyLazyLookup() {
