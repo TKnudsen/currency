@@ -1,6 +1,7 @@
 package com.github.TKnudsen.currency.model.io;
 
 import java.sql.SQLException;
+import java.text.ParseException;
 import java.util.Calendar;
 import java.util.Date;
 import java.util.HashSet;
@@ -74,6 +75,21 @@ public class CurrencyLookupHandler {
 //			System.out.println("... to internal date " + internalDate);
 		}
 
+//		// decrease date until no weekend time is on any more
+//		//no need. openexchangerates can do weekend lookups
+//		try {
+//			while (DateTools.isWeekend(DateFormatTools.parse(internalDate))) {
+//				try {
+//					internalDate = DateFormatTools
+//							.pruneDate(DateTools.addDateOrTime(DateFormatTools.parse(internalDate), Calendar.DATE, -1));
+//				} catch (ParseException e) {
+//					e.printStackTrace();
+//				}
+//			}
+//		} catch (ParseException e1) {
+//			e1.printStackTrace();
+//		}
+
 		// problem with future dates which would be stored as of today
 		if (internalDate.compareTo(DateFormatTools.today()) > 0) {
 			System.err.println("ERROR: CurrencyLookupHandler.getCurrencyLookup for internal date " + internalDate
@@ -104,7 +120,7 @@ public class CurrencyLookupHandler {
 			apiAccess.add(internalDate);
 			CurrencyLookupJsonObject dailyCurrencyLookup = null;
 			try {
-				dailyCurrencyLookup = CurrencyLookupParser.retrieveCurrencyLookup(date);
+				dailyCurrencyLookup = CurrencyLookupParser.retrieveCurrencyLookup(internalDate);
 			} catch (CurrencyLookupException e) {
 				e.printStackTrace();
 				System.out.println("API Key used was: " + CurrencyLookupAPIKeys.CURRENCY_API_KEY);
@@ -144,6 +160,7 @@ public class CurrencyLookupHandler {
 					"CurrencyLookupHandler.getCurrencyLookup: multiple trials to access currency API. Solution: wait a bit and hope that earlier requests will be handled successfully.");
 
 			Threads.sleep(100);
+
 			return getCurrencyLookup(date);
 		}
 	}

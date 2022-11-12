@@ -69,4 +69,18 @@ public class CurrencyTransform implements Function<Date, Double> {
 	public boolean isTryWithOlderDateWhenNoInformationAvailable() {
 		return tryWithOlderDateWhenNoInformationAvailable;
 	}
+
+	/**
+	 * convenient method to keep internal currency logic out of other classes
+	 * 
+	 * @param sourceCurrency
+	 * @param destinationCurrency
+	 * @param currencyDate
+	 * @return
+	 */
+	public static double transform(String sourceCurrency, String destinationCurrency, Date currencyDate) {
+		CurrencyTransform currencyTransform = new CurrencyTransform(sourceCurrency, destinationCurrency);
+		double multiplier = currencyTransform.apply(currencyDate);
+		return multiplier;
+	}
 }

@@ -56,6 +56,23 @@ public class DateFormatTools {
 	 * @param date
 	 * @return
 	 */
+	public static String pruneDate(String date) {
+		try {
+			return pruneDate(parse(date));
+		} catch (ParseException e) {
+			e.printStackTrace();
+		}
+
+		return null;
+	}
+
+	/**
+	 * converts a given date to the internal String representation of dates using
+	 * the German Locate system.
+	 * 
+	 * @param date
+	 * @return
+	 */
 	public static String pruneDate(Date date) {
 		if (date == null)
 			return null;
@@ -72,6 +89,10 @@ public class DateFormatTools {
 		int day = cal.get(Calendar.DATE);
 		return year + "-" + ((String.valueOf(month).length() == 2) ? "" + month : "0" + month) + "-"
 				+ ((String.valueOf(day).length() == 2) ? "" + day : "0" + day);
+	}
+
+	public static Date parse(String dateString) throws ParseException {
+		return dateFormatFileSystem.parse(dateString);
 	}
 
 	/**

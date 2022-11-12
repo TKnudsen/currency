@@ -4,6 +4,7 @@ import java.util.function.Function;
 
 import javax.swing.JFrame;
 import javax.swing.JOptionPane;
+import javax.swing.SwingUtilities;
 
 public class CurrenciesCurrencyConversionTransform implements Function<String, Currencies> {
 
@@ -32,6 +33,8 @@ public class CurrenciesCurrencyConversionTransform implements Function<String, C
 		case "Dollar":
 			return Currencies.USD;
 		case "Pound":
+			return Currencies.GBP;
+		case "GBp":
 			return Currencies.GBP;
 		case "MXP":
 			return Currencies.MXN;

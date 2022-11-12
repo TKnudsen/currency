@@ -19,8 +19,12 @@ import com.github.TKnudsen.currency.model.tools.DateFormatTools;
 public class CurrencyLookupParser {
 
 	public static CurrencyLookupJsonObject retrieveCurrencyLookup(Date date) throws CurrencyLookupException {
-		System.out.print("CurrencyLookupParser.retrieveCurrencyLookup: retrieving currencies for date: "
-				+ DateFormatTools.formatDate(date) + " from openexchangerates.org...");
+		return retrieveCurrencyLookup(DateFormatTools.pruneDate(date));
+	}
+
+	public static CurrencyLookupJsonObject retrieveCurrencyLookup(String date) throws CurrencyLookupException {
+		System.out.print("CurrencyLookupParser.retrieveCurrencyLookup: retrieving currencies for date: " + date
+				+ " from openexchangerates.org...");
 		long l = System.currentTimeMillis();
 
 		String internalDate = DateFormatTools.pruneDate(date);
