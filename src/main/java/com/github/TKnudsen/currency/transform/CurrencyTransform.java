@@ -2,6 +2,7 @@ package com.github.TKnudsen.currency.transform;
 
 import java.util.Calendar;
 import java.util.Date;
+import java.util.Objects;
 import java.util.function.Function;
 
 import javax.swing.JFrame;
@@ -48,18 +49,43 @@ public class CurrencyTransform implements Function<Date, Double> {
 		}
 
 		if (object != null) {
-			Double valueSourceRelativeToUSD = object.getRateForCurrency(sourceCurrencyEnum.name());
-			Double valueDestinationRelativeToUSD = object.getRateForCurrency(destinationCurrencyEnum.name());
-
-			if (valueSourceRelativeToUSD != null && valueDestinationRelativeToUSD != null)
-				if (!Double.isNaN(valueSourceRelativeToUSD) && !Double.isNaN(valueDestinationRelativeToUSD))
-					return valueDestinationRelativeToUSD / valueSourceRelativeToUSD;
+			return apply(object);
+//			Double valueSourceRelativeToBaseCurrency = object.getRateForCurrency(sourceCurrencyEnum.name());
+//			Double valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(destinationCurrencyEnum.name());
+//
+//			if (valueSourceRelativeToBaseCurrency != null && valueDestinationRelativeToBaseCurrency != null)
+//				if (!Double.isNaN(valueSourceRelativeToBaseCurrency)
+//						&& !Double.isNaN(valueDestinationRelativeToBaseCurrency))
+//					return valueDestinationRelativeToBaseCurrency / valueSourceRelativeToBaseCurrency;
 		} else {
 			JOptionPane.showMessageDialog(new JFrame(), "CurrencyTransform: unable to lookup data for date " + t + ".");
 		}
 
 		JOptionPane.showMessageDialog(new JFrame(), "CurrencyTransform: unable to transform " + sourceCurrencyEnum
 				+ " into " + destinationCurrencyEnum + ".");
+
+		throw new IllegalArgumentException(
+				"CurrencyTransform has a problem with one of the enums: " + sourceCurrencyEnum.name() + " or "
+						+ destinationCurrencyEnum.name() + ". CurrencyLookupJsonObject: " + object);
+	}
+
+	public Double apply(CurrencyDateObject object) {
+		if (sourceCurrencyEnum.equals(destinationCurrencyEnum))
+			return 1.0;
+
+		Objects.requireNonNull(object);
+
+		Double valueSourceRelativeToBaseCurrency = object.getRateForCurrency(sourceCurrencyEnum.name());
+		if (sourceCurrencyEnum.equals(Currencies.ZAC))
+			valueSourceRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name()) * 100.0;
+		Double valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(destinationCurrencyEnum.name());
+		if (destinationCurrencyEnum.equals(Currencies.ZAC))
+			valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name()) * 100.0;
+
+		if (valueSourceRelativeToBaseCurrency != null && valueDestinationRelativeToBaseCurrency != null)
+			if (!Double.isNaN(valueSourceRelativeToBaseCurrency)
+					&& !Double.isNaN(valueDestinationRelativeToBaseCurrency))
+				return valueDestinationRelativeToBaseCurrency / valueSourceRelativeToBaseCurrency;
 
 		throw new IllegalArgumentException(
 				"CurrencyTransform has a problem with one of the enums: " + sourceCurrencyEnum.name() + " or "

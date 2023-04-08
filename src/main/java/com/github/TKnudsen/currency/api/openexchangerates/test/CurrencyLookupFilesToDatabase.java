@@ -11,7 +11,7 @@ import com.github.TKnudsen.ComplexDataObject.model.tools.Threads;
 import com.github.TKnudsen.currency.api.openexchangerates.CurrencyDateNotAvailableException;
 import com.github.TKnudsen.currency.api.openexchangerates.json.CurrencyLookupJsonIO;
 import com.github.TKnudsen.currency.api.openexchangerates.json.CurrencyLookupJsonObject;
-import com.github.TKnudsen.currency.model.io.sql.CurrencySQL;
+import com.github.TKnudsen.currency.model.io.sql.StratoCurrencySQL;
 
 public class CurrencyLookupFilesToDatabase {
 
@@ -30,15 +30,15 @@ public class CurrencyLookupFilesToDatabase {
 			System.out.println(file.getAbsolutePath());
 			CurrencyLookupJsonObject dailyCurrencyLookup = CurrencyLookupJsonIO.loadFile(file.getAbsolutePath());
 
-			if (!CurrencySQL.tableExists())
+			if (!StratoCurrencySQL.tableExists())
 				try {
-					CurrencySQL.createTable(dailyCurrencyLookup);
+					StratoCurrencySQL.createTable(dailyCurrencyLookup);
 				} catch (SQLException e) {
 					e.printStackTrace();
 				}
 
-			CurrencySQL.addMissingColumns(dailyCurrencyLookup);
-			CurrencySQL.insertCurrency(dailyCurrencyLookup);
+			StratoCurrencySQL.addMissingColumns(dailyCurrencyLookup);
+			StratoCurrencySQL.insertCurrency(dailyCurrencyLookup);
 			
 			Threads.sleep(1000);
 		}

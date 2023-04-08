@@ -12,6 +12,7 @@ public class CurrencyDateObjects {
 	public static final LongParser longParser = new LongParser();
 
 	public static final String DATE_ATTRIBUTE = "Date";
+	public static final String DATE_STRING = "DateString";
 	public static final String DATE_TIMESTAMP = "Timestamp";
 	public static final String BASE_CURRENCY = "BaseCurrency";
 

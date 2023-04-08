@@ -39,7 +39,7 @@ import com.github.TKnudsen.currency.data.currency.CurrencyDateObjects;
  * bit tedious but at least a web-based solution.
  * 
  */
-public class CurrencySQL {
+public class StratoCurrencySQL implements ICurrencySource {
 
 	// JDBC driver name and database URL
 	static final String JDBC_DRIVER = "com.mysql.jdbc.Driver";
@@ -330,7 +330,7 @@ public class CurrencySQL {
 	}
 
 	@SuppressWarnings("unchecked")
-	private static <T> T parseAttribute(String attribute, Object value) {
+	public static <T> T parseAttribute(String attribute, Object value) {
 
 		if (attribute.equals(CurrencyDateObjects.DATE_ATTRIBUTE))
 			return (T) String.valueOf(value);
@@ -346,6 +346,36 @@ public class CurrencySQL {
 			return (T) ParserTools.parseLong(value);
 
 		return (T) ParserTools.parseFloat(value);
+	}
+
+	@Override
+	public List<CurrencyDateObject> selectDailyCurrencies() throws SQLException {
+		return selectCurrencies();
+	}
+
+	/**
+	 * write to database
+	 */
+	public static void uploadCurrencyDateObjecty(CurrencyDateObject currencyDateObject) {
+		if (!StratoCurrencySQL.tableExists())
+			try {
+				// create table
+				StratoCurrencySQL.createTable(currencyDateObject);
+			} catch (SQLException e) {
+				e.printStackTrace();
+			}
+
+		StratoCurrencySQL.addMissingColumns(currencyDateObject);
+
+		StratoCurrencySQL.insertCurrency(currencyDateObject);
+	}
+
+	@Override
+	/**
+	 * write to database
+	 */
+	public void uploadCurrenciesForDate(CurrencyDateObject currencyDateObject) {
+		uploadCurrencyDateObjecty(currencyDateObject);
 	}
 
 }

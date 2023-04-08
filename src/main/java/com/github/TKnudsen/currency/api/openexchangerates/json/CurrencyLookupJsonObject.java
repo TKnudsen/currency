@@ -9,7 +9,7 @@ import com.github.TKnudsen.ComplexDataObject.model.io.parsers.objects.BooleanPar
 import com.github.TKnudsen.currency.data.currency.CurrencyDateObject;
 import com.github.TKnudsen.currency.data.currency.CurrencyDateObjects;
 
-public class CurrencyLookupJsonObject extends JSONObject implements CurrencyDateObject {
+public final class CurrencyLookupJsonObject extends JSONObject implements CurrencyDateObject {
 
 	private JSONObject currencySourceObject;
 
@@ -29,16 +29,21 @@ public class CurrencyLookupJsonObject extends JSONObject implements CurrencyDate
 		if (currencySourceObject == null)
 			return Double.NaN;
 
-		if (currency.equals("USD"))
-			return 1.0;
+//		if (currency.equals("USD"))
+//			return 1.0;
 
 		try {
 			if (currencySourceObject.get("rates") == null)
 				return null;
 
 			JSONObject rates = currencySourceObject.getJSONObject("rates");
-			if (rates.get(currency) == null)
+
+			if (currency.toUpperCase().equals("ZAC"))
+				return getRateForCurrency("ZAR") * 100;
+			else if (!rates.has(currency)) {
+				System.err.println("CurrencyLookupJsonObject: unknown currency: " + currency);
 				return null;
+			}
 
 			Object value = rates.get(currency);
 			if (value instanceof Number)

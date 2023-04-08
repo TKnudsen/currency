@@ -31,6 +31,9 @@ public class CurrencyValueParser extends DoubleParser {
 		if (object.equals("NaN"))
 			return Double.NaN;
 
+		if (object instanceof Boolean)
+			return Double.NaN;
+
 		Double d = super.apply(object);
 
 		if (d != null && !Double.isNaN(d))

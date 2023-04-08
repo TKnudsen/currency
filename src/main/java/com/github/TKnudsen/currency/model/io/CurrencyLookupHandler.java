@@ -1,8 +1,8 @@
 package com.github.TKnudsen.currency.model.io;
 
 import java.sql.SQLException;
-import java.text.ParseException;
 import java.util.Calendar;
+import java.util.Collection;
 import java.util.Date;
 import java.util.HashSet;
 import java.util.List;
@@ -21,7 +21,8 @@ import com.github.TKnudsen.currency.api.openexchangerates.exceptions.CurrencyLoo
 import com.github.TKnudsen.currency.api.openexchangerates.json.CurrencyLookupJsonIO;
 import com.github.TKnudsen.currency.api.openexchangerates.json.CurrencyLookupJsonObject;
 import com.github.TKnudsen.currency.data.currency.CurrencyDateObject;
-import com.github.TKnudsen.currency.model.io.sql.CurrencySQL;
+import com.github.TKnudsen.currency.model.io.sql.ICurrencySource;
+import com.github.TKnudsen.currency.model.io.sql.StratoCurrencySQL;
 import com.github.TKnudsen.currency.model.io.web.CurrencyLookupParser;
 import com.github.TKnudsen.currency.model.tools.DateFormatTools;
 import com.github.TKnudsen.timeseries.operations.tools.DateTools;
@@ -31,6 +32,12 @@ public class CurrencyLookupHandler {
 //	private static final String currencyLookupStorageFolder = "F:/data/currency/";
 //	private static final String currencyLookupStorageFolder = ".\\data\\currency\\lookup\\";
 
+	private static ICurrencySource currencySource;
+
+	/**
+	 * was private, but now it is possible to set if even from an inheriting
+	 * library. necessary since Strato is not the only currency lookup any more.
+	 */
 	private static SortedMap<String, CurrencyDateObject> currencyLazyLookup;
 	private static boolean currencyLazyLookupProcessRunning = false;
 	private static Set<String> apiAccess = new HashSet<>();
@@ -130,17 +137,23 @@ public class CurrencyLookupHandler {
 			if (dailyCurrencyLookup.toString().contains("Historical rates for the requested date are not available"))
 				throw new CurrencyDateNotAvailableException();
 
-			// write to database
-			// create table
-			if (!CurrencySQL.tableExists())
-				try {
-					CurrencySQL.createTable(dailyCurrencyLookup);
-				} catch (SQLException e) {
-					e.printStackTrace();
-				}
-
-			CurrencySQL.addMissingColumns(dailyCurrencyLookup);
-			CurrencySQL.insertCurrency(dailyCurrencyLookup);
+			if (currencySource == null) {
+				System.err.println(
+						"CurrencyLookupHandler: unable to store daily currency data in database. use the setCurrencySource function to add a data source upfront.");
+			} else {
+				currencySource.uploadCurrenciesForDate(dailyCurrencyLookup);
+			}
+			if (!(currencySource instanceof StratoCurrencySQL)) {
+				// write to database, create table first
+				if (!StratoCurrencySQL.tableExists())
+					try {
+						StratoCurrencySQL.createTable(dailyCurrencyLookup);
+					} catch (SQLException e) {
+						e.printStackTrace();
+					}
+				StratoCurrencySQL.addMissingColumns(dailyCurrencyLookup);
+				StratoCurrencySQL.insertCurrency(dailyCurrencyLookup);
+			}
 
 			getcurrencyLazyLookup().put(internalDate, dailyCurrencyLookup);
 
@@ -171,11 +184,17 @@ public class CurrencyLookupHandler {
 				Threads.sleep(25);
 
 		if (currencyLazyLookup == null) {
+			if (currencySource == null) {
+				System.err.println(
+						"CurrencyLookupHandler: unable to retrieve data from database use the static setCurrencySource function to add a data source upfront.");
+				return null;
+			}
 			currencyLazyLookupProcessRunning = true;
 			try {
 				currencyLazyLookup = new TreeMap<String, CurrencyDateObject>();
 
-				List<CurrencyDateObject> currencies = CurrencySQL.selectCurrencies();
+//				List<CurrencyDateObject> currencies = StratoCurrencySQL.selectCurrencies();
+				List<CurrencyDateObject> currencies = currencySource.selectDailyCurrencies();
 				if (currencies != null && !currencies.isEmpty())
 					for (CurrencyDateObject cdo : currencies)
 						currencyLazyLookup.put(cdo.getCurrencyDateUTC(), cdo);
@@ -196,6 +215,25 @@ public class CurrencyLookupHandler {
 		}
 
 		return currencyLazyLookup;
+	}
+
+	public static void setCurrencyLookup(Collection<CurrencyDateObject> currencies) {
+		if (currencies != null && !currencies.isEmpty()) {
+			currencyLazyLookup = new TreeMap<String, CurrencyDateObject>();
+
+			for (CurrencyDateObject cdo : currencies)
+				currencyLazyLookup.put(cdo.getCurrencyDateUTC(), cdo);
+		}
+	}
+
+	/**
+	 * evil, I know...
+	 * 
+	 * @param currencySource
+	 * @throws SQLException
+	 */
+	public static void setCurrencySource(ICurrencySource currencySource) throws SQLException {
+		CurrencyLookupHandler.currencySource = currencySource;
 	}
 
 // /**

@@ -4,7 +4,6 @@ import java.util.function.Function;
 
 import javax.swing.JFrame;
 import javax.swing.JOptionPane;
-import javax.swing.SwingUtilities;
 
 public class CurrenciesCurrencyConversionTransform implements Function<String, Currencies> {
 
@@ -27,6 +26,11 @@ public class CurrenciesCurrencyConversionTransform implements Function<String, C
 		if (retrieveEnum != null)
 			return retrieveEnum;
 
+		String curr = currency.toUpperCase();
+		retrieveEnum = Currencies.retrieveEnum(curr);
+		if (retrieveEnum != null)
+			return retrieveEnum;
+
 		switch (currency) {
 		case "Euro":
 			return Currencies.EUR;
@@ -38,6 +42,8 @@ public class CurrenciesCurrencyConversionTransform implements Function<String, C
 			return Currencies.GBP;
 		case "MXP":
 			return Currencies.MXN;
+		case "ZAc":
+			return Currencies.ZAC;// south African cent (not Rand ZAR)
 		default:
 			if (!throwErrorDialogOnFail)
 				return null;

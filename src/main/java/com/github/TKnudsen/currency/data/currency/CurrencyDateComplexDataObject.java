@@ -1,5 +1,6 @@
 package com.github.TKnudsen.currency.data.currency;
 
+import java.util.Date;
 import java.util.LinkedHashSet;
 import java.util.Objects;
 import java.util.Set;
@@ -7,17 +8,20 @@ import java.util.Set;
 import com.github.TKnudsen.ComplexDataObject.data.complexDataObject.ComplexDataObject;
 import com.github.TKnudsen.ComplexDataObject.model.io.parsers.objects.BooleanParser;
 import com.github.TKnudsen.ComplexDataObject.model.io.parsers.objects.DoubleParser;
+import com.github.TKnudsen.currency.model.tools.DateFormatTools;
 
 public class CurrencyDateComplexDataObject extends ComplexDataObject implements CurrencyDateObject {
 
 	private static DoubleParser doubleParser = new DoubleParser();
+
+	private String baseCurrency = "USD";
 
 	public CurrencyDateComplexDataObject(String currencyDate) {
 		Objects.requireNonNull(currencyDate);
 
 		CurrencyDateObjects.validateDateFormat(currencyDate);
 
-		add(CurrencyDateObjects.DATE_ATTRIBUTE, currencyDate);
+		add(CurrencyDateObjects.DATE_STRING, currencyDate);
 	}
 
 	@Override
@@ -29,12 +33,22 @@ public class CurrencyDateComplexDataObject extends ComplexDataObject implements 
 
 	@Override
 	public String getCurrencyDateUTC() {
-		return getAttribute(CurrencyDateObjects.DATE_ATTRIBUTE).toString();
+		Date date = null;
+		if (containsAttribute(CurrencyDateObjects.DATE_STRING))
+			return getAttribute(CurrencyDateObjects.DATE_STRING).toString();
+		else {
+			date = (Date) getAttribute(CurrencyDateObjects.DATE_ATTRIBUTE);
+			return DateFormatTools.pruneDate(date);
+		}
 	}
 
 	@Override
 	public String getBaseCurrency() {
-		return "USD";
+		return baseCurrency;
+	}
+
+	public void setBaseCurrency(String baseCurrency) {
+		this.baseCurrency = baseCurrency;
 	}
 
 	@Override
@@ -45,6 +59,8 @@ public class CurrencyDateComplexDataObject extends ComplexDataObject implements 
 
 		for (String attribute : attributes2)
 			if (attribute.equals(CurrencyDateObjects.DATE_ATTRIBUTE))
+				continue;
+			else if (attribute.equals(CurrencyDateObjects.DATE_STRING))
 				continue;
 			else if (attribute.equals(CurrencyDateObjects.DATE_ATTRIBUTE))
 				continue;
@@ -66,7 +82,10 @@ public class CurrencyDateComplexDataObject extends ComplexDataObject implements 
 
 	@Override
 	public Long getTimestampUTC() {
-		return (Long) getAttribute(CurrencyDateObjects.DATE_TIMESTAMP);
+		if (containsAttribute(CurrencyDateObjects.DATE_TIMESTAMP))
+			return (Long) getAttribute(CurrencyDateObjects.DATE_TIMESTAMP);
+		else
+			return ((Date) getAttribute(CurrencyDateObjects.DATE_ATTRIBUTE)).getTime();
 	}
 
 	@Override

@@ -15,6 +15,8 @@ import java.util.Locale;
 public class DateFormatTools {
 
 	private static final SimpleDateFormat dateFormatFileSystem = new SimpleDateFormat("yyyy-MM-dd", Locale.GERMANY);
+	private static final SimpleDateFormat dateTimeFormatFileSystem = new SimpleDateFormat("yyyy-MM-dd HH-mm-ss-SSSS",
+			Locale.GERMANY);
 
 	/**
 	 * formats a date to the predefined GlobalConstantsStocks.dateFormatFileSystem,
@@ -93,6 +95,20 @@ public class DateFormatTools {
 
 	public static Date parse(String dateString) throws ParseException {
 		return dateFormatFileSystem.parse(dateString);
+	}
+
+	public static String formatDateAndTime(Date date) {
+		return dateTimeFormatFileSystem.format(date);
+	}
+
+	public static Date formatDateAndTime(String dateString) {
+		try {
+			return dateTimeFormatFileSystem.parse(dateString);
+		} catch (ParseException e) {
+			e.printStackTrace();
+		}
+
+		return null;
 	}
 
 	/**

@@ -1,11 +1,9 @@
-<project xmlns="http://maven.apache.org/POM/4.0.0"
-	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-	xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
 	<modelVersion>4.0.0</modelVersion>
 
 	<groupId>com.github.tknudsen</groupId>
 	<artifactId>currency</artifactId>
-	<version>0.0.2-SNAPSHOT</version>
+	<version>0.0.3-SNAPSHOT</version>
 
 	<distributionManagement>
 		<snapshotRepository>
@@ -73,22 +71,22 @@
 		<dependency>
 			<groupId>com.github.tknudsen</groupId>
 			<artifactId>complex-data-object</artifactId>
-			<version>0.2.14-SNAPSHOT</version>
+			<version>0.2.15-SNAPSHOT</version>
 		</dependency>
 		<dependency>
 			<groupId>com.github.tknudsen</groupId>
 			<artifactId>dm-and-ml</artifactId>
-			<version>0.0.4</version>
+			<version>0.0.6-SNAPSHOT</version>
 		</dependency>
 		<dependency>
 			<groupId>com.github.tknudsen</groupId>
 			<artifactId>attribute-analyzer</artifactId>
-			<version>0.0.8</version>
+			<version>0.0.10-SNAPSHOT</version>
 		</dependency>
 		<dependency>
 			<groupId>com.github.tknudsen</groupId>
 			<artifactId>time-series</artifactId>
-			<version>0.0.8</version>
+			<version>0.0.9-SNAPSHOT</version>
 		</dependency>
 
 		<dependency>
@@ -141,7 +139,7 @@
 				</executions>
 			</plugin>
 			<plugin>
-				<groupId>org.apache.maven.plugins</groupId>
+				<!--<groupId>org.apache.maven.plugins</groupId>
 				<artifactId>maven-gpg-plugin</artifactId>
 				<version>1.6</version>
 				<executions>
@@ -151,6 +149,27 @@
 						<goals>
 							<goal>sign</goal>
 						</goals>
+					</execution>
+				</executions>-->
+				<groupId>org.simplify4u.plugins</groupId>
+				<artifactId>sign-maven-plugin</artifactId>
+				<version>1.0.1</version>
+				<executions>
+					<execution>
+						<goals>
+							<goal>sign</goal>
+						</goals>
+						<configuration>
+							<keyId>
+								<!-- key id in hex, optional -->
+							</keyId>
+							<keyPass>
+								<!-- private key passphrase, can be encrypted -->
+							</keyPass>
+							<keyFile>
+								<!-- private key file location -->
+							</keyFile>
+						</configuration>
 					</execution>
 				</executions>
 			</plugin>
