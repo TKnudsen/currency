@@ -1,12 +1,9 @@
 package com.github.TKnudsen.currency.model.io.web;
 
 import java.io.BufferedReader;
-import java.io.BufferedWriter;
-import java.io.FileWriter;
 import java.io.IOException;
 import java.io.InputStream;
 import java.io.InputStreamReader;
-import java.io.Writer;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.util.Date;
@@ -14,6 +11,7 @@ import java.util.Date;
 import org.apache.http.HttpStatus;
 import org.json.JSONObject;
 
+import com.JB.toolsLib.tools.FileTools;
 import com.github.TKnudsen.currency.api.openexchangerates.CurrencyLookupAPIKeys;
 import com.github.TKnudsen.currency.api.openexchangerates.exceptions.CurrencyLookupException;
 import com.github.TKnudsen.currency.api.openexchangerates.json.CurrencyLookupJsonObject;
@@ -76,21 +74,11 @@ public class CurrencyLookupParser {
 	}
 
 	private static void printRequest(String date) {
-
 		StackTraceElement[] stackTrace = Thread.currentThread().getStackTrace();
 		StackTraceElement element = stackTrace[stackTrace.length - 1];
 
 		String line = DateFormatTools.pruneDate(new Date()) + "\t" + date + "\t" + element.getFileName();
 
-		Writer output;
-
-		try {
-			output = new BufferedWriter(new FileWriter(fileName, true));
-			output.append(line);
-			output.append("\n");
-			output.close();
-		} catch (IOException e) {
-			e.printStackTrace();
-		}
+		FileTools.writeToFile(fileName, line, true);
 	}
 }
