@@ -28,7 +28,7 @@ public class DateFormatTools {
 	 * @param date
 	 * @return
 	 */
-	public static Date formatDate(Date date) {
+	public static synchronized Date formatDate(Date date) {
 		if (date == null)
 			return null;
 
