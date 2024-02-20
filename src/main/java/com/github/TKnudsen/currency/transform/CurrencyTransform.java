@@ -77,10 +77,12 @@ public class CurrencyTransform implements Function<Date, Double> {
 
 		Double valueSourceRelativeToBaseCurrency = object.getRateForCurrency(sourceCurrencyEnum.name());
 		if (sourceCurrencyEnum.equals(Currencies.ZAC))
-			valueSourceRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name()) * 100.0;
+			valueSourceRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name());
+//		valueSourceRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name()) * 100.0;
 		Double valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(destinationCurrencyEnum.name());
 		if (destinationCurrencyEnum.equals(Currencies.ZAC))
-			valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name()) * 100.0;
+			valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name());
+//		valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name()) * 100.0;
 
 		if (valueSourceRelativeToBaseCurrency != null && valueDestinationRelativeToBaseCurrency != null)
 			if (!Double.isNaN(valueSourceRelativeToBaseCurrency)
