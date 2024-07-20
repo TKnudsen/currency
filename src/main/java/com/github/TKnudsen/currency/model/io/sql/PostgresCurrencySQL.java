@@ -89,6 +89,8 @@ public class PostgresCurrencySQL implements ICurrencySource {
 			cdo = (CurrencyDateComplexDataObject) currencyDateObject;
 		else {
 			cdo = new CurrencyDateComplexDataObject(currencyDateObject.getCurrencyDateUTC());
+			// TODO do not expect that currencies are sorted. Change in the KeyValueObject
+			// does not guarantee this any more
 			for (String currency : currencyDateObject.currencies())
 				cdo.add(currency.toLowerCase(), currencyDateObject.getRateForCurrency(currency));
 		}

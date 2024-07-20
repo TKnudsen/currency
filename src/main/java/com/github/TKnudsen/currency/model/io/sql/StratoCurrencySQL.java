@@ -124,6 +124,9 @@ public class StratoCurrencySQL implements ICurrencySource {
 		cdo.add(CurrencyDateObjects.DATE_ATTRIBUTE, currency.getCurrencyDateUTC());
 		cdo.add(CurrencyDateObjects.DATE_TIMESTAMP, currency.getTimestampUTC());
 		cdo.add(CurrencyDateObjects.BASE_CURRENCY, currency.getBaseCurrency());
+
+		// TODO do not expect that currencies are sorted. Change in the KeyValueObject
+		// does not guarantee this any more
 		for (String c : currency.currencies())
 			cdo.add(c, currency.getRateForCurrency(c));
 
