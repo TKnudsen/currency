@@ -3,7 +3,6 @@ package com.github.TKnudsen.currency.model.io.sql;
 import java.sql.Connection;
 import java.sql.SQLException;
 import java.text.DateFormat;
-import java.text.ParseException;
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -73,6 +72,11 @@ public class PostgresCurrencySQL implements ICurrencySource {
 			i++;
 			out.add(c);
 		}
+
+		// ID is interpreted as 0 even if null
+		// which causes evil map collisions in the complex data container
+		for (CurrencyDateObject cdo : out)
+			((CurrencyDateComplexDataObject) cdo).add("ID", null);
 
 		return out;
 	}

@@ -15,7 +15,7 @@ import java.util.Locale;
 public class DateFormatTools {
 
 	public static final SimpleDateFormat dateFormatMonthly = new SimpleDateFormat("yyyy-MM", Locale.GERMANY);
-	private static final SimpleDateFormat dateFormatFileSystem = new SimpleDateFormat("yyyy-MM-dd", Locale.GERMANY);
+	public static final SimpleDateFormat dateFormatFileSystem = new SimpleDateFormat("yyyy-MM-dd", Locale.GERMANY);
 	private static final SimpleDateFormat dateTimeFormatFileSystem = new SimpleDateFormat("yyyy-MM-dd HH-mm-ss-SSSS",
 			Locale.GERMANY);
 

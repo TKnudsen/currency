@@ -116,7 +116,7 @@ public class StratoCurrencySQL implements ICurrencySource {
 		for (CurrencyDateObject currency : currencyDateObjects)
 			list.add(wrapToComplexDataObject(currency));
 
-		return new ComplexDataContainer(list);
+		return new ComplexDataContainer(list, "Date");
 	}
 
 	private static ComplexDataObject wrapToComplexDataObject(CurrencyDateObject currency) {
