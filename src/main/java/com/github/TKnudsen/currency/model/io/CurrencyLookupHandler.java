@@ -29,8 +29,11 @@ import com.github.TKnudsen.timeseries.operations.tools.DateTools;
 
 public class CurrencyLookupHandler {
 
-//	private static final String currencyLookupStorageFolder = "F:/data/currency/";
-//	private static final String currencyLookupStorageFolder = ".\\data\\currency\\lookup\\";
+	/**
+	 * this folder is not part of the global unification of file IO locations.
+	 * Reason: it lives isolated, in the currency library
+	 */
+	private static final String folder = "./data/currency/lookup/";
 
 	private static ICurrencySource currencySource;
 
@@ -159,7 +162,7 @@ public class CurrencyLookupHandler {
 
 			// save JSON, not necessary any more but for file-based data set purposes
 			if (!dailyCurrencyLookup.toString().contains("Access restricted until"))
-				CurrencyLookupJsonIO.writeFile("./data/currency/lookup/" + internalDate + ".json", dailyCurrencyLookup);
+				CurrencyLookupJsonIO.writeFile(folder + internalDate + ".json", dailyCurrencyLookup);
 			else {
 				System.err.println(
 						"CurrencyLookupHandler.getCurrencyLookup: returned data with restricted access exception");
