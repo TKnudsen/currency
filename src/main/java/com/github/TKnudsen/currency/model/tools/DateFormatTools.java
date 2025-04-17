@@ -5,6 +5,9 @@ import java.text.SimpleDateFormat;
 import java.util.Calendar;
 import java.util.Date;
 import java.util.Locale;
+import java.util.Objects;
+
+import com.github.TKnudsen.timeseries.operations.tools.DateTools;
 
 /**
  * the main motivation for this little helper is that sometimes the
@@ -121,5 +124,23 @@ public class DateFormatTools {
 	 */
 	public static String today() {
 		return pruneDate(new Date());
+	}
+	
+	/**
+	 * retrieves the last week day (where the stock market should have had opened).
+	 * Formats a date to the predefined GlobalConstantsStocks.dateFormatFileSystem,
+	 * which is (YYYY-MM-dd).
+	 * 
+	 * @param date
+	 * @return
+	 */
+	public static Date lastWeekDayInDateFormat(Date date) {
+		Objects.requireNonNull(date);
+
+		Date date2 = new Date(date.getTime());
+		while (DateTools.isWeekend(date2))
+			date2 = DateTools.addDateOrTime(date2, Calendar.DATE, -1);
+
+		return DateFormatTools.formatDate(date2);
 	}
 }

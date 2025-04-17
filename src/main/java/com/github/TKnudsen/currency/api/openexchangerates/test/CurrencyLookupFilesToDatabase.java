@@ -6,7 +6,7 @@ import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.List;
 
-import com.github.TKnudsen.ComplexDataObject.model.io.FileUtils;
+import com.github.TKnudsen.ComplexDataObject.model.tools.FileUtils;
 import com.github.TKnudsen.ComplexDataObject.model.tools.Threads;
 import com.github.TKnudsen.currency.api.openexchangerates.CurrencyDateNotAvailableException;
 import com.github.TKnudsen.currency.api.openexchangerates.json.CurrencyLookupJsonIO;

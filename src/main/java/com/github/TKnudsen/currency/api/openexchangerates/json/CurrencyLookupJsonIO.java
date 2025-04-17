@@ -3,11 +3,11 @@ package com.github.TKnudsen.currency.api.openexchangerates.json;
 import java.io.File;
 import java.io.IOException;
 
-import com.JB.toolsLib.tools.FileTools;
 import com.fasterxml.jackson.annotation.JsonAutoDetect.Visibility;
 import com.fasterxml.jackson.annotation.PropertyAccessor;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.fasterxml.jackson.databind.SerializationFeature;
+import com.github.TKnudsen.ComplexDataObject.model.tools.FileUtils;
 
 public class CurrencyLookupJsonIO {
 
@@ -17,7 +17,7 @@ public class CurrencyLookupJsonIO {
 		if (mapper == null)
 			createObjectMapper();
 
-		String directoryName = FileTools.getDirectoryName(fileName);
+		String directoryName = FileUtils.getDirectoryName(fileName);
 		new File(directoryName).mkdirs();
 
 		File file = new File(fileName);

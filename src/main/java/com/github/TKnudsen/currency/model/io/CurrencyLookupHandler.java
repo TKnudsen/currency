@@ -39,7 +39,7 @@ public class CurrencyLookupHandler {
 
 	/**
 	 * was private, but now it is possible to set if even from an inheriting
-	 * library. necessary since Strato is not the only currency lookup any more.
+	 * library. Necessary since Strato is not the only currency lookup any more.
 	 */
 	private static SortedMap<String, CurrencyDateObject> currencyLazyLookup;
 	private static boolean currencyLazyLookupProcessRunning = false;
