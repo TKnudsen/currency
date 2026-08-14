@@ -1,114 +1,228 @@
 package com.github.TKnudsen.currency.transform;
 
+import java.sql.SQLException;
 import java.util.Calendar;
 import java.util.Date;
 import java.util.Objects;
 import java.util.function.Function;
 
-import javax.swing.JFrame;
-import javax.swing.JOptionPane;
-
+import com.github.TKnudsen.ComplexDataObject.model.tools.DateTools;
 import com.github.TKnudsen.currency.api.openexchangerates.CurrencyDateNotAvailableException;
 import com.github.TKnudsen.currency.data.currency.CurrencyDateObject;
 import com.github.TKnudsen.currency.model.io.CurrencyLookupHandler;
-import com.github.TKnudsen.timeseries.operations.tools.DateTools;
+import com.github.TKnudsen.currency.model.io.CurrencyLookupHandlerRegistry;
 
+/**
+ * <p>
+ * Transforms a {@link Date} into a currency exchange rate multiplier between a
+ * source and destination currency.
+ * </p>
+ *
+ * <p>
+ * This class uses a {@link CurrencyLookupHandler} to retrieve exchange-rate
+ * data for the requested date.
+ * </p>
+ *
+ * <p>
+ * Example one-off use:
+ * </p>
+ *
+ * <pre>
+ * double rate = CurrencyTransform.transform(handler, "USD", "EUR", someDate);
+ * </pre>
+ *
+ * <p>
+ * Example functional use:
+ * </p>
+ *
+ * <pre>
+ * Function&lt;Date, Double&gt; lookup = new CurrencyTransform(handler, "USD", "EUR");
+ * </pre>
+ *
+ * @version 2.0 revised in March 2026
+ * @since 2022
+ */
 public class CurrencyTransform implements Function<Date, Double> {
 
-	private Currencies sourceCurrencyEnum;
-	private Currencies destinationCurrencyEnum;
+	private static final int MAX_LOOKBACK_DAYS = 7;
+
+	private final CurrencyLookupHandler currencyLookupHandler;
+	private final Currencies sourceCurrencyEnum;
+	private final Currencies destinationCurrencyEnum;
 	private final boolean tryWithOlderDateWhenNoInformationAvailable;
 
 	public CurrencyTransform(String sourceCurrency, String destinationCurrency) {
-		this(sourceCurrency, destinationCurrency, true);
+		this(CurrencyLookupHandlerRegistry.getDefaultHandler(), sourceCurrency, destinationCurrency, true);
 	}
 
 	public CurrencyTransform(String sourceCurrency, String destinationCurrency,
 			boolean tryWithOlderDateWhenNoInformationAvailable) {
+		this(CurrencyLookupHandlerRegistry.getDefaultHandler(), sourceCurrency, destinationCurrency,
+				tryWithOlderDateWhenNoInformationAvailable);
+	}
+
+	/**
+	 * Creates a currency transform with fallback to older dates enabled.
+	 *
+	 * @param currencyLookupHandler handler used for currency lookup
+	 * @param sourceCurrency        source currency code, for example {@code "USD"}
+	 * @param destinationCurrency   destination currency code, for example
+	 *                              {@code "EUR"}
+	 */
+	public CurrencyTransform(CurrencyLookupHandler currencyLookupHandler, String sourceCurrency,
+			String destinationCurrency) {
+		this(currencyLookupHandler, sourceCurrency, destinationCurrency, true);
+	}
+
+	/**
+	 * Creates a currency transform.
+	 *
+	 * @param currencyLookupHandler                      handler used for currency
+	 *                                                   lookup
+	 * @param sourceCurrency                             source currency code, for
+	 *                                                   example {@code "USD"}
+	 * @param destinationCurrency                        destination currency code,
+	 *                                                   for example {@code "EUR"}
+	 * @param tryWithOlderDateWhenNoInformationAvailable whether to retry with older
+	 *                                                   dates when no data is
+	 *                                                   available for the requested
+	 *                                                   date
+	 */
+	public CurrencyTransform(CurrencyLookupHandler currencyLookupHandler, String sourceCurrency,
+			String destinationCurrency, boolean tryWithOlderDateWhenNoInformationAvailable) {
+
+		this.currencyLookupHandler = Objects.requireNonNull(currencyLookupHandler,
+				"currencyLookupHandler must not be null");
+		Objects.requireNonNull(sourceCurrency, "sourceCurrency must not be null");
+		Objects.requireNonNull(destinationCurrency, "destinationCurrency must not be null");
+
 		CurrenciesCurrencyConversionTransform transform = new CurrenciesCurrencyConversionTransform();
-		sourceCurrencyEnum = transform.apply(sourceCurrency);
-		destinationCurrencyEnum = transform.apply(destinationCurrency);
+
+		String normalizedSource = sourceCurrency.toUpperCase();
+		String normalizedDestination = destinationCurrency.toUpperCase();
+
+		this.sourceCurrencyEnum = Objects.requireNonNull(transform.apply(normalizedSource),
+				"sourceCurrency could not be converted: " + sourceCurrency);
+
+		this.destinationCurrencyEnum = Objects.requireNonNull(transform.apply(normalizedDestination),
+				"destinationCurrency could not be converted: " + destinationCurrency);
 
 		this.tryWithOlderDateWhenNoInformationAvailable = tryWithOlderDateWhenNoInformationAvailable;
 	}
 
+	/**
+	 * Returns the exchange rate multiplier for the given date.
+	 *
+	 * @param date date for which to look up the exchange rate
+	 * @return exchange rate from source to destination currency
+	 */
 	@Override
-	public Double apply(Date t) {
+	public Double apply(Date date) {
+		Objects.requireNonNull(date, "date must not be null");
+
 		if (sourceCurrencyEnum.equals(destinationCurrencyEnum))
 			return 1.0;
 
-		CurrencyDateObject object;
-		try {
-			object = CurrencyLookupHandler.getCurrencyLookup(t);
-		} catch (CurrencyDateNotAvailableException e) {
-			if (tryWithOlderDateWhenNoInformationAvailable) {
-				Date minusOne = DateTools.addDateOrTime(t, Calendar.DATE, -1);
-				return apply(minusOne);
-			} else
-				throw new IllegalArgumentException("CurrencyTransform has a problem with the given date: " + t);
+		Date lookupDate = date;
+		int maxAttempts = tryWithOlderDateWhenNoInformationAvailable ? MAX_LOOKBACK_DAYS + 1 : 1;
+
+		for (int attempt = 0; attempt < maxAttempts; attempt++) {
+			try {
+				CurrencyDateObject object = currencyLookupHandler.getCurrencyLookup(lookupDate);
+				if (object == null)
+					throw new IllegalArgumentException(
+							"CurrencyTransform: lookup returned null for date " + lookupDate);
+
+				return apply(object);
+			} catch (CurrencyDateNotAvailableException e) {
+				if (attempt + 1 >= maxAttempts) {
+					int fallbackAttempts = Math.max(0, maxAttempts - 1);
+					throw new IllegalArgumentException("CurrencyTransform: no data available for date " + date
+							+ " after " + fallbackAttempts + " fallback attempt(s)", e);
+				}
+
+				lookupDate = DateTools.addDateOrTime(lookupDate, Calendar.DATE, -1);
+			} catch (SQLException e) {
+				throw new IllegalArgumentException(
+						"CurrencyTransform: database error during lookup for date " + lookupDate, e);
+			}
 		}
 
-		if (object != null) {
-			return apply(object);
-//			Double valueSourceRelativeToBaseCurrency = object.getRateForCurrency(sourceCurrencyEnum.name());
-//			Double valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(destinationCurrencyEnum.name());
-//
-//			if (valueSourceRelativeToBaseCurrency != null && valueDestinationRelativeToBaseCurrency != null)
-//				if (!Double.isNaN(valueSourceRelativeToBaseCurrency)
-//						&& !Double.isNaN(valueDestinationRelativeToBaseCurrency))
-//					return valueDestinationRelativeToBaseCurrency / valueSourceRelativeToBaseCurrency;
-		} else {
-			JOptionPane.showMessageDialog(new JFrame(), "CurrencyTransform: unable to lookup data for date " + t + ".");
-		}
-
-		JOptionPane.showMessageDialog(new JFrame(), "CurrencyTransform: unable to transform " + sourceCurrencyEnum
-				+ " into " + destinationCurrencyEnum + ".");
-
-		throw new IllegalArgumentException(
-				"CurrencyTransform has a problem with one of the enums: " + sourceCurrencyEnum.name() + " or "
-						+ destinationCurrencyEnum.name() + ". CurrencyLookupJsonObject: " + object);
+		throw new IllegalArgumentException("CurrencyTransform: no data available for date " + date);
 	}
 
+	/**
+	 * Returns the exchange rate multiplier from the given currency object.
+	 *
+	 * @param object pre-fetched currency data
+	 * @return exchange rate from source to destination currency
+	 */
 	public Double apply(CurrencyDateObject object) {
+		Objects.requireNonNull(object, "currencyDateObject must not be null");
+
 		if (sourceCurrencyEnum.equals(destinationCurrencyEnum))
 			return 1.0;
 
-		Objects.requireNonNull(object);
+		Double sourceRate = getRateForCurrency(object, sourceCurrencyEnum);
+		Double destinationRate = getRateForCurrency(object, destinationCurrencyEnum);
 
-		Double valueSourceRelativeToBaseCurrency = object.getRateForCurrency(sourceCurrencyEnum.name());
-		if (sourceCurrencyEnum.equals(Currencies.ZAC))
-			valueSourceRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name());
-//		valueSourceRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name()) * 100.0;
-		Double valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(destinationCurrencyEnum.name());
-		if (destinationCurrencyEnum.equals(Currencies.ZAC))
-			valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name());
-//		valueDestinationRelativeToBaseCurrency = object.getRateForCurrency(Currencies.ZAR.name()) * 100.0;
+		if (sourceRate != null && destinationRate != null && !Double.isNaN(sourceRate)
+				&& !Double.isNaN(destinationRate))
+			return destinationRate / sourceRate;
 
-		if (valueSourceRelativeToBaseCurrency != null && valueDestinationRelativeToBaseCurrency != null)
-			if (!Double.isNaN(valueSourceRelativeToBaseCurrency)
-					&& !Double.isNaN(valueDestinationRelativeToBaseCurrency))
-				return valueDestinationRelativeToBaseCurrency / valueSourceRelativeToBaseCurrency;
-
-		throw new IllegalArgumentException(
-				"CurrencyTransform has a problem with one of the enums: " + sourceCurrencyEnum.name() + " or "
-						+ destinationCurrencyEnum.name() + ". CurrencyLookupJsonObject: " + object);
+		throw new IllegalArgumentException("CurrencyTransform: missing rates for " + sourceCurrencyEnum.name() + " or "
+				+ destinationCurrencyEnum.name() + " in object: " + object);
 	}
 
+	/**
+	 * Returns the lookup handler used by this transform.
+	 *
+	 * @return currency lookup handler
+	 */
+	public CurrencyLookupHandler getCurrencyLookupHandler() {
+		return currencyLookupHandler;
+	}
+
+	/**
+	 * Returns whether this transform retries with older dates.
+	 *
+	 * @return true if fallback to older dates is enabled
+	 */
 	public boolean isTryWithOlderDateWhenNoInformationAvailable() {
 		return tryWithOlderDateWhenNoInformationAvailable;
 	}
 
 	/**
-	 * convenient method to keep internal currency logic out of other classes
-	 * 
-	 * @param sourceCurrency
-	 * @param destinationCurrency
-	 * @param currencyDate
-	 * @return
+	 * Resolves a rate for one currency from the given object.
+	 *
+	 * <p>
+	 * {@code ZAC} is resolved through {@code ZAR}.
+	 * </p>
+	 *
+	 * @param object   currency data
+	 * @param currency currency to resolve
+	 * @return currency rate, or null if unavailable
+	 */
+	private Double getRateForCurrency(CurrencyDateObject object, Currencies currency) {
+		String key = currency.equals(Currencies.ZAC) ? Currencies.ZAR.name() : currency.name();
+		return object.getRateForCurrency(key);
+	}
+
+	/**
+	 * Convenience method for one-off currency conversion on a specific date.
+	 *
+	 * @param sourceCurrency      source currency code, for example {@code "USD"}
+	 * @param destinationCurrency destination currency code, for example
+	 *                            {@code "EUR"}
+	 * @param currencyDate        date for which to look up the exchange rate
+	 * @return exchange rate multiplier from source to destination
 	 */
 	public static double transform(String sourceCurrency, String destinationCurrency, Date currencyDate) {
-		CurrencyTransform currencyTransform = new CurrencyTransform(sourceCurrency, destinationCurrency);
-		double multiplier = currencyTransform.apply(currencyDate);
-		return multiplier;
+
+		Objects.requireNonNull(sourceCurrency, "sourceCurrency must not be null");
+		Objects.requireNonNull(destinationCurrency, "destinationCurrency must not be null");
+		Objects.requireNonNull(currencyDate, "currencyDate must not be null");
+
+		return new CurrencyTransform(sourceCurrency, destinationCurrency).apply(currencyDate);
 	}
 }

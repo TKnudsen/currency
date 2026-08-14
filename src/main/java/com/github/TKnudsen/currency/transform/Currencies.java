@@ -1,9 +1,17 @@
 package com.github.TKnudsen.currency.transform;
 
 /**
+ * <p>
+ * Every currency code OpenExchangeRates supports (plus a handful of
+ * unofficial/alternative ones it also reports on). The authoritative
+ * enumeration {@link com.github.TKnudsen.currency.transform.CurrenciesCurrencyConversionTransform}
+ * resolves arbitrary currency strings into, and {@code CurrencyTransform}
+ * ultimately looks rates up by.
+ * </p>
+ *
  * lookup currencies at
  * https://docs.openexchangerates.org/docs/supported-currencies
- * 
+ *
  * AED United Arab Emirates Dirham
  * 
  * AFN Afghan Afghani
@@ -74,7 +82,7 @@ package com.github.TKnudsen.currency.transform;
  * 
  * COP Colombian Peso
  * 
- * CRC Costa Rican Col�n
+ * CRC Costa Rican Colon
  * 
  * CUC Cuban Convertible Peso
  * 
@@ -146,7 +154,7 @@ package com.github.TKnudsen.currency.transform;
  * 
  * IRR Iranian Rial
  * 
- * ISK Icelandic Kr�na
+ * ISK Icelandic Krona
  * 
  * JEP Jersey Pound
  * 
@@ -220,7 +228,7 @@ package com.github.TKnudsen.currency.transform;
  * 
  * NGN Nigerian Naira
  * 
- * NIO Nicaraguan C�rdoba
+ * NIO Nicaraguan Cordoba
  * 
  * NOK Norwegian Krone
  * 
@@ -276,9 +284,9 @@ package com.github.TKnudsen.currency.transform;
  * 
  * SSP South Sudanese Pound
  * 
- * STD S�o Tom� and Pr�ncipe Dobra
+ * STD Sao Tome and Principe Dobra
  * 
- * SVC Salvadoran Col�n
+ * SVC Salvadoran Colon
  * 
  * SYP Syrian Pound
  * 
@@ -312,7 +320,7 @@ package com.github.TKnudsen.currency.transform;
  * 
  * UZS Uzbekistan Som
  * 
- * VEF Venezuelan Bol�var Fuerte
+ * VEF Venezuelan Bolivar Fuerte
  * 
  * VND Vietnamese Dong
  * 
@@ -396,22 +404,22 @@ package com.github.TKnudsen.currency.transform;
  * 
  * XRP Ripple
  * 
- * VEF_BLKMKT Venezuelan Bol�var (Black Market)
+ * VEF_BLKMKT Venezuelan Bolivar (Black Market)
  * 
- * VEF_SIMADI Venezuelan Bol�var (SIMADI)"
- * 
- * @author jubernar
+ * VEF_SIMADI Venezuelan Bolivar (SIMADI)"
  *
+ * @version 1.0
+ * @since 2022
  */
 public enum Currencies {
 	AED, AFN, ALL, AMD, ANG, AOA, ARS, AUD, AWG, AZN, BAM, BBD, BDT, BGN, BHD, BIF, BMD, BND, BOB, BRL, BSD, BTC, BTN,
-	BWP, BYR, BZD, CAD, CDF, CHF, CLF, CLP, CNY, COP, CRC, CUP, CVE, CZK, DJF, DKK, DOP, DZD, EEK, EGP, ERN, ETB, EUR,
-	FJD, FKP, GBP, GEL, GHS, GIP, GMD, GNF, GTQ, GYD, HKD, HNL, HRK, HTG, HUF, IDR, ILS, INR, IQD, IRR, ISK, JEP, JMD,
-	JOD, JPY, KES, KGS, KHR, KMF, KPW, KRW, KWD, KYD, KZT, LAK, LBP, LKR, LRD, LSL, LTL, LVL, LYD, MAD, MDL, MGA, MKD,
-	MMK, MNT, MOP, MRO, MTL, MUR, MVR, MWK, MXN, MYR, MZN, NAD, NGN, NIO, NOK, NPR, NZD, OMR, PAB, PEN, PGK, PHP, PKR,
-	PLN, PYG, QAR, RON, RSD, RUB, RWF, SAR, SBD, SCR, SDG, SEK, SGD, SHP, SLL, SOS, SRD, STD, SVC, SYP, SZL, THB, TJS,
-	TMT, TND, TOP, TRY, TTD, TWD, TZS, UAH, UGX, USD, UYU, UZS, VEF, VND, VUV, WST, XAF, XAG, XAU, XCD, XDR, XOF, XPF,
-	YER, ZAR, ZAC, ZMK, ZMW, ZWL;
+	BWP, BYR, BZD, CAD, CDF, CHF, CLF, CLP, CNH, CNY, COP, CRC, CUP, CVE, CZK, DJF, DKK, DOP, DZD, EEK, EGP, ERN, ETB,
+	EUR, FJD, FKP, GBP, GEL, GHS, GIP, GMD, GNF, GTQ, GYD, HKD, HNL, HRK, HTG, HUF, IDR, ILS, INR, IQD, IRR, ISK, JEP,
+	JMD, JOD, JPY, KES, KGS, KHR, KMF, KPW, KRW, KWD, KYD, KZT, LAK, LBP, LKR, LRD, LSL, LTL, LVL, LYD, MAD, MDL, MGA,
+	MKD, MMK, MNT, MOP, MRO, MTL, MUR, MVR, MWK, MXN, MYR, MZN, NAD, NGN, NIO, NOK, NPR, NZD, OMR, PAB, PEN, PGK, PHP,
+	PKR, PLN, PYG, QAR, RON, RSD, RUB, RWF, SAR, SBD, SCR, SDG, SEK, SGD, SHP, SLL, SOS, SRD, STD, SVC, SYP, SZL, THB,
+	TJS, TMT, TND, TOP, TRY, TTD, TWD, TZS, UAH, UGX, USD, UYU, UZS, VEF, VND, VUV, WST, XAF, XAG, XAU, XCD, XDR, XOF,
+	XPF, YER, ZAR, ZAC, ZMK, ZMW, ZWL;
 
 	public static boolean contains(String test) {
 		for (Currencies c : Currencies.values())

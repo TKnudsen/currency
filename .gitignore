@@ -23,3 +23,9 @@ target/
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 /bin/
+
+# FileCurrencySource's default per-date JSON store -- generated data, not source
+/data/
+
+# local credentials - never commit
+credentials.properties

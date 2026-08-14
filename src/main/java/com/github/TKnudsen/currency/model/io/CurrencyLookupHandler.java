@@ -1,420 +1,317 @@
 package com.github.TKnudsen.currency.model.io;
 
+import java.io.File;
+import java.nio.file.Path;
 import java.sql.SQLException;
+import java.time.LocalDateTime;
+import java.time.ZoneId;
 import java.util.Calendar;
 import java.util.Collection;
 import java.util.Date;
-import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
-import java.util.SortedMap;
 import java.util.TreeMap;
+import java.util.concurrent.ConcurrentHashMap;
+import java.util.concurrent.locks.ReentrantLock;
+import java.util.logging.Level;
+import java.util.logging.Logger;
 
-import javax.swing.JOptionPane;
-
-import com.github.TKnudsen.ComplexDataObject.model.tools.Threads;
+import com.github.TKnudsen.ComplexDataObject.model.tools.DateFormatTools;
+import com.github.TKnudsen.ComplexDataObject.model.tools.DateTools;
 import com.github.TKnudsen.currency.api.openexchangerates.CurrencyDateNotAvailableException;
-import com.github.TKnudsen.currency.api.openexchangerates.CurrencyLookupAPIKeys;
 import com.github.TKnudsen.currency.api.openexchangerates.exceptions.CurrencyLookupException;
 import com.github.TKnudsen.currency.api.openexchangerates.json.CurrencyLookupJsonIO;
 import com.github.TKnudsen.currency.api.openexchangerates.json.CurrencyLookupJsonObject;
-import com.github.TKnudsen.currency.data.currency.CurrencyDateObject;
+import com.github.TKnudsen.currency.data.currency.CurrencyDateComplexDataObject;
+import com.github.TKnudsen.currency.data.currency.CurrencyDateObjects;
 import com.github.TKnudsen.currency.model.io.sql.ICurrencySource;
-import com.github.TKnudsen.currency.model.io.sql.StratoCurrencySQL;
 import com.github.TKnudsen.currency.model.io.web.CurrencyLookupParser;
-import com.github.TKnudsen.currency.model.tools.DateFormatTools;
-import com.github.TKnudsen.timeseries.operations.tools.DateTools;
+import com.github.TKnudsen.currency.transform.CurrencyJsonTransform;
 
+/**
+ * Handles currency exchange rate lookups by date.
+ *
+ * <p>
+ * The handler keeps a lazy-loaded in-memory cache. Missing dates are loaded
+ * from the configured currency source or, if needed, from the OpenExchangeRates
+ * API.
+ * </p>
+ *
+ * <p>
+ * The handler is instance-based. Each instance owns its own cache and fetch
+ * coordination state.
+ * </p>
+ *
+ * @version 2.1 revised in March 2026
+ * @since 2022
+ */
 public class CurrencyLookupHandler {
 
+	private static final Logger LOG = Logger.getLogger(CurrencyLookupHandler.class.getName());
+
+	private static final Path FOLDER = Path.of("data/currency/lookup/");
+
+	private static final int HOUR_DATA_UNAVAILABLE_BEFORE = 8;
+	private static final int HOUR_DATA_UNRELIABLE_AFTER = 21;
+
+	private static final int MAX_API_RETRY_ATTEMPTS = 3;
+	private static final long API_RETRY_SLEEP_MS = 100L;
+
+	private final ICurrencySource currencySource;
+	private final String globalResourcesDir;
+
+	private volatile Map<String, CurrencyDateComplexDataObject> currencyLazyLookup;
+	private final ReentrantLock lazyLookupLock = new ReentrantLock();
+
 	/**
-	 * this folder is not part of the global unification of file IO locations.
-	 * Reason: it lives isolated, in the currency library
+	 * Dates currently being fetched from the API. A date is removed after success
+	 * or failure.
 	 */
-	private static final String folder = "./data/currency/lookup/";
-
-	private static ICurrencySource currencySource;
+	private final Set<String> inFlightApiFetches = ConcurrentHashMap.newKeySet();
 
 	/**
-	 * was private, but now it is possible to set if even from an inheriting
-	 * library. Necessary since Strato is not the only currency lookup any more.
+	 * Creates a handler with the given primary currency source.
+	 *
+	 * <p>
+	 * The source is used both for the initial lazy cache load and for persistence
+	 * of newly fetched currency data.
+	 * </p>
+	 *
+	 * @param currencySource primary source for loading and persisting currency data
+	 * @globalResourcesDir the directory where currencies are saved to file. Null
+	 *                     for the default location.
 	 */
-	private static SortedMap<String, CurrencyDateObject> currencyLazyLookup;
-	private static boolean currencyLazyLookupProcessRunning = false;
-	private static Set<String> apiAccess = new HashSet<>();
+	public CurrencyLookupHandler(ICurrencySource currencySource, String globalResourcesDir) {
+		this.currencySource = Objects.requireNonNull(currencySource, "currencySource must not be null");
+		this.globalResourcesDir = globalResourcesDir;
+	}
 
-	public static CurrencyDateObject getCurrencyLookup(Date date) throws CurrencyDateNotAvailableException {
+	/**
+	 * Replaces the in-memory cache with the given currency data.
+	 *
+	 * <p>
+	 * This method is mainly intended for tests or offline setup. It replaces the
+	 * whole current cache. It does not merge with existing cache content. Null or
+	 * empty input is ignored.
+	 * </p>
+	 *
+	 * @param currencies currency objects to place into the cache
+	 */
+	public void setCurrencyLookup(Collection<CurrencyDateComplexDataObject> currencies) {
+		if (currencies == null || currencies.isEmpty())
+			return;
 
-		// problem with future dates which would be stored as of today
-		if (date.getTime() > new Date().getTime()) {
-			System.err.println("ERROR: CurrencyLookupHandler.getCurrencyLookup for given date " + date
-					+ " failed, was greater than todays date " + DateFormatTools.today());
-			for (StackTraceElement ste : Thread.currentThread().getStackTrace())
-				System.err.println(ste);
+		Map<String, CurrencyDateComplexDataObject> map = new ConcurrentHashMap<>();
+		for (CurrencyDateComplexDataObject cdo : currencies)
+			map.put(cdo.getCurrencyDateUTC(), cdo);
 
-			JOptionPane.showMessageDialog(null, null, "CurrencyLookupHandler: cannot retrieve currency of the future",
-					JOptionPane.ERROR_MESSAGE);
-			throw new IllegalArgumentException("CurrencyLookupHandler: cannot retrieve currency of the future");
+		currencyLazyLookup = map;
+		inFlightApiFetches.clear();
+	}
+
+	/**
+	 * Returns currency data for the given date.
+	 *
+	 * @param date lookup date
+	 * @return currency data for the resolved internal date
+	 * @throws CurrencyDateNotAvailableException if no data can be obtained
+	 * @throws SQLException                      if loading from the primary source
+	 *                                           fails
+	 */
+	public CurrencyDateComplexDataObject getCurrencyLookup(Date date)
+			throws CurrencyDateNotAvailableException, SQLException {
+		Objects.requireNonNull(date, "date must not be null");
+
+		if (date.getTime() > System.currentTimeMillis())
+			throw new IllegalArgumentException(
+					"CurrencyLookupHandler: cannot retrieve currency rates for a future date: " + date);
+
+		String internalDate = resolveInternalDate(date);
+
+		if (internalDate.compareTo(DateFormatTools.today()) > 0)
+			throw new IllegalArgumentException("CurrencyLookupHandler: resolved internal date " + internalDate
+					+ " is still in the future (input date: " + date + ")");
+
+		for (int retry = 0; retry <= MAX_API_RETRY_ATTEMPTS; retry++) {
+			Map<String, CurrencyDateComplexDataObject> cache = getCurrencyLazyLookup();
+			CurrencyDateComplexDataObject cached = cache.get(internalDate);
+			if (cached != null)
+				return cached;
+
+			boolean fetchStartedByThisThread = inFlightApiFetches.add(internalDate);
+
+			if (fetchStartedByThisThread) {
+				try {
+					return fetchFromApi(internalDate, cache);
+				} finally {
+					inFlightApiFetches.remove(internalDate);
+				}
+			}
+
+			if (retry == MAX_API_RETRY_ATTEMPTS)
+				break;
+
+			try {
+				Thread.sleep(API_RETRY_SLEEP_MS);
+			} catch (InterruptedException e) {
+				Thread.currentThread().interrupt();
+				break;
+			}
 		}
 
+		throw new CurrencyDateNotAvailableException("CurrencyLookupHandler: data for " + internalDate
+				+ " unavailable after " + MAX_API_RETRY_ATTEMPTS + " retry attempt(s)");
+	}
+
+	/**
+	 * Resolves the internal lookup date.
+	 *
+	 * <p>
+	 * For today's date, the method adjusts the lookup time to avoid known API
+	 * publication windows with missing or unstable data.
+	 * </p>
+	 *
+	 * @param date input date
+	 * @return lookup date string
+	 */
+	private String resolveInternalDate(Date date) {
 		String internalDate = DateFormatTools.pruneDate(date);
-		String todayInternalDate = DateFormatTools.today();
+		if (!internalDate.equals(DateFormatTools.today()))
+			return internalDate;
 
-		// problem with retrieval of new dates during the night
-		// (clock change to UK time, etc.)
-		if (internalDate.equals(todayInternalDate)) {
-			Date dateInternal = date;
+		LocalDateTime ldt = date.toInstant().atZone(ZoneId.systemDefault()).toLocalDateTime();
+		int hour = ldt.getHour();
 
-//			System.out.print("CurrencyLookupHandler.getCurrencyLookup: special treatment of today's date " + date
-//					+ ", hour of day: " + dateInternal.getHours());
+		Date adjusted = date;
+		if (hour > HOUR_DATA_UNRELIABLE_AFTER)
+			adjusted = DateTools.addDateOrTime(adjusted, Calendar.HOUR, -2);
+		else if (hour < HOUR_DATA_UNAVAILABLE_BEFORE)
+			adjusted = DateTools.addDateOrTime(adjusted, Calendar.HOUR, -(hour + 2));
 
-			// between 10pm and midnight problems occurred for Sunday night.
-			// Use earlier hour instead.
-			dateInternal = (dateInternal.getHours() > 21) ? DateTools.addDateOrTime(dateInternal, Calendar.HOUR, -2)
-					: dateInternal;
-
-			// until 9am no data is available is suppose.
-			// Use yesterday's date instead.
-			dateInternal = (dateInternal.getHours() < 8)
-					? DateTools.addDateOrTime(dateInternal, Calendar.HOUR, -(dateInternal.getHours() + 2))
-					: dateInternal;
-			internalDate = DateFormatTools.pruneDate(dateInternal);
-
-//			System.out.println("... to internal date " + internalDate);
-		}
-
-//		// decrease date until no weekend time is on any more
-//		//no need. openexchangerates can do weekend lookups
-//		try {
-//			while (DateTools.isWeekend(DateFormatTools.parse(internalDate))) {
-//				try {
-//					internalDate = DateFormatTools
-//							.pruneDate(DateTools.addDateOrTime(DateFormatTools.parse(internalDate), Calendar.DATE, -1));
-//				} catch (ParseException e) {
-//					e.printStackTrace();
-//				}
-//			}
-//		} catch (ParseException e1) {
-//			e1.printStackTrace();
-//		}
-
-		// problem with future dates which would be stored as of today
-		if (internalDate.compareTo(DateFormatTools.today()) > 0) {
-			System.err.println("ERROR: CurrencyLookupHandler.getCurrencyLookup for internal date " + internalDate
-					+ "(given date: " + date + ")" + " failed, was greater than todays date " + new Date()
-					+ ", pruned to +" + DateFormatTools.today());
-			for (StackTraceElement ste : Thread.currentThread().getStackTrace())
-				System.err.println(ste);
-
-			JOptionPane.showMessageDialog(null, null, "CurrencyLookupHandler: cannot retrieve currency of the future",
-					JOptionPane.ERROR_MESSAGE);
-			throw new IllegalArgumentException("CurrencyLookupHandler: cannot retrieve currency of the future");
-		}
-
-		// note that weekend is not an issue for currency transform in general
-
-		// remaining problem: null may mean that a) not queried earlier or b) queried
-		// without useful result. This is why API access is now also tracked with the
-		// apiAccess
-		CurrencyDateObject lookup = getcurrencyLazyLookup().get(internalDate);
-		if (lookup != null)
-			return lookup;
-		// end of internal date lookup.
-		// From here the API is called, always using the given date
-
-		// make attempt with API to get new data:
-
-		if (!apiAccess.contains(internalDate)) {
-			apiAccess.add(internalDate);
-			CurrencyLookupJsonObject dailyCurrencyLookup = null;
-			try {
-				dailyCurrencyLookup = CurrencyLookupParser.retrieveCurrencyLookup(internalDate);
-			} catch (CurrencyLookupException e) {
-				e.printStackTrace();
-				System.out.println("API Key used was: " + CurrencyLookupAPIKeys.CURRENCY_API_KEY);
-				System.exit(-1);
-			}
-
-			if (dailyCurrencyLookup.toString().contains("Historical rates for the requested date are not available"))
-				throw new CurrencyDateNotAvailableException();
-
-			if (currencySource == null) {
-				System.err.println(
-						"CurrencyLookupHandler: unable to store daily currency data in database. use the setCurrencySource function to add a data source upfront.");
-			} else {
-				currencySource.uploadCurrenciesForDate(dailyCurrencyLookup);
-			}
-			if (!(currencySource instanceof StratoCurrencySQL)) {
-				// write to database, create table first
-				if (!StratoCurrencySQL.tableExists())
-					try {
-						StratoCurrencySQL.createTable(dailyCurrencyLookup);
-					} catch (SQLException e) {
-						e.printStackTrace();
-					}
-				StratoCurrencySQL.addMissingColumns(dailyCurrencyLookup);
-				StratoCurrencySQL.insertCurrency(dailyCurrencyLookup);
-			}
-
-			getcurrencyLazyLookup().put(internalDate, dailyCurrencyLookup);
-
-			// save JSON, not necessary any more but for file-based data set purposes
-			if (!dailyCurrencyLookup.toString().contains("Access restricted until"))
-				CurrencyLookupJsonIO.writeFile(folder + internalDate + ".json", dailyCurrencyLookup);
-			else {
-				System.err.println(
-						"CurrencyLookupHandler.getCurrencyLookup: returned data with restricted access exception");
-				System.err.println("Exiting now. change API key!");
-				System.exit(-1);
-			}
-
-			return dailyCurrencyLookup;
-		} else {
-			System.err.println(
-					"CurrencyLookupHandler.getCurrencyLookup: multiple trials to access currency API. Solution: wait a bit and hope that earlier requests will be handled successfully.");
-
-			Threads.sleep(100);
-
-			return getCurrencyLookup(date);
-		}
+		return DateFormatTools.pruneDate(adjusted);
 	}
 
-	private static Map<String, CurrencyDateObject> getcurrencyLazyLookup() {
-		if (currencyLazyLookupProcessRunning)
-			while (currencyLazyLookupProcessRunning)
-				Threads.sleep(25);
+	/**
+	 * Fetches missing currency data from the API.
+	 *
+	 * @param internalDate resolved lookup date
+	 * @param cache        current cache reference
+	 * @return converted currency data
+	 * @throws CurrencyDateNotAvailableException if the API cannot provide data
+	 * @throws SQLException                      if cache initialization from the
+	 *                                           primary source fails
+	 */
+	private CurrencyDateComplexDataObject fetchFromApi(String internalDate,
+			Map<String, CurrencyDateComplexDataObject> cache) throws CurrencyDateNotAvailableException, SQLException {
 
-		if (currencyLazyLookup == null) {
-			if (currencySource == null) {
-				System.err.println(
-						"CurrencyLookupHandler: unable to retrieve data from database use the static setCurrencySource function to add a data source upfront.");
-				return null;
-			}
-			currencyLazyLookupProcessRunning = true;
-			try {
-				currencyLazyLookup = new TreeMap<String, CurrencyDateObject>();
-
-//				List<CurrencyDateObject> currencies = StratoCurrencySQL.selectCurrencies();
-				List<CurrencyDateObject> currencies = currencySource.selectDailyCurrencies();
-				if (currencies != null && !currencies.isEmpty())
-					for (CurrencyDateObject cdo : currencies)
-						currencyLazyLookup.put(cdo.getCurrencyDateUTC(), cdo);
-
-			} catch (SQLException e) {
-				e.printStackTrace();
-
-				currencyLazyLookup = new TreeMap<String, CurrencyDateObject>();
-			}
-			currencyLazyLookupProcessRunning = false;
-
-			Objects.requireNonNull(currencyLazyLookup);
-			if (currencyLazyLookup.isEmpty()) {
-				System.err
-						.println("CurrencyLookupHandler.getcurrencyLazyLookup: unable to access currency SQL database");
-				System.exit(-1);
-			}
+		CurrencyLookupJsonObject apiResponse;
+		try {
+			apiResponse = CurrencyLookupParser.retrieveCurrencyLookup(internalDate);
+		} catch (CurrencyLookupException e) {
+			throw new CurrencyDateNotAvailableException(
+					"CurrencyLookupHandler: API lookup failed for date " + internalDate, e);
 		}
 
-		return currencyLazyLookup;
+		String responseBody = apiResponse.toString();
+
+		if (responseBody.contains("Historical rates for the requested date are not available"))
+			throw new CurrencyDateNotAvailableException(
+					"CurrencyLookupHandler: historical rates not available for date: " + internalDate);
+
+		if (responseBody.contains("Access restricted until"))
+			throw new IllegalStateException(
+					"CurrencyLookupHandler: API key is restricted. Update the API key. Response: " + responseBody);
+
+		CurrencyDateComplexDataObject eurBasedLowerCase = CurrencyJsonTransform.toEurBased(apiResponse);
+		CurrencyDateComplexDataObject eurBasedUpperCase = CurrencyJsonTransform
+				.transformCurrencyObject(eurBasedLowerCase, CurrencyDateObjects.DATE_ATTRIBUTE);
+
+		Objects.requireNonNull(eurBasedLowerCase.getAttribute(CurrencyDateObjects.DATE_ATTRIBUTE),
+				"date column must not be null for currency object " + eurBasedLowerCase);
+
+		cache.put(internalDate, eurBasedUpperCase);
+
+		// Current behavior:
+		// cache uses upper-case currency identifiers
+		// persistence keeps the lower-case converted object
+		persistToStores(eurBasedLowerCase, apiResponse);
+
+		return eurBasedUpperCase;
 	}
 
-	public static void setCurrencyLookup(Collection<CurrencyDateObject> currencies) {
-		if (currencies != null && !currencies.isEmpty()) {
-			currencyLazyLookup = new TreeMap<String, CurrencyDateObject>();
+	/**
+	 * Persists fetched data to the primary source and to the JSON archive.
+	 *
+	 * <p>
+	 * This method never throws. Persistence failures are logged but do not affect
+	 * the caller.
+	 * </p>
+	 *
+	 * @param cdo         converted domain object
+	 * @param apiResponse raw API response
+	 */
+	private void persistToStores(CurrencyDateComplexDataObject cdo, CurrencyLookupJsonObject apiResponse) {
+		try {
+			currencySource.uploadCurrenciesForDate(cdo);
+		} catch (Exception e) {
+			LOG.log(Level.SEVERE,
+					"CurrencyLookupHandler: failed to persist to primary store for date " + cdo.getCurrencyDateUTC(),
+					e);
+		}
 
-			for (CurrencyDateObject cdo : currencies)
-				currencyLazyLookup.put(cdo.getCurrencyDateUTC(), cdo);
+		try {
+			String fileName = globalResourcesDir + File.separator
+					+ FOLDER.resolve(cdo.getCurrencyDateUTC() + ".json").toString();
+			CurrencyLookupJsonIO.writeFile(fileName, apiResponse);
+		} catch (Exception e) {
+			LOG.log(Level.WARNING,
+					"CurrencyLookupHandler: failed to write JSON archive for date " + cdo.getCurrencyDateUTC(), e);
 		}
 	}
 
 	/**
-	 * evil, I know...
-	 * 
-	 * @param currencySource
-	 * @throws SQLException
+	 * Returns the lazy in-memory cache. Loads it from the primary source if needed.
+	 *
+	 * @return currency cache
+	 * @throws SQLException if loading from the primary source fails
 	 */
-	public static void setCurrencySource(ICurrencySource currencySource) throws SQLException {
-		CurrencyLookupHandler.currencySource = currencySource;
+	private Map<String, CurrencyDateComplexDataObject> getCurrencyLazyLookup() throws SQLException {
+		if (currencyLazyLookup != null)
+			return currencyLazyLookup;
+
+		lazyLookupLock.lock();
+		try {
+			if (currencyLazyLookup != null)
+				return currencyLazyLookup;
+
+			List<CurrencyDateComplexDataObject> currencies = currencySource.selectDailyCurrencies();
+			Map<String, CurrencyDateComplexDataObject> map = new ConcurrentHashMap<>();
+
+			if (currencies != null) {
+				for (CurrencyDateComplexDataObject c : currencies)
+					map.put(c.getCurrencyDateUTC(), c);
+			}
+
+			currencyLazyLookup = map;
+			return currencyLazyLookup;
+		} finally {
+			lazyLookupLock.unlock();
+		}
 	}
 
-// /**
-// * List of currencies supported by the API
-// * https://openexchangerates.org/api/historical
-// *
-// * @return
-// * @deprecated use Currency enum
-// */
-// public static List<String> getSupportedCurrencies() {
-// List<String> supported = new ArrayList<>();
-// supported.add("AED");
-// supported.add("AFN");
-// supported.add("ALL");
-// supported.add("AMD");
-// supported.add("ANG");
-// supported.add("AOA");
-// supported.add("ARS");
-// supported.add("AUD");
-// supported.add("AWG");
-// supported.add("AZN");
-// supported.add("BAM");
-// supported.add("BBD");
-// supported.add("BDT");
-// supported.add("BGN");
-// supported.add("BHD");
-// supported.add("BIF");
-// supported.add("BMD");
-// supported.add("BND");
-// supported.add("BOB");
-// supported.add("BRL");
-// supported.add("BSD");
-// supported.add("BTC");
-// supported.add("BTN");
-// supported.add("BWP");
-// supported.add("BYR");
-// supported.add("BZD");
-// supported.add("CAD");
-// supported.add("CDF");
-// supported.add("CHF");
-// supported.add("CLF");
-// supported.add("CLP");
-// supported.add("CNY");
-// supported.add("COP");
-// supported.add("CRC");
-// supported.add("CUP");
-// supported.add("CVE");
-// supported.add("CZK");
-// supported.add("DJF");
-// supported.add("DKK");
-// supported.add("DOP");
-// supported.add("DZD");
-// supported.add("EEK");
-// supported.add("EGP");
-// supported.add("ERN");
-// supported.add("ETB");
-// supported.add("EUR");
-// supported.add("FJD");
-// supported.add("FKP");
-// supported.add("GBP");
-// supported.add("GEL");
-// supported.add("GHS");
-// supported.add("GIP");
-// supported.add("GMD");
-// supported.add("GNF");
-// supported.add("GTQ");
-// supported.add("GYD");
-// supported.add("HKD");
-// supported.add("HNL");
-// supported.add("HRK");
-// supported.add("HTG");
-// supported.add("HUF");
-// supported.add("IDR");
-// supported.add("ILS");
-// supported.add("INR");
-// supported.add("IQD");
-// supported.add("IRR");
-// supported.add("ISK");
-// supported.add("JEP");
-// supported.add("JMD");
-// supported.add("JOD");
-// supported.add("JPY");
-// supported.add("KES");
-// supported.add("KGS");
-// supported.add("KHR");
-// supported.add("KMF");
-// supported.add("KPW");
-// supported.add("KRW");
-// supported.add("KWD");
-// supported.add("KYD");
-// supported.add("KZT");
-// supported.add("LAK");
-// supported.add("LBP");
-// supported.add("LKR");
-// supported.add("LRD");
-// supported.add("LSL");
-// supported.add("LTL");
-// supported.add("LVL");
-// supported.add("LYD");
-// supported.add("MAD");
-// supported.add("MDL");
-// supported.add("MGA");
-// supported.add("MKD");
-// supported.add("MMK");
-// supported.add("MNT");
-// supported.add("MOP");
-// supported.add("MRO");
-// supported.add("MTL");
-// supported.add("MUR");
-// supported.add("MVR");
-// supported.add("MWK");
-// supported.add("MXN");
-// supported.add("MYR");
-// supported.add("MZN");
-// supported.add("NAD");
-// supported.add("NGN");
-// supported.add("NIO");
-// supported.add("NOK");
-// supported.add("NPR");
-// supported.add("NZD");
-// supported.add("OMR");
-// supported.add("PAB");
-// supported.add("PEN");
-// supported.add("PGK");
-// supported.add("PHP");
-// supported.add("PKR");
-// supported.add("PLN");
-// supported.add("PYG");
-// supported.add("QAR");
-// supported.add("RON");
-// supported.add("RSD");
-// supported.add("RUB");
-// supported.add("RWF");
-// supported.add("SAR");
-// supported.add("SBD");
-// supported.add("SCR");
-// supported.add("SDG");
-// supported.add("SEK");
-// supported.add("SGD");
-// supported.add("SHP");
-// supported.add("SLL");
-// supported.add("SOS");
-// supported.add("SRD");
-// supported.add("STD");
-// supported.add("SVC");
-// supported.add("SYP");
-// supported.add("SZL");
-// supported.add("THB");
-// supported.add("TJS");
-// supported.add("TMT");
-// supported.add("TND");
-// supported.add("TOP");
-// supported.add("TRY");
-// supported.add("TTD");
-// supported.add("TWD");
-// supported.add("TZS");
-// supported.add("UAH");
-// supported.add("UGX");
-// supported.add("USD");
-// supported.add("UYU");
-// supported.add("UZS");
-// supported.add("VEF");
-// supported.add("VND");
-// supported.add("VUV");
-// supported.add("WST");
-// supported.add("XAF");
-// supported.add("XAG");
-// supported.add("XAU");
-// supported.add("XCD");
-// supported.add("XDR");
-// supported.add("XOF");
-// supported.add("XPF");
-// supported.add("YER");
-// supported.add("ZAR");
-// supported.add("ZMK");
-// supported.add("ZMW");
-// supported.add("ZWL");
-//
-// return supported;
-// }
+	/**
+	 * Returns a sorted snapshot of the current cache.
+	 *
+	 * <p>
+	 * This is useful only when sorted iteration is needed.
+	 * </p>
+	 *
+	 * @return sorted snapshot of the current cache
+	 * @throws SQLException if loading from the primary source fails
+	 */
+	public TreeMap<String, CurrencyDateComplexDataObject> getCurrencyLookupSnapshotSorted() throws SQLException {
+		return new TreeMap<>(getCurrencyLazyLookup());
+	}
 }

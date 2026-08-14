@@ -1,12 +1,21 @@
 package com.github.TKnudsen.currency.api.openexchangerates;
 
+/**
+ * <p>
+ * Small string-cleanup helpers for currency-tagged text values (HTML entity
+ * artifacts, currency symbols/codes embedded in a raw value string).
+ * </p>
+ *
+ * @version 1.0
+ * @since 2022
+ */
 public class CurrencyFormatTools {
 
 	public static String convertEuro(String string) {
 		if (string == null)
 			return null;
 
-		return string.replace("&euro", "�");
+		return string.replace("&euro", "ï¿½");
 	}
 
 	public static String remove(String string, String removePattern) {
@@ -24,11 +33,11 @@ public class CurrencyFormatTools {
 		ret = ret.replace("&euro", "");
 		ret = ret.replace("&euro;", "");
 		ret = ret.replace("EUR", "");
-		ret = ret.replace("�", "");
+		ret = ret.replace("ï¿½", "");
 		ret = ret.replace("\\$", "");
 		ret = ret.replace("&#36;", "");
-		ret = ret.replace("\\�", "");
-		ret = ret.replace("�", "");
+		ret = ret.replace("\\ï¿½", "");
+		ret = ret.replace("ï¿½", "");
 		ret = ret.replace("&pound", "");
 		ret = ret.replace("&pound;", "");
 		ret = ret.replaceAll("CHF", "");

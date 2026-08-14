@@ -1,10 +1,24 @@
 package com.github.TKnudsen.currency.transform;
 
 import java.util.Date;
+import java.util.logging.Level;
+import java.util.logging.Logger;
 
 import com.github.TKnudsen.ComplexDataObject.model.io.parsers.objects.DoubleParser;
 
+/**
+ * <p>
+ * {@link DoubleParser} extension that also recognizes a currency symbol/code
+ * embedded in the raw value (e.g. {@code "USD 12.50"}) and converts the
+ * parsed number to EUR via {@link CurrencyTransform} before returning it.
+ * </p>
+ *
+ * @version 1.0
+ * @since 2022
+ */
 public class CurrencyValueParser extends DoubleParser {
+
+	private static final Logger LOG = Logger.getLogger(CurrencyValueParser.class.getName());
 
 	private Date date;
 
@@ -132,7 +146,7 @@ public class CurrencyValueParser extends DoubleParser {
 			currencyTransform = new CurrencyTransform("KRW", "EUR");
 			s = s.replace("KRW", "").trim();
 		} else {
-			System.err.println("CurrencyValueParser.apply has problems with value: " + s);
+			LOG.warning("CurrencyValueParser.apply: unrecognized currency in value: " + s);
 			return Double.NaN;
 		}
 
@@ -147,7 +161,7 @@ public class CurrencyValueParser extends DoubleParser {
 				ratio = currencyTransform.apply(date);
 			d *= ratio;
 		} catch (Exception e) {
-			System.err.println("CurrencyValueParser.apply has problems with value " + s);
+			LOG.log(Level.WARNING, "CurrencyValueParser.apply: currency conversion failed for value " + s, e);
 			d = Double.NaN;
 		}
 
