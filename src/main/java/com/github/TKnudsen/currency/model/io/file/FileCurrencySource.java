@@ -51,7 +51,7 @@ public class FileCurrencySource implements ICurrencySource {
 
 	private final Path directory;
 
-	/** Uses {@value #DEFAULT_DIRECTORY} (relative to the working directory). */
+	/** Uses the default directory {@code data/currency/store} (relative to the working directory). */
 	public FileCurrencySource() {
 		this(DEFAULT_DIRECTORY);
 	}

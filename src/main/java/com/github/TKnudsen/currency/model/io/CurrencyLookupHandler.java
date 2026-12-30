@@ -80,7 +80,7 @@ public class CurrencyLookupHandler {
 	 * </p>
 	 *
 	 * @param currencySource primary source for loading and persisting currency data
-	 * @globalResourcesDir the directory where currencies are saved to file. Null
+	 * @param globalResourcesDir the directory where currencies are saved to file. Null
 	 *                     for the default location.
 	 */
 	public CurrencyLookupHandler(ICurrencySource currencySource, String globalResourcesDir) {

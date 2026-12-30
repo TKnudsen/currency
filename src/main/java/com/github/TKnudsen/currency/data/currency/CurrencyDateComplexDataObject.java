@@ -35,7 +35,7 @@ public class CurrencyDateComplexDataObject extends ComplexDataObject implements 
 	 * automatic upper-casing {@link #add(String, Object)} otherwise applies to
 	 * every key. Keeping this as the single shared list (rather than each of
 	 * {@link #add(String, Object)}, {@link #currencies()}, {@link #isError()},
-	 * and {@link #errorMessage()} hardcoding their own copy) is what makes it
+	 * and {@link #errorMessage()} hard-coding their own copy) is what makes it
 	 * safe to add a new metadata field later without silently breaking one of
 	 * the others.
 	 */
