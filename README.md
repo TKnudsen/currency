@@ -17,17 +17,26 @@ Maven coordinates (current snapshot):
 </dependency>
 ```
 
-Set the `OPENEXCHANGERATES_API_KEY` environment variable before doing any live
-lookup (a free API key is available from OpenExchangeRates):
+Provide the OpenExchangeRates API key once at application startup, before any
+live lookup (a free API key is available from OpenExchangeRates). The key is
+injected explicitly rather than read from the environment, so this module does
+not depend on any particular credentials-file location or format:
 
+```java
+CurrencyLookupAPIKeys.setApiKey("your-key-here");
 ```
-setx OPENEXCHANGERATES_API_KEY "your-key-here"
-```
+
+No key is needed as long as every requested date is already present in local
+storage; the key (and network access) is only required when a missing date has
+to be fetched from the API. A missing key then throws
+`CurrencyApiKeyMissingException` at the point the lookup is attempted.
 
 Minimal example -- convert 1 USD to EUR for a given date, using the
 file-based storage backend that ships with this library:
 
 ```java
+CurrencyLookupAPIKeys.setApiKey("your-key-here"); // only needed for API fallback
+
 CurrencyLookupHandlerRegistry.setDefaultHandler(
         new CurrencyLookupHandler(new FileCurrencySource(), "./data"));
 
