@@ -7,13 +7,13 @@ Requires Java 21 or later.
 
 ## Usage
 
-Maven coordinates (current snapshot):
+Maven coordinates:
 
 ```xml
 <dependency>
   <groupId>com.github.tknudsen</groupId>
   <artifactId>currency</artifactId>
-  <version>0.0.3-SNAPSHOT</version>
+  <version>0.0.3</version>
 </dependency>
 ```
 
