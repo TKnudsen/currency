@@ -120,7 +120,11 @@ public class CurrencyDateComplexDataObject extends ComplexDataObject implements 
 	@Override
 	public Long getTimestampUTC() {
 		if (containsAttribute(CurrencyDateObjects.DATE_TIMESTAMP))
-			return (Long) getAttribute(CurrencyDateObjects.DATE_TIMESTAMP);
+			// Parse rather than hard-cast: a timestamp round-tripped through JSON
+			// comes back as an Integer when it fits in 32 bits (org.json narrows
+			// to the smallest type), so a direct (Long) cast throws
+			// ClassCastException. LongParser normalizes Integer/Long/String alike.
+			return CurrencyDateObjects.longParser.apply(getAttribute(CurrencyDateObjects.DATE_TIMESTAMP));
 
 		if (containsAttribute(CurrencyDateObjects.DATE_ATTRIBUTE))
 			return ((Date) getAttribute(CurrencyDateObjects.DATE_ATTRIBUTE)).getTime();

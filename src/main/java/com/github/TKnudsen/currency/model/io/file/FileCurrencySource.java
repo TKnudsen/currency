@@ -3,15 +3,18 @@ package com.github.TKnudsen.currency.model.io.file;
 import java.io.File;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.AtomicMoveNotSupportedException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
+import java.nio.file.StandardCopyOption;
 import java.sql.SQLException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Objects;
 
+import org.json.JSONException;
 import org.json.JSONObject;
 
 import com.github.TKnudsen.currency.data.currency.CurrencyDateComplexDataObject;
@@ -42,7 +45,7 @@ import com.github.TKnudsen.currency.model.io.sql.ICurrencySource;
  * {@link IOException}s are wrapped as {@code SQLException} with the original
  * as cause.
  *
- * @version 1.0
+ * @version 1.1 (revised December 2026)
  * @since 2026
  */
 public class FileCurrencySource implements ICurrencySource {
@@ -71,7 +74,12 @@ public class FileCurrencySource implements ICurrencySource {
 
 		File[] files = directory.toFile().listFiles((dir, name) -> name.endsWith(".json"));
 		if (files == null)
-			return result;
+			// listFiles returns null when the directory is missing or cannot be
+			// read, which is a real storage failure. Returning an empty list here
+			// would masquerade as an empty store and silently trigger live API
+			// re-fetches, so surface it as the SQLException the contract declares.
+			throw new SQLException(
+					"FileCurrencySource: cannot list directory (missing or inaccessible): " + directory);
 
 		Arrays.sort(files);
 
@@ -81,6 +89,12 @@ public class FileCurrencySource implements ICurrencySource {
 				result.add(fromJson(new JSONObject(json)));
 			} catch (IOException e) {
 				throw new SQLException("FileCurrencySource: failed to read " + file, e);
+			} catch (JSONException e) {
+				// A malformed or truncated file is a load failure, not a silently
+				// skipped record: fail fast with the offending path so the bad
+				// file can be found, rather than letting a runtime exception
+				// propagate past the SQLException contract.
+				throw new SQLException("FileCurrencySource: malformed JSON in " + file, e);
 			}
 		}
 
@@ -93,9 +107,26 @@ public class FileCurrencySource implements ICurrencySource {
 
 		String date = cdo.getCurrencyDateUTC();
 		Path file = directory.resolve(date + ".json");
+		// Write to a sibling temporary file first, then move it into place, so an
+		// interrupted write can never leave a partial ".json" file that the next
+		// selectDailyCurrencies() would try (and fail) to parse. The temporary
+		// name ends in ".tmp", so it is excluded by the ".json" read filter.
+		Path tmp = directory.resolve(date + ".json.tmp");
 		try {
-			Files.writeString(file, toJson(cdo).toString(2), StandardCharsets.UTF_8);
+			Files.writeString(tmp, toJson(cdo).toString(2), StandardCharsets.UTF_8);
+			try {
+				Files.move(tmp, file, StandardCopyOption.ATOMIC_MOVE, StandardCopyOption.REPLACE_EXISTING);
+			} catch (AtomicMoveNotSupportedException e) {
+				// Some filesystems cannot move atomically; fall back to a plain
+				// replace, which is still safer than writing the target in place.
+				Files.move(tmp, file, StandardCopyOption.REPLACE_EXISTING);
+			}
 		} catch (IOException e) {
+			try {
+				Files.deleteIfExists(tmp);
+			} catch (IOException suppressed) {
+				e.addSuppressed(suppressed);
+			}
 			throw new SQLException("FileCurrencySource: failed to write " + file, e);
 		}
 	}
